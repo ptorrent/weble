@@ -5,7 +5,7 @@ path: iot/drivers/cron
 ---
 
 <center>
-<img src="/drivers/cron_logo.svg" width=400/>
+<img src="../../assets/drivers/cron_logo.svg" width=400/>
 </center>
 
 The Cron driver provides **scheduled task execution** for the *Weble* universal gateway. It uses the standard [cron expression](https://en.wikipedia.org/wiki/Cron#CRON_expression) format to define time-based schedules. At each scheduled time, the cron address emits a configurable value that can trigger routes — enabling time-based automation without any external system.

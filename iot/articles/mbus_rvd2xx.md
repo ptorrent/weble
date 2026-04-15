@@ -8,7 +8,7 @@ In this article we describe how to read data from Siemens RVD25x and RVD26x heat
 
 &nbsp;
 
-![rvd260_1.svg](/articles/rvd260_1.svg)
+![rvd260_1.svg](../../assets/articles/rvd260_1.svg)
 
 # 1 M-Bus Configuration
 
@@ -16,7 +16,7 @@ The RVD25x/RVD26x controllers communicate via standard M-Bus physical layer but 
 
 Configure the M-Bus driver with the controller's primary or secondary address. Once connected, the gateway automatically reads the relevant data blocks and exposes all values as standard M-Bus data points.
 
-![rvd260_2.png](/articles/rvd260_2.png)
+![rvd260_2.png](../../assets/articles/rvd260_2.png)
 
 # 2 Multi-Block Architecture
 

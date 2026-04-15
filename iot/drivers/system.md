@@ -5,7 +5,7 @@ path: iot/drivers/system
 ---
 
 <center>
-<img src="/drivers/system_1.svg" width=680/>
+<img src="../../assets/drivers/system_1.svg" width=680/>
 </center>
 
 The System driver provides real-time **monitoring** and **control** of the Weble gateway hardware and software. It automatically exposes system metrics (CPU, memory, disk, temperature, network), running processes (gateways and logic modules), and gateway configuration parameters as routable addresses.

@@ -7,7 +7,7 @@ path: iot/drivers/modbus
 
 
 <center>
-<img src="/drivers/modbus_1.png" width=160/>
+<img src="../../assets/drivers/modbus_1.png" width=160/>
 </center>
 
 Modbus has become a de facto standard communication protocol for communication between industrial electronic devices in a wide range of buses and network. The *Weble* universal gateway supports both the **Master** and **Slave** roles over the following 3 variations of the protocol.
@@ -21,7 +21,7 @@ In most cases the modbus driver is used as a **master** in order to retrieve the
 The modbus driver can also acts as a **transparent Modbus TCP** to **RTU** gateway using the **forward to serial** driver parameter (no routes configuration needed) when configuring the **modbus TCP slave** such as shown in the schema below.
 
 <center>
-<img src="/drivers/modbus_2.png" width=500/>
+<img src="../../assets/drivers/modbus_2.png" width=500/>
 </center>
 
 
@@ -43,7 +43,7 @@ The first step is to create the modbus slave, select the *Type* **tcpSlave**, an
 &nbsp;
 
 <center>
-<img src="/drivers/modbus_3.png" width=400/>
+<img src="../../assets/drivers/modbus_3.png" width=400/>
 </center>
 
 
@@ -55,7 +55,7 @@ Once the gateway is inserted, start the gateway. If the **502** TCP port is not 
 &nbsp;
 
 <center>
-<img src="/drivers/modbus_4.png" width=700/>
+<img src="../../assets/drivers/modbus_4.png" width=700/>
 </center>
 
 Once the addresses are inserted, it is possible to manually set the initial values by double clicking on the *Value* field as shown below.
@@ -63,7 +63,7 @@ Once the addresses are inserted, it is possible to manually set the initial valu
  &nbsp; 
  
 <center>
-<img src="/drivers/modbus_5.png" width=700/>
+<img src="../../assets/drivers/modbus_5.png" width=700/>
 </center>
 
 
@@ -73,19 +73,19 @@ Once the addresses are inserted, it is possible to manually set the initial valu
 Create the modbus by inserting a modbus gateway and selecting **tcpMaster** for the *Type* parameter. The host address here is the loopback address 127.0.0.1 (localhost).
 &nbsp;
 <center>
-<img src="/drivers/modbus_6.png" width=400/>
+<img src="../../assets/drivers/modbus_6.png" width=400/>
 </center>
 
 Afer starting the master gateway, it is possible to insert the holding registers here starting at the first register : ```%M1```. By selecting **10** for the number of addresses it will insert addresses ```%M1```, ```M2```, ```...```, until ```%M10```. An important parameter is to configure the polling rate in milliseconds. In this example it is configured to **10000 ms**, which translates to 10 seconds. It means that the modbus master will send read requests every 10 seconds to refresh the register values. 
 &nbsp;
 <center>
-<img src="/drivers/modbus_7.png" width=400/>
+<img src="../../assets/drivers/modbus_7.png" width=400/>
 </center>
 
 Once the addresses are inserted, the modbus master should be able to read all inserted registers and update the values when they change after a poll. As shown in the screenshot below the values on the master match the values previously configured on the slave.
 &nbsp;
 <center>
-<img src="/drivers/modbus_8.png" width=700/>
+<img src="../../assets/drivers/modbus_8.png" width=700/>
 </center>
 
 
@@ -446,7 +446,7 @@ It is straightforward  to import a model from model files. Once the popup is ope
 &nbsp;
 
 <center>
-<img src="/drivers/modbus_9.png" width=530/>
+<img src="../../assets/drivers/modbus_9.png" width=530/>
 </center>
 
 After the confirmation of the import, the addresses with the correct datatype and description are automatically imported.
@@ -454,7 +454,7 @@ After the confirmation of the import, the addresses with the correct datatype an
 &nbsp;
 
 <center>
-<img src="/drivers/modbus_10.png" width=600/>
+<img src="../../assets/drivers/modbus_10.png" width=600/>
 </center>
 
 ## 3.3.2 Model export
@@ -462,7 +462,7 @@ It is easy to create a model from your current modbus gateway configuration. The
 
 
 <center>
-<img src="/drivers/modbus_11.png" width=600/>
+<img src="../../assets/drivers/modbus_11.png" width=600/>
 </center>
 
 ## 3.3.3 Model files
@@ -471,8 +471,8 @@ Some model files are provided below as examples. The format of the file is **JSO
 
 |Manufacturer|Model|Download|
 |---|---|---|
-|Inepro|PRO380|[download](/modbus-schemas/inepro.modbus) |  
-|Eastron|SDM630Modbus|[download](/modbus-schemas/eastron.modbus) | 
+|Inepro|PRO380|[download](../../assets/modbus-schemas/inepro.modbus) |  
+|Eastron|SDM630Modbus|[download](../../assets/modbus-schemas/eastron.modbus) | 
 
 
 Example of the **Inepro** model in JSON format :

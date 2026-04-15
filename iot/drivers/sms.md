@@ -5,7 +5,7 @@ path: iot/drivers/sms
 ---
 
 <center>
-<img src="/drivers/sms_1.svg" width=660/>
+<img src="../../assets/drivers/sms_1.svg" width=660/>
 </center>
 
 The SMS driver allows the *Weble* universal gateway to send and receive SMS text messages for **alerts**, **notifications**, and **remote control**. It supports two sending methods that can be used independently or combined for redundancy:

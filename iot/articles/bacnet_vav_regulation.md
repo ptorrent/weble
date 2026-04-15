@@ -69,7 +69,7 @@ function VAVregulation(v,src,dst,infos){
 ## 1.3 route summary
 Below a summary example with bacnet device ip **192.168.178.66**.
 
-![bacnet_vav_regulation_2.png](/articles/bacnet_vav_regulation_2.png)
+![bacnet_vav_regulation_2.png](../../assets/articles/bacnet_vav_regulation_2.png)
 
 
 # 2. Using a dictionary for sources
@@ -121,9 +121,9 @@ function VAVregulation(v,src,dst,infos){
 In order to avoid copy/pasting the routing function in all routes, we can either store the routing function in a routing function block (section 3.1) or in an address of the internal gateway (section 3.2)
 
 ## 3.1 Custom block function
-![bacnet_vav_regulation_3.png](/articles/bacnet_vav_regulation_3.png)
+![bacnet_vav_regulation_3.png](../../assets/articles/bacnet_vav_regulation_3.png)
 ## 3.2 Internal address function
-![bacnet_vav_regulation_4.png](/articles/bacnet_vav_regulation_4.png)
+![bacnet_vav_regulation_4.png](../../assets/articles/bacnet_vav_regulation_4.png)
 
 
 

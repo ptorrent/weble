@@ -5,7 +5,7 @@ path: iot/drivers/enocean
 ---
 
 <center>
-<img src="/drivers/enocean_logo.svg" width=400/>
+<img src="../../assets/drivers/enocean_logo.svg" width=400/>
 </center>
 
 EnOcean is an energy harvesting wireless technology used primarily in building automation. EnOcean devices (sensors, switches, actuators) communicate using ultra-low power radio telegrams, often powered by solar cells, motion, or temperature differences — requiring **no batteries**. This makes EnOcean ideal for retrofitting buildings with wireless sensors and switches.
@@ -30,7 +30,7 @@ The driver supports a large number of EEP profiles, covering:
 - And many more (D2-xx-xx series for VLD telegrams)
 
 <center>
-<img src="/drivers/enocean_1.svg" width=680/>
+<img src="../../assets/drivers/enocean_1.svg" width=680/>
 </center>
 
 &nbsp;
@@ -129,7 +129,7 @@ The EEP defines how a device's radio telegram is decoded. The format is ``RORG-F
 - **TYPE** — specific device type within the function group
 
 <center>
-<img src="/drivers/enocean_2.svg" width=580/>
+<img src="../../assets/drivers/enocean_2.svg" width=580/>
 </center>
 
 Common EEP profiles:

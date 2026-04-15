@@ -58,7 +58,7 @@ Here is an example of an address name and its **JSON** address value containing 
 
 In order to register for all topics of a given *Airthings* account and location, it is possible to use MQTT **wildcards** by inserting the address ```%mqtt:{aid}/{lid}/#```. After inserting this address the MQTT client will subscribe to it and receive the data from all the meters within that location. When new data is received by the MQTT client, **the MQTT samples addresses**, if they do not exist yet, **are automatically inserted**. Be aware that it can take up to 5 minutes before the first data is available after the subscription is added. The data is transmitted to the device whenever samples are received by the *Airthings* cloud. 
 
-![airthingstobacnet_3.png](/articles/airthingstobacnet_3.png)
+![airthingstobacnet_3.png](../../assets/articles/airthingstobacnet_3.png)
 
 
 
@@ -96,7 +96,7 @@ Note that the **objectName**, **description**, and **units** are only used once 
 The end goal of the routing is to retrieve all the sensors data and map each of the values (**co2**, **humidity**, **light**, ...) to a single bacnet analog input object. As the bacnet uses the bacnet object instance number to address each object, it is necessary to create a mapping between each *Airthings* sensor **MQTT topic** and the **bacnet object instances**. The following schema describes the mapping to achieve below. Note that for each single *Airthings* meter samples, there is up to **20** bacnet object instances (one instance for **co2**, one instance for **humidity**, and so on). Bacnet object instances are designed as a simple counter initialized at **0** and incremented by **20** for each new additional *Airthings* device.
 
 The figure below shows an example of this **n → 20 n** mapping between sources and destinations addresses.
-![airthingstobacnet_1.png](/articles/airthingstobacnet_1.png)
+![airthingstobacnet_1.png](../../assets/articles/airthingstobacnet_1.png)
 
 
 The order of the mapping is arbitrary. The mapping is computed once at the routing initialization. In order to ensure its consistency after system reboots and backups/restores, it is saved by the route in a file named ```{DATADIR}/safeFs/airthings_mqtt_bacnet_{route UUID}```. The file is a **JSON** dictionary having the name of the MQTT addresses as **keys** and their corresponding bacnet object instance starting index as **values**. Note that all the bacnet object instances in the mapping file are multiples of **20**.
@@ -355,7 +355,7 @@ This section describes the function used for the route **Source value** paramete
 
 The figure below shows an example of the function arguments and the returned value. 
 
-![airthingstobacnet_4.png](/articles/airthingstobacnet_4.png)
+![airthingstobacnet_4.png](../../assets/articles/airthingstobacnet_4.png)
 
 The code snippet below is the complete **Source value** function accomplishing the desired result. 
 

@@ -5,7 +5,7 @@ path: iot/drivers
 ---
 
 <center>
-<img src="/drivers/drivers_overview.svg" width=750/>
+<img src="../assets/drivers/drivers_overview.svg" width=750/>
 </center>
 
 The Weble IoT Universal Gateway communicates with external devices and services through **drivers**. Each driver implements a specific communication protocol and exposes the data it exchanges as **addresses** — protocol-agnostic data points that can be read, written, routed, logged, and visualized like any other.

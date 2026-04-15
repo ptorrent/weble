@@ -5,7 +5,7 @@ path: iot
 ---
 
 <center>
-<img src="/drivers/iot_overview.svg" width=720/>
+<img src="assets/drivers/iot_overview.svg" width=720/>
 </center>
 
 # Weble IoT Universal Gateway

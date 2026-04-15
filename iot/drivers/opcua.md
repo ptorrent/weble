@@ -5,7 +5,7 @@ path: iot/drivers/opcua
 ---
 
 <center>
-<img src="/drivers/opcua_1.svg" width=400/>
+<img src="../../assets/drivers/opcua_1.svg" width=400/>
 </center>
 
 OPC Unified Architecture (OPC UA) is a manufacturer-independent communication protocol for industrial automation applications. It is based on the client-server principle and allows transparent communication, from sensors and actuators to ERP systems or the cloud. The protocol is platform-independent and includes built-in security mechanisms. Flexible and completely independent, OPC UA is considered the ideal communication protocol for the implementation of Industry 4.0.
@@ -18,7 +18,7 @@ The *Weble* universal gateway OPC UA driver supports both **client** and **serve
 A typical use case is to use the Weble gateway as a **protocol aggregator**: multiple OPC UA clients connect to various field devices (PLCs, sensors, meters), and the gateway re-exposes all aggregated data as a single OPC UA server for SCADA, BMS, or ERP systems.
 
 <center>
-<img src="/drivers/opcua_2.svg" width=700/>
+<img src="../../assets/drivers/opcua_2.svg" width=700/>
 </center>
 
 &nbsp;
@@ -28,7 +28,7 @@ A typical use case is to use the Weble gateway as a **protocol aggregator**: mul
 This section walks through a basic setup with an OPC UA **server** on one gateway and an OPC UA **client** on another (or on the same device for testing purposes).
 
 <center>
-<img src="/drivers/opcua_3.svg" width=650/>
+<img src="../../assets/drivers/opcua_3.svg" width=650/>
 </center>
 
 &nbsp;

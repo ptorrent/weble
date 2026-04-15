@@ -9,7 +9,7 @@ path: iot/drivers/mqtt
 MQTT has typically a central endpoint, the **MQTT broker** (server), that gets information from **MQTT clients** (TCP clients) such as sensors and retransmits the data to other MQTT clients, such as a smartphone applications or building management systems. Each MQTT client can **publish** data into its corresponding **MQTT topics**, and/or **subscribe** to **MQTT topics** of interest. Note that the MQTT broker acts mainly as a communication hub redistributing the data between the clients.
 
 
-![mqtt_1.png](/drivers/mqtt_1.png)
+![mqtt_1.png](../../assets/drivers/mqtt_1.png)
 
 In most cases, the universal IoT gateway acts as a MQTT client and connects to the IoT Cloud of a third part company. The following article [Airthings To Bacnet](/iot/articles/airthingstobacnet) shows an use case where the MQTT driver is connected as client to the the Airthings cloud (Airthings MQTT broker). 
 
@@ -42,25 +42,25 @@ A MQTT topic address can easily be added by selecting the *Addresses* menu and c
 
 <center>
   
-![mqtt_3.png](/drivers/mqtt_3.png)
+![mqtt_3.png](../../assets/drivers/mqtt_3.png)
 </center>
 
 After creating the parent topic, a child address named ```%mqtt:IoT_gateway/temperature``` is added. This new topic will be used to publish temperature data, so its datatype must be "**number**".
 
 <center>
   
-![mqtt_4.png](/drivers/mqtt_4.png)
+![mqtt_4.png](../../assets/drivers/mqtt_4.png)
 </center>
  
 In the same manner, two additional addresses are added ```%mqtt:IoT_gateway/airQuality``` and ```%mqtt:IoT_gateway/humidity```. Once the 3 addresses are added, you can manually publish new values (here <span style="color:#FF4500">53</span>, <span style="color:#FF4500">60</span>, and <span style="color:#FF4500">23.4</span>) on the topics. Note that because the parent topic ```%mqtt:IoT_gateway``` is configured with the *datatype* "**parentJson**", it gets automatically updated with a **JSON** object containing the children values.
  
-![mqtt_5.png](/drivers/mqtt_5.png)
+![mqtt_5.png](../../assets/drivers/mqtt_5.png)
 
 
 In the following screenshot, a second MQTT client gateway over WebSocket Secure (WSS) is created. This new MQTT client will subscribe to our ```IoT_gateway``` MQTT topics. To do so, the address with name ```mqtt:IoT_gateway/+``` is created. The ```+``` symbol is a wild card single level subscription. It means that the MQTT client subscribes to all topics following this pattern ```IoT_gateway/[XYZ]```, where XYZ does not contain additional levels (`/` character). The addresses (here ```%mqtt:IoT_gateway/airQualityIndex```, ```%mqtt:IoT_gateway/humidity```, and ```%mqtt:IoT_gateway/temperature```) are automically added when the broker transmits the new messages to the client. Note that some MQTT brokers do not automatically send the last known message on topic subscription, in this case it is needed to wait for a new message to be published. When you publish manually new messages from the first MQTT client named "MQTT demo", you can notice that the new values are received on the second MQTT client. If you want to subscribe to multi-level topics, the ```#``` wildcard symbol can be used. Check this [article](https://www.hivemq.com/blog/mqtt-essentials-part-5-mqtt-topics-best-practices/) about best practices for more explanations about MQTT wildcards subscriptions.
 
 
-![mqtt_6.png](/drivers/mqtt_6.png)
+![mqtt_6.png](../../assets/drivers/mqtt_6.png)
 
 
 

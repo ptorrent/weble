@@ -13,7 +13,7 @@ The watchdog here is implemented on register ```%M1```. The route source and des
 &nbsp;
 
 <center>
-<img src="/articles/modbusresetregister_1.png" width=500 />
+<img src="../../assets/articles/modbusresetregister_1.png" width=500 />
 
 </center>
 
@@ -26,7 +26,7 @@ filter(500,compare(v,"<",350))
 ```
 The screenshot below shows in the blockly editor the visual diagram and its corresponding code ```filter(500,compare(v,"<",350))```.
 
-![modbusresetregister_2.png](/articles/modbusresetregister_2.png)
+![modbusresetregister_2.png](../../assets/articles/modbusresetregister_2.png)
 
 
 Note that for programmers an alternative solution is to use the code below (pure javascript function). When the function returns ```null```, it means that the routing is canceled and does nothing.
@@ -55,11 +55,11 @@ The last step is to check that all the routes parameters are correct, check that
 &nbsp;
 
 <center>
-<img src="/articles/modbusresetregister_3.png" width=500 />
+<img src="../../assets/articles/modbusresetregister_3.png" width=500 />
 
 </center>
 
 
 Once saved the route should appear in the routing table as shown below.
 
-![modbusresetregister_4.png](/articles/modbusresetregister_4.png)
+![modbusresetregister_4.png](../../assets/articles/modbusresetregister_4.png)

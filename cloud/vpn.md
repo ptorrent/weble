@@ -107,7 +107,7 @@ In summary, the host attempts to connect to the VPN server through TCP port 655.
 
 In the case that the VPN client cannot reach the server through the default port (TCP 655), it will attempt to establish an SSH/HTTP/HTTPS tunnel with the server.
 
-![ssh-tunneling.svg](/vpn/ssh-tunneling.svg)
+![ssh-tunneling.svg](../assets/vpn/ssh-tunneling.svg)
 
 
 

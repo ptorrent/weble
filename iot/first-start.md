@@ -21,7 +21,7 @@ When the equipment is powered on, you can connect using the default static IP ad
 
 Once the page is loaded, you will be able to enter the default credentials.
 
-![first-step.png](/first-step/first-step.png)
+![first-step.png](../assets/first-step/first-step.png)
 
 
 > During the startup phase, the device will have the IP address 20.20.20.21 for approximately 20 seconds.

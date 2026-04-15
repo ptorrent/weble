@@ -5,7 +5,7 @@ path: iot/drivers/mbus
 ---
 
 <center>
-<img src="/drivers/mbus_logo.svg" width=400/>
+<img src="../../assets/drivers/mbus_logo.svg" width=400/>
 </center>
 
 M-Bus (Meter-Bus) is a European standard (EN 13757) for the remote reading of utility meters such as water, gas, heat, and electricity meters. Based on a **master-slave** architecture, the M-Bus master supplies power to the serial bus and periodically polls the connected slave devices (meters) to collect their consumption data.
@@ -19,7 +19,7 @@ The *Weble* universal gateway M-Bus driver acts as the **M-Bus master** and supp
 The driver supports a wide range of meter types from over 100 manufacturers including Kamstrup, Siemens, Landis & Gyr, Diehl, Itron, Danfoss, Sensus, Sontex, and Techem. It handles multi-frame data for complex devices such as **Siemens RVD heating controllers** that return large data sets across multiple M-Bus response frames.
 
 <center>
-<img src="/drivers/mbus_1.svg" width=700/>
+<img src="../../assets/drivers/mbus_1.svg" width=700/>
 </center>
 
 &nbsp;
@@ -357,7 +357,7 @@ This is useful for:
 A powerful use case for the TCP Server feature is to connect remotely from a Windows PC — via VPN — with a professional M-Bus diagnostics tool such as [NG-MScan2](https://engiby.ch/cms/web/support/ng-mscan2/). This allows a technician to scan, configure, and troubleshoot M-Bus meters from anywhere in the world, as if they were physically connected to the bus.
 
 <center>
-<img src="/drivers/mbus_2.svg" width=700/>
+<img src="../../assets/drivers/mbus_2.svg" width=700/>
 </center>
 
 The setup requires:

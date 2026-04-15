@@ -25,7 +25,7 @@ All models feature DIN-rail mounting, an Armbian-based Linux OS, and a reset but
 # E413-LTE
 
 <center>
-<img src="/hardware/hw_e413.png" width=300/>
+<img src="../assets/hardware/hw_e413.png" width=300/>
 </center>
 
 The flagship model with the most processing power and a built-in **4G/LTE Cat 1 modem** with SIM slot. Ideal for remote or mobile installations where a wired internet connection is unavailable.
@@ -52,7 +52,7 @@ The USB-OTG port emulates Ethernet at IP ``22.22.22.22`` for direct laptop-to-ga
 # G110
 
 <center>
-<img src="/hardware/hw_g110.png" width=300/>
+<img src="../assets/hardware/hw_g110.png" width=300/>
 </center>
 
 A dual-Ethernet model with two RS485 ports. The two Ethernet interfaces make it suitable for **multi-network deployments** — one port on the building LAN, the other on the field-bus network or a management VLAN.
@@ -76,7 +76,7 @@ A dual-Ethernet model with two RS485 ports. The two Ethernet interfaces make it 
 # S485
 
 <center>
-<img src="/hardware/hw_s485.png" width=300/>
+<img src="../assets/hardware/hw_s485.png" width=300/>
 </center>
 
 The standard field-bus gateway with two RS485 ports and **Wi-Fi** capability (access point or client mode). A versatile and cost-effective choice for most building automation projects.
@@ -101,7 +101,7 @@ The standard field-bus gateway with two RS485 ports and **Wi-Fi** capability (ac
 # S485 KNX
 
 <center>
-<img src="/hardware/hw_s485knx.png" width=300/>
+<img src="../assets/hardware/hw_s485knx.png" width=300/>
 </center>
 
 Same platform as the S485 but with one RS485 replaced by a native **KNX twisted pair port**. Connects directly to the KNX bus without an external KNX/IP router — the simplest setup for KNX integration.
@@ -129,7 +129,7 @@ See the [KNX driver documentation](/iot/drivers/knx) for connection modes and ET
 # S103
 
 <center>
-<img src="/hardware/hw_s103.png" width=300/>
+<img src="../assets/hardware/hw_s103.png" width=300/>
 </center>
 
 An I/O controller with built-in **digital inputs/outputs, analog I/O, and a 1-Wire bus** — ideal when the gateway needs to interact directly with sensors and actuators without an external PLC. Also includes an RS485 port for field-bus connectivity.

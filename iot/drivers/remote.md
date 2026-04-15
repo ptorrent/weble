@@ -5,7 +5,7 @@ path: iot/drivers/remote
 ---
 
 <center>
-<img src="/drivers/remote_1.svg" width=700/>
+<img src="../../assets/drivers/remote_1.svg" width=700/>
 </center>
 
 The Remote Gateway driver creates a **proxy/replica** of a gateway running on another Weble device. It connects to a remote Weble gateway over the network (HTTP/HTTPS via WebSocket) and synchronizes all addresses bidirectionally — values written locally are forwarded to the remote gateway, and values changing on the remote side are reflected locally.

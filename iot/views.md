@@ -88,15 +88,15 @@ The view can be used to explore the bacnet devices and their objects more easily
 
 A custom view is a javascript function transforming each address of one gateway to its new view name (string). Custom views can be created from the **Views list** by clicking the **Insert view** button. 
 
-![views_7.png](/views/views_7.png)
+![views_7.png](../assets/views/views_7.png)
 
 A new view is created, it is named "newView", and on the right pannel it is possible to select the target driver / gateway type. Below the gateway driver of type "internal" is selected. The function here in the example replaces the first address name character (```$``` for internals) by the prefix ```%internal:```
 
-![views_8.png](/views/views_8.png)
+![views_8.png](../assets/views/views_8.png)
 
 <figcaption   style="line-height:0.8" align = "center"><b><sup><sub>Custom view creation window. The orange highlighted text field is used to specify the name of the view. The blue area on the right permits to select to which gateways / driver type the view can apply. The bottom green zone is the code editor for the view function.</sub></sup></b></figcaption>
 
-![views_9.png](/views/views_9.png)
+![views_9.png](../assets/views/views_9.png)
 
 
 <figcaption   style="line-height:0.8" align = "center"><b><sup><sub>Here the custom view named "newView" is activated and compared to the default view. It replaces the first character of the address name "$" with the string "%internal:". </sub></sup></b></figcaption>

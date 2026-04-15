@@ -28,7 +28,7 @@ Once connected to the VPN, you will have access to the entire remote network con
 2. Select the host your want to add an IKEv2 VPN Connection
 3. Insert connnection
 
-![cloud-hostconnection.png](/vpn/cloud-hostconnection.png)
+![cloud-hostconnection.png](../../assets/vpn/cloud-hostconnection.png)
 
 1. Set a name to your connection
 2. Enable it
@@ -47,7 +47,7 @@ Once connected to the VPN, you will have access to the entire remote network con
 3. Select the server you want to connect
 4. Select the type of certificate you want to download
 
-![cloud-connection-vpn-ikev2-session-certs.png](/connection/cloud-connection-vpn-ikev2-session-certs.png)
+![cloud-connection-vpn-ikev2-session-certs.png](../../assets/connection/cloud-connection-vpn-ikev2-session-certs.png)
 
 ## <a name="host-connection"></a>Host Connection
 
@@ -56,7 +56,7 @@ Once connected to the VPN, you will have access to the entire remote network con
 3. Find your Host Connection 
 4. Click on download
 
-![cloud-hostconnection-pptp-download.png](/vpn/cloud-hostconnection-pptp-download.png)
+![cloud-hostconnection-pptp-download.png](../../assets/vpn/cloud-hostconnection-pptp-download.png)
 ![cloud-connection-vpn-ikev2-download-pannel.png](/connection/cloud-connection-vpn-ikev2-download-pannel.png?ts44ss)
 
 

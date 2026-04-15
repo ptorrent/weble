@@ -15,7 +15,7 @@ Take control of your corporate network security with our enterprise VPN connecti
 
 # Main interface
 
-![weble-connect-interface.png](/weble-connect/weble-connect-interface.png)
+![weble-connect-interface.png](../assets/weble-connect/weble-connect-interface.png)
 
 |ID|description|
 |--|--|
@@ -27,7 +27,7 @@ Take control of your corporate network security with our enterprise VPN connecti
 |6|Bandwidth used by the VPN interface.|
 
 # Profile
-![weble-connect-profile.png](/weble-connect/weble-connect-profile.png)
+![weble-connect-profile.png](../assets/weble-connect/weble-connect-profile.png)
 
 
 1) Your name and your VPN IP address.
@@ -85,7 +85,7 @@ PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8v
 
 ## Create tunnel
 
-![weble-connect-host-create-tunnel.png](/weble-connect/weble-connect-host-create-tunnel.png)
+![weble-connect-host-create-tunnel.png](../assets/weble-connect/weble-connect-host-create-tunnel.png)
 
 See [tunnel connection page](/cloud/connections/tunnel) for configuration settings.
 
@@ -108,14 +108,14 @@ PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8v
 
 |Action|description|printscreen|
 |--|--|---|
-| Connect | This action allows you to open the connection with the remote node. A popup will open with its configuration. | ![weble-connect-tabs-dashboards-native-connect.png](/weble-connect/weble-connect-tabs-dashboards-connect.png) |
-| Connect native | This action will open the native client to connect to the host see `Native connection ` |![weble-connect-tabs-dashboards-connect.png](/weble-connect/weble-connect-tabs-dashboards-native-connect.png) |
+| Connect | This action allows you to open the connection with the remote node. A popup will open with its configuration. | ![weble-connect-tabs-dashboards-native-connect.png](../assets/weble-connect/weble-connect-tabs-dashboards-connect.png) |
+| Connect native | This action will open the native client to connect to the host see `Native connection ` |![weble-connect-tabs-dashboards-connect.png](../assets/weble-connect/weble-connect-tabs-dashboards-native-connect.png) |
 
 If VPN on demand is enabled for the host, an additional option will be displayed.
 
 |Action|description|printscreen|
 |--|--|---|
-| Active VPn for... | Activate VPN for a period, see [vpn-on-demand](/cloud/vpn/on-demand) |![weble-connect-tabs-dashboards-on-demand.png](/weble-connect/weble-connect-tabs-dashboards-on-demand.png)|
+| Active VPn for... | Activate VPN for a period, see [vpn-on-demand](/cloud/vpn/on-demand) |![weble-connect-tabs-dashboards-on-demand.png](../assets/weble-connect/weble-connect-tabs-dashboards-on-demand.png)|
 
 
 
@@ -134,14 +134,14 @@ PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8v
 
 |Action|description|printscreen|
 |--|--|---|
-| Connect | This action allows you to open a tunnel with the remote node. A popup will open with its configuration. |![weble-connect-tabs-dashboards-native-connect.png](/weble-connect/weble-connect-tabs-dashboards-connect.png)
-| Connect native | This action will open the native client to connect to the host see `Native connection ` | ![weble-connect-tabs-dashboards-connect.png](/weble-connect/weble-connect-tabs-dashboards-native-connect.png) |
+| Connect | This action allows you to open a tunnel with the remote node. A popup will open with its configuration. |![weble-connect-tabs-dashboards-native-connect.png](../assets/weble-connect/weble-connect-tabs-dashboards-connect.png)
+| Connect native | This action will open the native client to connect to the host see `Native connection ` | ![weble-connect-tabs-dashboards-connect.png](../assets/weble-connect/weble-connect-tabs-dashboards-native-connect.png) |
 
 If VPN on demand is enabled for the host, an additional option will be displayed.
 
 |Action|description|printscreen|
 |--|--|---|
-| Active VPn for... | Activate VPN for a period, see [vpn-on-demand](/cloud/vpn/on-demand) |![weble-connect-tabs-dashboards-on-demand.png](/weble-connect/weble-connect-tabs-dashboards-on-demand.png)|
+| Active VPn for... | Activate VPN for a period, see [vpn-on-demand](/cloud/vpn/on-demand) |![weble-connect-tabs-dashboards-on-demand.png](../assets/weble-connect/weble-connect-tabs-dashboards-on-demand.png)|
 
 
 # Native connection 
@@ -176,7 +176,7 @@ WC_TIGHTVNCVIEWER_PATH="C:\Program Files\TightVNC\tvnviewer.exe"
 
 The application version is displayed in the application header.
 
-![weble-connect-header-version.png](/weble-connect/weble-connect-header-version.png)
+![weble-connect-header-version.png](../assets/weble-connect/weble-connect-header-version.png)
 
 The version number is separated into two parts.
 

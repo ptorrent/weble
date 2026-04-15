@@ -5,7 +5,7 @@ path: iot/drivers/saia
 ---
 
 <center>
-<img src="/drivers/saia_logo.png" width=250/>
+<img src="../../assets/drivers/saia_logo.png" width=250/>
 </center>
 
 The SAIA driver communicates with **Saia-Burgess PCD** controllers (now SBC / Honeywell) using the **Ether S-Bus** protocol over UDP. It is similar in concept to Modbus — the gateway acts as a client that reads and writes registers, flags, inputs, and outputs on the PCD controller.
@@ -19,7 +19,7 @@ The driver supports:
 - **SAIA CSV/XLS import**: import address lists directly from SAIA PG5 project export files.
 
 <center>
-<img src="/drivers/saia_1.svg" width=680/>
+<img src="../../assets/drivers/saia_1.svg" width=680/>
 </center>
 
 &nbsp;

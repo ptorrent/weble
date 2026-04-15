@@ -31,7 +31,7 @@ Each user has a personal **dashboard** displaying the connections they have been
 1. Log in to the Weble Cloud.
 2. Click on **Dashboard** in the left panel.
 
-![cloud-session-dashboard.png](/connection/cloud-session-dashboard.png)
+![cloud-session-dashboard.png](../../assets/connection/cloud-session-dashboard.png)
 
 &nbsp;
 
@@ -43,17 +43,17 @@ There are several ways to create connections. The first method is through the **
 
 1. Navigate to the **Host management** page.
 
-![host-connection.png](/connection/host-connection.png)
+![host-connection.png](../../assets/connection/host-connection.png)
 
 2. Click on **Connections** in the host actions menu.
 
-![host-connection-2.png](/connection/host-connection-2.png)
+![host-connection-2.png](../../assets/connection/host-connection-2.png)
 
 3. Configure the connection parameters.
 
-![host-connection-3.png](/connection/host-connection-3.png)
+![host-connection-3.png](../../assets/connection/host-connection-3.png)
 
-![host-connection-4.png](/connection/host-connection-4.png)
+![host-connection-4.png](../../assets/connection/host-connection-4.png)
 
 For protocol-specific configuration details, refer to: [FTP](/en/cloud/connections/ftp), [RDP](/en/cloud/connections/rdp), [HTTP](/en/cloud/connections/http), [Tunnel](/en/cloud/connections/tunnel).
 
@@ -68,13 +68,13 @@ By default, users do not have access to any connection unless they have full acc
 1. Go to **Users management**.
 2. Right-click on the user and select **Edit dashboards**.
 
-![cloud-host-dashboard.png](/connection/cloud-host-dashboard.png)
+![cloud-host-dashboard.png](../../assets/connection/cloud-host-dashboard.png)
 
 3. A panel opens showing available connections for this user.
 4. Search for the connection you want to assign.
 5. **Drag and drop** the connection onto the user's dashboard table.
 
-![cloud-host-connection-to-dashboard.png](/connection/cloud-host-connection-to-dashboard.png)
+![cloud-host-connection-to-dashboard.png](../../assets/connection/cloud-host-connection-to-dashboard.png)
 
 The user will now see this connection on their dashboard.
 

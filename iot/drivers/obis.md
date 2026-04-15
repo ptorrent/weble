@@ -5,7 +5,7 @@ path: iot/drivers/obis
 ---
 
 <center>
-<img src="/drivers/obis_logo.svg" width=420/>
+<img src="../../assets/drivers/obis_logo.svg" width=420/>
 </center>
 
 OBIS (Object Identification System) is the standardized addressing scheme defined by IEC 62056 for energy meters. The *Weble* universal gateway OBIS driver reads data from smart meters and energy meters using several IEC 62056 sub-protocols over serial, TCP, or HTTP connections.

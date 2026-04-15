@@ -9,12 +9,12 @@ This short article describes how to send email alerts when one of the gateway dr
 ## SMTP Gateway configuration
 In order to send email alerts, the **SMTP client** can be configured. The SMTP parameters will depend on your email provider (**Host**, **Port**, and **Secure** parameters) and your email account (**Username** and **Password** parameters).
 
-![emailgwstatusalert2.png](/articles/emailgwstatusalert1.png)
+![emailgwstatusalert2.png](../../assets/articles/emailgwstatusalert1.png)
 
 ## Route creation
 In the route you have to set the route **Type** to **gateway status**. The **Source Gateway** is in this example is a modbus gateway named **MCR**. When this gateway status (`disconnected`, `pending`, `connecting`, `connected`) changes, it triggers the execution of the route, and the routing function is called. Finally the **Destination Address** is the email address of the alert recipient.
 
-![emailgwstatusalert2.png](/articles/emailgwstatusalert2.png)
+![emailgwstatusalert2.png](../../assets/articles/emailgwstatusalert2.png)
 
 ## Routing function
 
@@ -89,7 +89,7 @@ function (status, source, callback) {
 In some protocols such as modbus RTU master, if one slave device does not reply it will not cause the whole driver to crash. In this case in order to generate alarms, it is possible to use the address status of one slave register that is regularly polled / read by the modbus master driver. 
 
 The route should look like the example below, with route **type** set to ```status```.  
-![emailgwstatusalerts3.png](/articles/emailgwstatusalerts3.png)
+![emailgwstatusalerts3.png](../../assets/articles/emailgwstatusalerts3.png)
 
 And the **Source value** routing function can be as follow
 

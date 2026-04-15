@@ -67,7 +67,7 @@ Groups allow multiple DALI Devices on the same line to be grouped together which
 Each DALI device can be assigned membership to a group or multiple groups. This grouping allows commands to be sent out in groups with all members of the group reacting to one individual group command. If a device is not part of the group it will be ignored.
 
 
-![dalifor_groups_1200x1029.png](/drivers/dalifor_groups_1200x1029.png)
+![dalifor_groups_1200x1029.png](../../assets/drivers/dalifor_groups_1200x1029.png)
 
 ### Scene address
 > %dali:[0-9][0-9]/**S[0-9][0-9]**
@@ -75,7 +75,7 @@ Each DALI device can be assigned membership to a group or multiple groups. This 
 
 A scene is a configurable arc level that can be applied to Electronic Control Gear(ECG). An ECG can have up to 12 scene-values. Scenes can be given a label for each scene for each DALI group. When a scene command is sent across the DALI line, every DALI device receives the command and checks it’s memory. If it has a stored action the DALI device will perform the action, otherwise, it will ignore the command.
 
-![dalifor_scenes-groups_1200x1029.png](/drivers/dalifor_scenes-groups_1200x1029.png)
+![dalifor_scenes-groups_1200x1029.png](../../assets/drivers/dalifor_scenes-groups_1200x1029.png)
 ## Supported methods
 |method|address|description|
 |---|---|---|
@@ -154,21 +154,21 @@ To adjust the brightness intensity of a ballast, write to this address with a va
  
 ## Commissioning devices
 
-![dali-commissioning.png](/drivers/dali-commissioning.png)
+![dali-commissioning.png](../../assets/drivers/dali-commissioning.png)
 
 > Commissionning won't overwrite existing addresses. If you wish to reset the existing adrseses, go here
 {.is-info}
 
 ## Scan existing devices
 
-![dali-commissioning.png](/drivers/dali-commissioning.png)
+![dali-commissioning.png](../../assets/drivers/dali-commissioning.png)
 
 > Commissionning won't overwrite existing addresses. If you wish to reset the existing adrseses, go here
 {.is-info}
 
 ## Reset existing devices
 
-![dali-commissioning.png](/drivers/dali-commissioning.png)
+![dali-commissioning.png](../../assets/drivers/dali-commissioning.png)
 
 > Commissionning won't overwrite existing addresses. If you wish to reset the existing adrseses, go here
 {.is-info}
@@ -338,7 +338,7 @@ By reading this address, the system will send the request for 'NUMBER_OF_INSTANC
 
 To retrieve all the parameters of an instance, send a read request to the specific instance in question.
 
-![dali-device-instance-read.png](/drivers/dali-device-instance-read.png)
+![dali-device-instance-read.png](../../assets/drivers/dali-device-instance-read.png)
 
 ## Device instance scheme
 
@@ -396,10 +396,10 @@ To change the address of a ballast or device, write the desired address in the c
 To physically identify a device, write a value in seconds to the corresponding address of the ballast or device you want to identify. The value represents the number of seconds during which the device can be physically identified. The identification process may vary depending on the manufacturer, but typically, lights will flash, and the devices will have a blinking LED during this phase
 
 ### DALI 1
-![dali-identifiy.png](/drivers/dali-identifiy.png)
+![dali-identifiy.png](../../assets/drivers/dali-identifiy.png)
 
 ### DALI 2
-![dali-identifiy-device.png](/drivers/dali-identifiy-device.png)
+![dali-identifiy-device.png](../../assets/drivers/dali-identifiy-device.png)
 
 
 ## How to change the group membership of device/gear
@@ -412,7 +412,7 @@ To physically identify a device, write a value in seconds to the corresponding a
 
 
 ## How to change event scheme ?
-![dali-device-scheme.png](/drivers/dali-device-scheme.png)
+![dali-device-scheme.png](../../assets/drivers/dali-device-scheme.png)
 > To configure the scheme as 'device_group,' make sure the device belongs to a group.
 {.is-warning}
 

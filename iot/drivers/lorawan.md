@@ -15,7 +15,7 @@ This is useful for:
 - **Low-bandwidth telemetry** — periodically transmit key values when full internet connectivity is not available or too expensive.
 
 <center>
-<img src="/drivers/lorawan_1.svg" width=680/>
+<img src="../../assets/drivers/lorawan_1.svg" width=680/>
 </center>
 
 &nbsp;

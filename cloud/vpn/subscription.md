@@ -19,7 +19,7 @@ When a node is connected to the internet, it will attempt to register on one of 
 
 When a node, for any reason, has lost its configuration, it will attempt to reset itself on the server. When this occurs, the node will appear in red on the administration page. Manual intervention will be required to authorize the node for initialization.
 
-![cloud-host-reinitialisation.png](/vpn/cloud-host-reinitialisation.png)
+![cloud-host-reinitialisation.png](../../assets/vpn/cloud-host-reinitialisation.png)
 
 After authorizing the registration, the node will do a [registration procedure](/cloud/vpn/subscription) and regenerate a private/public key pair. 
 

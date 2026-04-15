@@ -14,7 +14,7 @@ The operation of gateways requires licensing, and command references are separat
 
 Routes and gateway monitoring are also available from this menu.
 
-![gateways-pannel.png](/gateways/gateways-pannel.png)
+![gateways-pannel.png](../assets/gateways/gateways-pannel.png)
 
 ## Insert a gateway
 
@@ -35,10 +35,10 @@ Click an existing gateway in the list to open its configuration form. Every fiel
 {.is-warning}
 
 
-![gateways-edit-2.png](/gateways/gateways-edit-2.png)
+![gateways-edit-2.png](../assets/gateways/gateways-edit-2.png)
 
 ## Start a gateway
-![gateways-start.png](/gateways/gateways-start.png)
+![gateways-start.png](../assets/gateways/gateways-start.png)
 
 By starting a gateway, it means that the gateway is now active. When the system restarts, the gateway will be automatically restarted.
 
@@ -47,11 +47,11 @@ By starting a gateway, it means that the gateway is now active. When the system 
 
 
 ## Restart a gateway
-![gateways-restart.png](/gateways/gateways-restart.png)
+![gateways-restart.png](../assets/gateways/gateways-restart.png)
 
 
 ## Stop a gateway
-![gateways-stop.png](/gateways/gateways-stop.png)
+![gateways-stop.png](../assets/gateways/gateways-stop.png)
 
 > A stopped gateway will have a red background.
 > {.is-info}

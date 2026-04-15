@@ -5,7 +5,7 @@ path: iot/drivers/http
 ---
 
 <center>
-<img src="/drivers/http_logo.svg" width=400/>
+<img src="../../assets/drivers/http_logo.svg" width=400/>
 </center>
 
 The HTTP/HTTPS driver provides a versatile HTTP **server** and **client** implementation for the *Weble* universal gateway. It enables bidirectional communication over HTTP and WebSocket protocols, making it ideal for REST API integrations, webhook receivers, real-time data streaming, and **custom web-based visualizations**.
@@ -16,7 +16,7 @@ The driver supports two main modes:
 - **Client mode**: sends HTTP requests to external APIs and services, with support for polling, custom headers, and multiple authentication methods (Basic, OAuth2).
 
 <center>
-<img src="/drivers/http_1.svg" width=700/>
+<img src="../../assets/drivers/http_1.svg" width=700/>
 </center>
 
 &nbsp;

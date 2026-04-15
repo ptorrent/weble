@@ -136,7 +136,7 @@ path: cloud/version
 
 * improvement: Removing white space in 2FA code
 * feat: New column in host managment `Groups` :
-![weble-connect-hosts-grid-groups.png](/cloud/weble-connect-hosts-grid-groups.png)
+![weble-connect-hosts-grid-groups.png](../assets/cloud/weble-connect-hosts-grid-groups.png)
 * fix: Weble SMTP server is used if not set in the company.
 * fix: Proxy was redirecting some request incorrectly.
 * fix: Gettings public key from Weble Connect was not working if the server was busy.

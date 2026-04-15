@@ -20,50 +20,50 @@ This chapter is a beginner tutorial that shows how to route values between diffe
 
 The gateways pannel is the heart of the product, it permits to insert new gateways, many protocols are supported (KNX, MQTT, Modbus, Bacnet, Mbus, OPCUA, ADS, SMTP, ...) and new ones are regulary added into the software updates. The list of all gateways is displayed on the left pannel, and appears in green color if they are active and connected. By clicking on a gateway, it opens the selected gateway tab which lets you see and configure its addresses. There is no fixed limit in the number of gateways or addresses, although they do consume *RAM* and *CPU* ressources. At the bottom of the gateway list, there is a button `Routes list` which lets you open the routing table.
 
-![routes_4.png](/routes/routes_4.png)
+![routes_4.png](../assets/routes/routes_4.png)
 
 ## 1.2 Creating a Route with drag & drop
 
 For beginners it is easy to create new routes by drag & dropping the source address on the destination address. To do so you source gateway tab (here the **modbus** tab) and your destination gateway tab (here the **bacnet** tab). It is possible to layout the tabs in two different pannels as shown in the screenshot  below, and then to drag your source address (here `%M1`) to your destination address (here `%bac:local/analogValue:1`).
 
-![routes_5.png](/routes/routes_5.png)
+![routes_5.png](../assets/routes/routes_5.png)
 
 Once you the drag & drop is released, a popup window containing the route creation menu appears. From this menu, you can configure the different parameters of the route. Once your route is configured, you can click the **Save** button to validate the creation of the route, or the **Cancel** button to abort the operation.
 
-![routes_6.png](/routes/routes_6.png)
+![routes_6.png](../assets/routes/routes_6.png)
 
 After creation, the route appears in the routing table. The routing table can contain any number of routes. In this example, the modbus register is simply routed to the bacnet analogValue object:
 `%M1 → %bac:local/analogValue:1`
 
-![routes_7.png](/routes/routes_7.png)
+![routes_7.png](../assets/routes/routes_7.png)
 
 ## 1.3 The Routing Table
 
 route parameters can be updated directly from the routing table (live updates)
 
-![routes_8.png](/routes/routes_8.png)
+![routes_8.png](../assets/routes/routes_8.png)
 
 From the route context menu (right click), it is possible to delete the route, update the route (it opens the route update popup window), or duplicate the route. 
-![routes_9.png](/routes/routes_9.png)
+![routes_9.png](../assets/routes/routes_9.png)
 
 The routes can be edited by selecting multiple routes (ticks on the **Name** column) and then by opening the **Selection** menu. It is useful to remove or update multiple routes at once (bulk updates).
 
 
-![routes_10.png](/routes/routes_10.png)
+![routes_10.png](../assets/routes/routes_10.png)
 
 There is two main views for the routing table, the default **Live table**, and  the **Spreadsheet**. The spreadsheet is similar to **Microsoft Excel** spreadsheets and is useful to update multiple parameters at once, or to copy paste routes.
 
-![routes_12.png](/routes/routes_12.png)
-![routes_13.png](/routes/routes_13.png)
+![routes_12.png](../assets/routes/routes_12.png)
+![routes_13.png](../assets/routes/routes_13.png)
 
 
 The **import** and **export** supports two file formats : `CSV` and `JSON`. From the export menu it is possible to export uniquely the selected routes, or all the routes. 
 
-![routes_11.png](/routes/routes_11.png)
+![routes_11.png](../assets/routes/routes_11.png)
 
 Some technicians update their routing file with *Microsoft Excel* by importing and editing the `CSV` file. Once the work is finished, they can exort the file from *Excel* and then import it back into the device. The screenshot below shows the procedure to import the CSV data into *Excel*.
 
-![routes_14.png](/routes/routes_14.png)
+![routes_14.png](../assets/routes/routes_14.png)
 
 The figure below is the `JSON` file generated when exporting the routes. This file format can be used for backups or by programmers to process the data in custom scripts.
 
@@ -187,7 +187,7 @@ If the field is left empty, then the original value is simply routed without alt
 1.	**Constant** : the source address value is replaced (overwritten) by a constant fixed value. This constant can be a binary, a numerical value, a string, or a `JSON` object. 
 2.	**Address** : the source address value is replaced by the present value of another address (such as `%M3` or `%bac:local/analogValue:2`).
 3. 	**Blockly diagram** : the  [Blockly page](/iot/blockly)  describes how to use block diagrams to design routing functions without having programming language skills. The diagram below simply divides the routed value by *100* (unit conversions).
-![blockly_3.png](/blockly/blockly_3.png)
+![blockly_3.png](../assets/blockly/blockly_3.png)
 4.	**JavaScript function** : in this case the source is a function that takes as parameter the routed value, process it, and returns the new transformed value. If the function returns nothing, the routing is aborted (conditional routing). Here is below a function that doesn’t route values smaller or equal to 0, and multiple by 2 values greater than 0 (it means that a source value of 2 becomes 4 at the destination, and so on). 
 
 ```javascript
@@ -209,9 +209,9 @@ function functionXYZ(newValue, sourceAddress, destinationAddress, info){
 
 Note that functions can be stored in a gateway of type **internal** in addresses starting with `$` as such as `$functionXYZ`. To ensure that your function is not lost after a device reboot, it is needed to set the address **Store Value** parameter to **always**. Once the function is stored inside the address, it can be used in multiple routes by writing the name of the address (`$functionXYZ`) in the route **source value** parameter. 
 
-![routes_2.png](/routes/routes_2.png)
+![routes_2.png](../assets/routes/routes_2.png)
 
-![routes_3.png](/routes/routes_3.png)
+![routes_3.png](../assets/routes/routes_3.png)
 
 
 The source value is only used when the routing direction is from source to destination (see <a href="#HEADER2_6">next section 2.6</a>). Note that reversed routing (from destination to source) uses the opposite parameter **Destination Value** (<a href="#HEADER2_9">section 2.9</a>).

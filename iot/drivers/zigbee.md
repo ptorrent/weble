@@ -5,7 +5,7 @@ path: iot/drivers/zigbee
 ---
 
 <center>
-<img src="/drivers/zigbee_1.svg" width=400/>
+<img src="../../assets/drivers/zigbee_1.svg" width=400/>
 </center>
 
 Zigbee is an IEEE 802.15.4-based specification for a suite of high-level communication protocols used to create personal area networks with small, low-power digital radios. It is widely used for home automation, smart lighting, sensors, and other low-power low-bandwidth wireless applications.
@@ -18,7 +18,7 @@ The driver provides two interfaces:
 - **UI tab**: embeds the full **zigbee2mqtt web interface** in an iframe, allowing device pairing, configuration, network visualization, OTA updates, and all other zigbee2mqtt features directly from the gateway interface.
 
 <center>
-<img src="/drivers/zigbee_2.svg" width=700/>
+<img src="../../assets/drivers/zigbee_2.svg" width=700/>
 </center>
 
 &nbsp;

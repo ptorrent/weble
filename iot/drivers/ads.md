@@ -5,7 +5,7 @@ path: iot/drivers/ads
 ---
 
 <center>
-<img src="/drivers/ads_logo.svg" width=400/>
+<img src="../../assets/drivers/ads_logo.svg" width=400/>
 </center>
 
 The ADS (Automation Device Specification) driver communicates with **Beckhoff** TwinCAT PLCs and controllers using the ADS protocol over TCP/IP. ADS is the transport layer within the TwinCAT system, enabling data exchange between software modules, PLCs, NCs, and external devices.

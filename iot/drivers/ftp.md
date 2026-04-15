@@ -5,7 +5,7 @@ path: iot/drivers/ftp
 ---
 
 <center>
-<img src="/drivers/ftp_1.svg" width=650/>
+<img src="../../assets/drivers/ftp_1.svg" width=650/>
 </center>
 
 The File Transfer Protocol (FTP) is a standard communication protocol used for the transfer of computer files from a server to a client. The SSH File Transfer Protocol (SFTP) is similar but operates over SSH for added security.

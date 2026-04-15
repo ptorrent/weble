@@ -18,9 +18,9 @@ The easiest method is to use the native block covOverTime and a more advanced an
 
 With this approach, by editing the route ```Source value``` field, the **covOverTime** (**C**hange **O**f **V**alue **over time**) block can be added. The time unit can be selected (millisecond, second, minute, hour, day). For example to convert ```m3``` to ```m3/h``` or ```kWh``` to ```kW``` the unit **hour** needs to be selected.
 
-![covovertime2.png](/articles/covovertime.png)
+![covovertime2.png](../../assets/articles/covovertime.png)
 
-![covovertime2.png](/articles/covovertime2.png)
+![covovertime2.png](../../assets/articles/covovertime2.png)
 
 ## 1.2 custom function code
 It is possible to achieve the same result by designing a custom Javascript function. in the routing function, the ```options.functionContext``` is used to store the previous value and its timestamp in order to do the computation. The resulting function (below **m3_to_m3_per_hour**) can be stored in an **internal** gateway and re-used on multiple routes.
@@ -75,11 +75,11 @@ function m3_per_hour_to_m3(v,source,destination,options){
 
 Example of a route
 
-![covovertime3.png](/articles/covovertime3.png)
+![covovertime3.png](../../assets/articles/covovertime3.png)
 
 It is important to store the value of the counter, in case of a reboot.
 
-![covovertime4.png](/articles/covovertime4.png)
+![covovertime4.png](../../assets/articles/covovertime4.png)
 
 
 

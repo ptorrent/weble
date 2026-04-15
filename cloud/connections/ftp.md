@@ -40,7 +40,7 @@ After being properly authenticated, they will see the list of available dashboar
 > The current implementation only allows you to see "host dashboard" connections linked to your account. In the future, you will be able to see "host connections" or even "group dashboards."
 >
 > Be sure to link the "host connection" to your account.
-![ftp-connection-drag.png](/ftp/ftp-connection-drag.png)
+![ftp-connection-drag.png](../../assets/ftp/ftp-connection-drag.png)
 {.is-warning}
 
 
@@ -71,11 +71,11 @@ The FTP/FTPS connection supports 2FA (Two-Factor Authentication). If you have en
 
 This is the typical message received by the FTP proxy after authentication with 2FA enabled. The next step will involve reading your SMS or email.
 
-![ftp-connection-remote.png](/ftp/ftp-connection-2fa.png)
+![ftp-connection-remote.png](../../assets/ftp/ftp-connection-2fa.png)
 
 # Connection parameters
 
-![ftp-connection-2.png](/ftp/ftp-connection-2.png)
+![ftp-connection-2.png](../../assets/ftp/ftp-connection-2.png)
 
 ### label
 The connection label holds significance in identifying it on the FTP proxy. In its absence, the connection ID will be displayed.
@@ -115,12 +115,12 @@ Example of configuration on fileZilla
 {.is-info}
 
 
-![filezilla.png](/ftp/filezilla.png)
+![filezilla.png](../../assets/ftp/filezilla.png)
 
 
 Example of file/directory topology. In this example the connection name is "Test ftp" and the host name is "Weble démo"
 
-![ftp-connection-remote.png](/ftp/ftp-connection-remote.png)
+![ftp-connection-remote.png](../../assets/ftp/ftp-connection-remote.png)
         
 
 

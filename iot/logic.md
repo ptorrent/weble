@@ -11,7 +11,7 @@ The logic module, by the elaboration of simplified logic circuits, is a powerful
 <center>
 <figure>
 
-  <img id="FIGURE_1" src="/logic/logic_1.png" width="600">
+  <img id="FIGURE_1" src="../assets/logic/logic_1.png" width="600">
 
   <figcaption   style="line-height:0.8" align = "center"><b><sup><sub>Figure 1: an email alert containing the text « Storm Alert » is automatically sent when the wind speed measured by the anemometer circulating on the KNX group address KNX 0/2/0 exceeds 30 m/s</sub></sup></b></figcaption>
 
@@ -67,21 +67,21 @@ This manual is divided in two main chapters, first a quick introduction to the l
 
 The following serie of screenshots is a quick tutorial that shows in a step by step manner how to use the interface to create a new logic circuit. In this tutorial a counter incrementing its value every 10 seconds is implemented. The counter value is stored in the internal address ```$counter```, so to make the circuit work without errors it is necessary to first insert a **gateway** of type **internal**, and then start it (refer to the [gateways introduction page](/iot/gateways)  for this preliminary step).
 
-![logic_86.png](/logic/logic_86.png)
+![logic_86.png](../assets/logic/logic_86.png)
 
-![logic_87.png](/logic/logic_87.png)
+![logic_87.png](../assets/logic/logic_87.png)
 
-![logic_88.png](/logic/logic_88.png)
+![logic_88.png](../assets/logic/logic_88.png)
 
-![logic_89.png](/logic/logic_89.png)
+![logic_89.png](../assets/logic/logic_89.png)
 
-![logic_90.png](/logic/logic_90.png)
+![logic_90.png](../assets/logic/logic_90.png)
 
-![logic_91.png](/logic/logic_91.png)
+![logic_91.png](../assets/logic/logic_91.png)
 
-![logic_92.png](/logic/logic_92.png)
+![logic_92.png](../assets/logic/logic_92.png)
 
-![logic_93.png](/logic/logic_93.png)
+![logic_93.png](../assets/logic/logic_93.png)
 
 
 <h1 id="HEADER2" class="line">2.	Logic circuits</h1>
@@ -118,13 +118,13 @@ The gates are divided into the following categories :
   
 |Gates by Groups  |      |      |      |      |
 |------|------|------|------|------|
-| **Logic gates**  |   ![logic_2.png](/logic/logic_2.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>AND</sub></sup></b></figcaption>   |    ![logic_3.png](/logic/logic_3.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>OR</sub></sup></b></figcaption>      |  ![logic_4.png](/logic/logic_4.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>XOR</sub></sup></b></figcaption>   |  ![logic_5.png](/logic/logic_5.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>NOT</sub></sup></b></figcaption>   |
-|      |  ![logic_6.png](/logic/logic_6.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Constant</sub></sup></b></figcaption>    |    ![logic_7.png](/logic/logic_7.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Calculus</sub></sup></b></figcaption>       |  ![logic_8.png](/logic/logic_8.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Expression</sub></sup></b></figcaption> |   |
-|  **Triggers**    |  ![logic_9.png](/logic/logic_9.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Address</sub></sup></b></figcaption>    |      ![logic_10.png](/logic/logic_10.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Timer</sub></sup></b></figcaption>      |  ![logic_11.png](/logic/logic_11.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Receiver</sub></sup></b></figcaption>   |   |
-|  **Actuators**    |  ![logic_12.png](/logic/logic_12.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Write</sub></sup></b></figcaption>    |      ![logic_13.png](/logic/logic_13.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Read</sub></sup></b></figcaption>     |  ![logic_14.png](/logic/logic_14.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Emitter</sub></sup></b></figcaption> |   |
-|  **Flow Controllers**    |  ![logic_15.png](/logic/logic_15.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Join</sub></sup></b></figcaption>    |      ![logic_16.png](/logic/logic_16.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Split</sub></sup></b></figcaption>     |  ![logic_17.png](/logic/logic_17.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Switch</sub></sup></b></figcaption> |    ![logic_18.png](/logic/logic_18.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Output Selection</sub></sup></b></figcaption> |
-|    |  ![logic_19.png](/logic/logic_19.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Input Selection</sub></sup></b></figcaption>    |      ![logic_20.png](/logic/logic_20.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Filter</sub></sup></b></figcaption>     |  ![logic_21.png](/logic/logic_21.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Delay</sub></sup></b></figcaption> |    ![logic_22.png](/logic/logic_22.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Buffer</sub></sup></b></figcaption> |
-|  **Other Gates**    |  ![logic_23.png](/logic/logic_23.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Group</sub></sup></b></figcaption>    |      ![logic_24.png](/logic/logic_24.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Fusion</sub></sup></b></figcaption>     |  ![logic_25.png](/logic/logic_25.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Scission</sub></sup></b></figcaption> |  ![logic_26.png](/logic/logic_26.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Programmable</sub></sup></b></figcaption> |
+| **Logic gates**  |   ![logic_2.png](../assets/logic/logic_2.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>AND</sub></sup></b></figcaption>   |    ![logic_3.png](../assets/logic/logic_3.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>OR</sub></sup></b></figcaption>      |  ![logic_4.png](../assets/logic/logic_4.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>XOR</sub></sup></b></figcaption>   |  ![logic_5.png](../assets/logic/logic_5.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>NOT</sub></sup></b></figcaption>   |
+|      |  ![logic_6.png](../assets/logic/logic_6.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Constant</sub></sup></b></figcaption>    |    ![logic_7.png](../assets/logic/logic_7.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Calculus</sub></sup></b></figcaption>       |  ![logic_8.png](../assets/logic/logic_8.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Expression</sub></sup></b></figcaption> |   |
+|  **Triggers**    |  ![logic_9.png](../assets/logic/logic_9.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Address</sub></sup></b></figcaption>    |      ![logic_10.png](../assets/logic/logic_10.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Timer</sub></sup></b></figcaption>      |  ![logic_11.png](../assets/logic/logic_11.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Receiver</sub></sup></b></figcaption>   |   |
+|  **Actuators**    |  ![logic_12.png](../assets/logic/logic_12.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Write</sub></sup></b></figcaption>    |      ![logic_13.png](../assets/logic/logic_13.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Read</sub></sup></b></figcaption>     |  ![logic_14.png](../assets/logic/logic_14.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Emitter</sub></sup></b></figcaption> |   |
+|  **Flow Controllers**    |  ![logic_15.png](../assets/logic/logic_15.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Join</sub></sup></b></figcaption>    |      ![logic_16.png](../assets/logic/logic_16.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Split</sub></sup></b></figcaption>     |  ![logic_17.png](../assets/logic/logic_17.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Switch</sub></sup></b></figcaption> |    ![logic_18.png](../assets/logic/logic_18.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Output Selection</sub></sup></b></figcaption> |
+|    |  ![logic_19.png](../assets/logic/logic_19.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Input Selection</sub></sup></b></figcaption>    |      ![logic_20.png](../assets/logic/logic_20.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Filter</sub></sup></b></figcaption>     |  ![logic_21.png](../assets/logic/logic_21.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Delay</sub></sup></b></figcaption> |    ![logic_22.png](../assets/logic/logic_22.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Buffer</sub></sup></b></figcaption> |
+|  **Other Gates**    |  ![logic_23.png](../assets/logic/logic_23.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Group</sub></sup></b></figcaption>    |      ![logic_24.png](../assets/logic/logic_24.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Fusion</sub></sup></b></figcaption>     |  ![logic_25.png](../assets/logic/logic_25.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Scission</sub></sup></b></figcaption> |  ![logic_26.png](../assets/logic/logic_26.png)<figcaption style="line-height:0.8" align = "center"><b><sup><sub>Programmable</sub></sup></b></figcaption> |
 
 <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Table 1: overview by categories of all available gates.</sub></sup></b></figcaption>
 
@@ -146,16 +146,16 @@ As you can notice on <a href="#FIGURE_2">Figure 2</a>, it is possible to reverse
 <span id="TABLE_2"></span>
 | Logic Function | European Style | American Style |  Truth table 
 |---|---|---|---|
-| AND (n → <b><span style="color:#FF4500">1</span></b>) <figcaption style="line-height:0.8"><b><sup><sub><br>Outputs <b><span style="color:#FF4500">1</span></b> only if all inputs equals <span style="color:#FF4500">1</span>.</sub></sup></b></figcaption>| ![logic_27.png](/logic/logic_27.png) | ![logic_28.png](/logic/logic_28.png)  | <b><sup><sub><table><td>a</td><td>b</td><td>s</td></tr><tr style="color:#FF4500"><td>0</td><td>0</td><td>0</td></tr><tr style="color:#FF4500"><td>0</td><td>1</td><td>0</td></tr><tr style="color:#FF4500"><td>1</td><td>0</td><td>0</td></tr><tr style="color:#FF4500"><td>1</td><td>1</td><td>1</td></tr></table></sub></sup></b> | 
-| OR (n → <b><span style="color:#FF4500">1</span></b>) <figcaption style="line-height:0.8"><b><sup><sub><br>Outputs <b><span style="color:#FF4500">1</span></b> only if at least one of the inputs equals <b><span style="color:#FF4500">1</span>.</b></sub></sup></b></figcaption>| ![logic_29.png](/logic/logic_29.png) | ![logic_30.png](/logic/logic_30.png)  | <b><sup><sub><table><td>a</td><td>b</td><td>s</td></tr><tr style="color:#FF4500"><td>0</td><td>0</td><td>0</td></tr><tr style="color:#FF4500"><td>0</td><td>1</td><td>1</td></tr><tr style="color:#FF4500"><td>1</td><td>0</td><td>1</td></tr><tr style="color:#FF4500"><td>1</td><td>1</td><td>1</td></tr></table></sub></sup></b> | 
-| XOR (n → <b><span style="color:#FF4500">1</span></b>) <figcaption style="line-height:0.8"><b><sup><sub><br>Exclusive OR. Outputs <b><span style="color:#FF4500">1</span></b> if exactly one of the inputs equals <b><span style="color:#FF4500">1</span></b>.</sub></sup></b></figcaption> | ![logic_31.png](/logic/logic_31.png) | ![logic_32.png](/logic/logic_32.png)  | <b><sup><sub><table><td>a</td><td>b</td><td>s</td></tr><tr style="color:#FF4500"><td>0</td><td>0</td><td>0</td></tr><tr style="color:#FF4500"><td>0</td><td>1</td><td>1</td></tr><tr style="color:#FF4500"><td>1</td><td>0</td><td>1</td></tr><tr style="color:#FF4500"><td>1</td><td>1</td><td>0</td></tr></table></sub></sup></b> | 
+| AND (n → <b><span style="color:#FF4500">1</span></b>) <figcaption style="line-height:0.8"><b><sup><sub><br>Outputs <b><span style="color:#FF4500">1</span></b> only if all inputs equals <span style="color:#FF4500">1</span>.</sub></sup></b></figcaption>| ![logic_27.png](../assets/logic/logic_27.png) | ![logic_28.png](../assets/logic/logic_28.png)  | <b><sup><sub><table><td>a</td><td>b</td><td>s</td></tr><tr style="color:#FF4500"><td>0</td><td>0</td><td>0</td></tr><tr style="color:#FF4500"><td>0</td><td>1</td><td>0</td></tr><tr style="color:#FF4500"><td>1</td><td>0</td><td>0</td></tr><tr style="color:#FF4500"><td>1</td><td>1</td><td>1</td></tr></table></sub></sup></b> | 
+| OR (n → <b><span style="color:#FF4500">1</span></b>) <figcaption style="line-height:0.8"><b><sup><sub><br>Outputs <b><span style="color:#FF4500">1</span></b> only if at least one of the inputs equals <b><span style="color:#FF4500">1</span>.</b></sub></sup></b></figcaption>| ![logic_29.png](../assets/logic/logic_29.png) | ![logic_30.png](../assets/logic/logic_30.png)  | <b><sup><sub><table><td>a</td><td>b</td><td>s</td></tr><tr style="color:#FF4500"><td>0</td><td>0</td><td>0</td></tr><tr style="color:#FF4500"><td>0</td><td>1</td><td>1</td></tr><tr style="color:#FF4500"><td>1</td><td>0</td><td>1</td></tr><tr style="color:#FF4500"><td>1</td><td>1</td><td>1</td></tr></table></sub></sup></b> | 
+| XOR (n → <b><span style="color:#FF4500">1</span></b>) <figcaption style="line-height:0.8"><b><sup><sub><br>Exclusive OR. Outputs <b><span style="color:#FF4500">1</span></b> if exactly one of the inputs equals <b><span style="color:#FF4500">1</span></b>.</sub></sup></b></figcaption> | ![logic_31.png](../assets/logic/logic_31.png) | ![logic_32.png](../assets/logic/logic_32.png)  | <b><sup><sub><table><td>a</td><td>b</td><td>s</td></tr><tr style="color:#FF4500"><td>0</td><td>0</td><td>0</td></tr><tr style="color:#FF4500"><td>0</td><td>1</td><td>1</td></tr><tr style="color:#FF4500"><td>1</td><td>0</td><td>1</td></tr><tr style="color:#FF4500"><td>1</td><td>1</td><td>0</td></tr></table></sub></sup></b> | 
 
 <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Table 2: definition of the standard logic gates. The European and American formats are both supported by the interface.</sub></sup></b></figcaption>
 
 &nbsp;
 <span id="FIGURE_2"/>
 
-![logic_33.png](/logic/logic_33.png)
+![logic_33.png](../assets/logic/logic_33.png)
 
 
 
@@ -177,17 +177,17 @@ The logic circuits not only can treat Boolean values. Also, the links connecting
   
 | Description of the logic gate | Graphic  |
 |---|---|
-| NOT (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The inverter gate allows inverting the value circulating on the link. <span style="color:#FF4500">3</span> different kinds of inversion are possible. The binary reverse is <span style="color:#FF4500">0</span> if the input is different from <span style="color:#FF4500">0</span>, and <span style="color:#FF4500">1</span> if the input equals <span style="color:#FF4500">0</span>. The additional inversion is the equivalent of resending on the output –x, where x is the input value. Similarly, the multiplicative inversion equals to resend  <span style="color:#FF4500">1/x</span>.</sub></sup></b></figcaption> | ![logic_34.png](/logic/logic_34.png) |
-| Constant (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The constant overwrites the value currently circulating on the link, by setting a constant, default value on the parameters of the gate. <br><br>Parameters:<br><br><li style="line-height:1.3">Constant value: any kind of value (binary, numerical, string, ...)</li></sub></sup></b></figcaption>| ![logic_35.png](/logic/logic_35.png)  |
-| Calculus (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The computation gate performs a sum (+), a multiplication (×), an arithmetic mean (μ), or even finds the minimum value (min) or the maximum (max) within the inputs. The comparison operators &lt;, &gt;, ≤, ≥, =, ≠ can also be used. In the case of a comparison, the output provides the result on a binary form : 1 (true) / 0 (false). Note : the sum (+) has a double use as it allows also to concatenate different strings (Exhibit 5). <br><br>Parameters:<br><br><li style="line-height:1.3">Operation : sum (+) / multiplication (×) / average (μ) / maximum (max)   / minimum (min)  / less than (&lt;) / more than (&gt;) / smaller or equal than (≤) / more or equal than (≥) / equal (=) / different (≠)</li></sub></sup></b></figcaption> |![logic_36.png](/logic/logic_36.png) |
-| Expression (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The expression gate is less constrained than the Calculus gate, and supports the creation of mathematical equations. You can assign to each input an identifier and hence refer to them in the computation. However, the functionality of this gate is not limited just to mathematical formulas, it can perform a variety of other operations (see Section 2.5.2). <br><br>Parameters:<br><br><li style="line-height:1.3">Expression: here we put the formula  (a+b)/c</li></sub></sup></b></figcaption> | ![logic_41.png](/logic/logic_41.png) |
+| NOT (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The inverter gate allows inverting the value circulating on the link. <span style="color:#FF4500">3</span> different kinds of inversion are possible. The binary reverse is <span style="color:#FF4500">0</span> if the input is different from <span style="color:#FF4500">0</span>, and <span style="color:#FF4500">1</span> if the input equals <span style="color:#FF4500">0</span>. The additional inversion is the equivalent of resending on the output –x, where x is the input value. Similarly, the multiplicative inversion equals to resend  <span style="color:#FF4500">1/x</span>.</sub></sup></b></figcaption> | ![logic_34.png](../assets/logic/logic_34.png) |
+| Constant (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The constant overwrites the value currently circulating on the link, by setting a constant, default value on the parameters of the gate. <br><br>Parameters:<br><br><li style="line-height:1.3">Constant value: any kind of value (binary, numerical, string, ...)</li></sub></sup></b></figcaption>| ![logic_35.png](../assets/logic/logic_35.png)  |
+| Calculus (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The computation gate performs a sum (+), a multiplication (×), an arithmetic mean (μ), or even finds the minimum value (min) or the maximum (max) within the inputs. The comparison operators &lt;, &gt;, ≤, ≥, =, ≠ can also be used. In the case of a comparison, the output provides the result on a binary form : 1 (true) / 0 (false). Note : the sum (+) has a double use as it allows also to concatenate different strings (Exhibit 5). <br><br>Parameters:<br><br><li style="line-height:1.3">Operation : sum (+) / multiplication (×) / average (μ) / maximum (max)   / minimum (min)  / less than (&lt;) / more than (&gt;) / smaller or equal than (≤) / more or equal than (≥) / equal (=) / different (≠)</li></sub></sup></b></figcaption> |![logic_36.png](../assets/logic/logic_36.png) |
+| Expression (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The expression gate is less constrained than the Calculus gate, and supports the creation of mathematical equations. You can assign to each input an identifier and hence refer to them in the computation. However, the functionality of this gate is not limited just to mathematical formulas, it can perform a variety of other operations (see Section 2.5.2). <br><br>Parameters:<br><br><li style="line-height:1.3">Expression: here we put the formula  (a+b)/c</li></sub></sup></b></figcaption> | ![logic_41.png](../assets/logic/logic_41.png) |
 
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Table 3: overview of extended logic gates.</sub></sup></b></figcaption>
   
   &nbsp;
   
   
-   <img id="FIGURE_3" src="/logic/logic_37.png" width="600">
+   <img id="FIGURE_3" src="../assets/logic/logic_37.png" width="600">
 
    &nbsp;
 <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 3: the « + » operator of the computation gate allows to concatenate strings and hence to send by SMS/email the message “wind speed at 31 m/s" when the wind speed is measured at 31 m/s.</sub></sup></b></figcaption>
@@ -205,9 +205,9 @@ The logic circuits not only can treat Boolean values. Also, the links connecting
   
  | Description of the Trigger | Graphic  |
 |---|---|
-| Timer (<span style="font-weight:bold;color:#FF4500">0</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The timer starts a new execution sending a span <span style="color:#FF4500">1</span> on the link at regular time intervals. It also supports execution at a give date (date format), recurring dates, or other recurring occurences specified using the CRON format.<br><br>Parameters:<br><br><li style="line-height:1.3">Repeat: yes/no.</li><li style="line-height:1.3">Time: number of units of time (e.g. 10 secondes). </li><li style="line-height:1.3">Time Unit: second / minute / hour / day.</li></sub></sup></b></figcaption> |  ![logic_38.png](/logic/logic_38.png)|
-| Address (<span style="font-weight:bold;color:#FF4500">0</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>This gate listens to changes on the configured address (here KNX address 0/2/0). It sends to the output the last value emitted by the communication/bus driver.<br><br>Parameters:<br><br><li style="line-height:1.3">Send value at boot: yes/no.</li><li style="line-height:1.3">Play mode: each value / each value change.</li><li style="line-height:1.3">Address: address id or name to listen to.</li></sub></sup></b></figcaption> |  ![logic_39.png](/logic/logic_39.png)|
-  | Receiver (<span style="font-weight:bold;color:#FF4500">0</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The « Emitter » and « Receiver » gates couple allows the creation of "wireless" links. The Receiver gate captures the values transmitted on the channel given by the configured identifier. As soon as a value is emitted by the Emitter gate on the channel, that value is replicated to the Receiver(s) gate output.<br><br>Parameters:<br><br><li style="line-height:1.3">Channel: text key identifying  the reception channel (here "temp").</li><li style="line-height:1.3">Propagation: Internal / External. Defines whether values transmitted by all circuits are captured (External) or, instead, only those transmitted from the same circuit (Internal).</li></sub></sup></b></figcaption> |  ![logic_40.png](/logic/logic_40.png)|
+| Timer (<span style="font-weight:bold;color:#FF4500">0</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The timer starts a new execution sending a span <span style="color:#FF4500">1</span> on the link at regular time intervals. It also supports execution at a give date (date format), recurring dates, or other recurring occurences specified using the CRON format.<br><br>Parameters:<br><br><li style="line-height:1.3">Repeat: yes/no.</li><li style="line-height:1.3">Time: number of units of time (e.g. 10 secondes). </li><li style="line-height:1.3">Time Unit: second / minute / hour / day.</li></sub></sup></b></figcaption> |  ![logic_38.png](../assets/logic/logic_38.png)|
+| Address (<span style="font-weight:bold;color:#FF4500">0</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>This gate listens to changes on the configured address (here KNX address 0/2/0). It sends to the output the last value emitted by the communication/bus driver.<br><br>Parameters:<br><br><li style="line-height:1.3">Send value at boot: yes/no.</li><li style="line-height:1.3">Play mode: each value / each value change.</li><li style="line-height:1.3">Address: address id or name to listen to.</li></sub></sup></b></figcaption> |  ![logic_39.png](../assets/logic/logic_39.png)|
+  | Receiver (<span style="font-weight:bold;color:#FF4500">0</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The « Emitter » and « Receiver » gates couple allows the creation of "wireless" links. The Receiver gate captures the values transmitted on the channel given by the configured identifier. As soon as a value is emitted by the Emitter gate on the channel, that value is replicated to the Receiver(s) gate output.<br><br>Parameters:<br><br><li style="line-height:1.3">Channel: text key identifying  the reception channel (here "temp").</li><li style="line-height:1.3">Propagation: Internal / External. Defines whether values transmitted by all circuits are captured (External) or, instead, only those transmitted from the same circuit (Internal).</li></sub></sup></b></figcaption> |  ![logic_40.png](../assets/logic/logic_40.png)|
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Table 4: overview of the Triggers.</sub></sup></b></figcaption>
   
@@ -224,9 +224,9 @@ The logic circuits not only can treat Boolean values. Also, the links connecting
   
 | Description of the Actuator | Graphic  |
 |---|---|
-| Read (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>As soon as the Read gate receives a new input signal, it reads the address (here KNX group address 0/2/0) from the corresponding driver (API call) and sends the respond value to its output.<br><br>Parameters:<br><br><li style="line-height:1.3">Read mode: performs the read request on the "field bus" (driver) or only gets the "last known value".</li><li style="line-height:1.3">Address: any type of address (KNX, Modbus, Bacnet, ...). Here 0/2/0 is a KNX group address.</li></sub></sup></b></figcaption> |  ![logic_42.png](/logic/logic_42.png)|
-| Write (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The Write actuator gate takes as input the value (here <span style="font-weight:bold;color:#FF4500">23</span>) to be written on the configured address (here KNX group address 0/2/0). If the telegram has been correctly sent to the bus, the writing value is transcribed on the output. <br><br>Parameters:<br><br><li style="line-height:1.3">Address: any type of address (KNX, Modbus, Bacnet, ...). Here 0/2/0 is a KNX group address.</li></sub></sup></b></figcaption> |  ![logic_43.png](/logic/logic_43.png)|
-  | Emitter (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The « Emitter » and « Receiver » gates couple allows the creation of "wireless" links. The Emitter gate transmits values on the channel given by the configured identifier. As soon as a value is emitted by the Emitter gate on the channel, that value is replicated to the Receiver(s) gate output.<br><br>Parameters:<br><br><li style="line-height:1.3">Channel: text key identifying  the reception channel (here "temp").</li><li style="line-height:1.3">Propagation: Internal / External. Defines whether values transmitted by all circuits are captured (External) or, instead, only those transmitted from the same circuit (Internal).</li></sub></sup></b></figcaption> |  ![logic_40.png](/logic/logic_40.png)|
+| Read (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>As soon as the Read gate receives a new input signal, it reads the address (here KNX group address 0/2/0) from the corresponding driver (API call) and sends the respond value to its output.<br><br>Parameters:<br><br><li style="line-height:1.3">Read mode: performs the read request on the "field bus" (driver) or only gets the "last known value".</li><li style="line-height:1.3">Address: any type of address (KNX, Modbus, Bacnet, ...). Here 0/2/0 is a KNX group address.</li></sub></sup></b></figcaption> |  ![logic_42.png](../assets/logic/logic_42.png)|
+| Write (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The Write actuator gate takes as input the value (here <span style="font-weight:bold;color:#FF4500">23</span>) to be written on the configured address (here KNX group address 0/2/0). If the telegram has been correctly sent to the bus, the writing value is transcribed on the output. <br><br>Parameters:<br><br><li style="line-height:1.3">Address: any type of address (KNX, Modbus, Bacnet, ...). Here 0/2/0 is a KNX group address.</li></sub></sup></b></figcaption> |  ![logic_43.png](../assets/logic/logic_43.png)|
+  | Emitter (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The « Emitter » and « Receiver » gates couple allows the creation of "wireless" links. The Emitter gate transmits values on the channel given by the configured identifier. As soon as a value is emitted by the Emitter gate on the channel, that value is replicated to the Receiver(s) gate output.<br><br>Parameters:<br><br><li style="line-height:1.3">Channel: text key identifying  the reception channel (here "temp").</li><li style="line-height:1.3">Propagation: Internal / External. Defines whether values transmitted by all circuits are captured (External) or, instead, only those transmitted from the same circuit (Internal).</li></sub></sup></b></figcaption> |  ![logic_40.png](../assets/logic/logic_40.png)|
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Table 5: overview of the Actuators.</sub></sup></b></figcaption>
   
@@ -244,14 +244,14 @@ The flow controllers gates permit to connect gates together and to control the e
   
 | Description of the Flow Controllers | Graphic  |
 |---|---|
-| Join (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The Join gate ties several inputs on the same output. The input values received are directly transmitted to the gate output.</sub></sup></b></figcaption> |  ![logic_44.png](/logic/logic_44.png)|
-| Split (<span style="font-weight:bold;color:#FF4500">1</span> → n) <figcaption style="line-height:0.8"><b><sup><sub><br>When an input value is received, it gets replicated and sent simultaneously to all outputs.</sub></sup></b></figcaption> |  ![logic_45.png](/logic/logic_45.png)|
-  | Input Selection (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The upper input of the referral allows to select the operating input. The left inputs are indexed starting from 0. For instance, if the referral is configured as 1, then the second input is selected.<br><br>Parameters:<br><br><li style="line-height:1.3">Executes when the selection changes: yes/no. Defines whether the output is executed when the upper selection input is modified.</li><li style="line-height:1.3">Synchronisation: yes/no. Defines if all inputs must have a defined value (no empty values) in order to allow the continuation of the execution (see Section 2.2.4).</li></sub></sup></b></figcaption> |  ![logic_46.png](/logic/logic_46.png)|
-| Output Selection (<span style="font-weight:bold;color:#FF4500">1</span> → n) <figcaption style="line-height:0.8"><b><sup><sub><br>The upper input allows to select the chosen output. For instance, if the referral is set as 1, then the value of the second input (counting from the top towards the bottom, starting from 0) is linked to the output.<br><br>Parameters:<br><br><li style="line-height:1.3">Executes when the selection changes: yes/no. Defines whether the output is executed when the upper selection input is modified.</li></sub></sup></b></figcaption> |  ![logic_47.png](/logic/logic_47.png)|
-| Switch (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>If the input of the push button is 1, then the execution of the standard input (on the left) can be transmitted to the output. Instead, if the push button is set as 0, the execution is prevented. <br><br>Parameters:<br><br><li style="line-height:1.3">Executes when activated: yes/no. Determines whether the output is executed or not when the upper input is activated.</li></sub></sup></b></figcaption> |  ![logic_48.png](/logic/logic_48.png)|
-| Filter (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The upper input is compared to the standard input (left), and if the filter condition is not verified, then the execution is prevented (filtered out).<br><br>Parameters:<br><br><li style="line-height:1.3">Executes when filter changes: yes/no. Defines whether the output is executed or not when the upper input changes and the filter condition becomes verified.</li></sub></sup></b></figcaption> |  ![logic_49.png](/logic/logic_49.png)|
-| Delay (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The delay gate delays the transmission of the execution by a defined timeframe. Different reactions are possible when the gate is reactivated by a new input value before the previous delay has expired.<br><br>Parameters:<br><br><li style="line-height:1.3">Delay: time duration of the delay (number of millisecond/second/minute/hour/day).</li><li style="line-height:1.3">Delay unit: millisecond / second / minute / hour/ day.</li><li style="line-height:1.3">Concurrents execution: Ignore input / Reset the delay / Parallel execution / Sum delays.</li></sub></sup></b></figcaption> |  ![logic_50.png](/logic/logic_50.png)|
-| Buffer (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The buffer gate allows to access to values previously passed through the link. As soon as a new input arrives, the Buffer gate memorizes the new value and sends the previous value to its output, thus introducing a lag effect on the output.<br><br>Parameters:<br><br><li style="line-height:1.3">Buffer size: number of values stored/stacked between the input and the output. Note on the right the graphic difference between a Buffer gate with a buffer size of 1 and one with a buffer size of 2.</li></sub></sup></b></figcaption> |  ![logic_51.png](/logic/logic_51.png)|
+| Join (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The Join gate ties several inputs on the same output. The input values received are directly transmitted to the gate output.</sub></sup></b></figcaption> |  ![logic_44.png](../assets/logic/logic_44.png)|
+| Split (<span style="font-weight:bold;color:#FF4500">1</span> → n) <figcaption style="line-height:0.8"><b><sup><sub><br>When an input value is received, it gets replicated and sent simultaneously to all outputs.</sub></sup></b></figcaption> |  ![logic_45.png](../assets/logic/logic_45.png)|
+  | Input Selection (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The upper input of the referral allows to select the operating input. The left inputs are indexed starting from 0. For instance, if the referral is configured as 1, then the second input is selected.<br><br>Parameters:<br><br><li style="line-height:1.3">Executes when the selection changes: yes/no. Defines whether the output is executed when the upper selection input is modified.</li><li style="line-height:1.3">Synchronisation: yes/no. Defines if all inputs must have a defined value (no empty values) in order to allow the continuation of the execution (see Section 2.2.4).</li></sub></sup></b></figcaption> |  ![logic_46.png](../assets/logic/logic_46.png)|
+| Output Selection (<span style="font-weight:bold;color:#FF4500">1</span> → n) <figcaption style="line-height:0.8"><b><sup><sub><br>The upper input allows to select the chosen output. For instance, if the referral is set as 1, then the value of the second input (counting from the top towards the bottom, starting from 0) is linked to the output.<br><br>Parameters:<br><br><li style="line-height:1.3">Executes when the selection changes: yes/no. Defines whether the output is executed when the upper selection input is modified.</li></sub></sup></b></figcaption> |  ![logic_47.png](../assets/logic/logic_47.png)|
+| Switch (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>If the input of the push button is 1, then the execution of the standard input (on the left) can be transmitted to the output. Instead, if the push button is set as 0, the execution is prevented. <br><br>Parameters:<br><br><li style="line-height:1.3">Executes when activated: yes/no. Determines whether the output is executed or not when the upper input is activated.</li></sub></sup></b></figcaption> |  ![logic_48.png](../assets/logic/logic_48.png)|
+| Filter (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The upper input is compared to the standard input (left), and if the filter condition is not verified, then the execution is prevented (filtered out).<br><br>Parameters:<br><br><li style="line-height:1.3">Executes when filter changes: yes/no. Defines whether the output is executed or not when the upper input changes and the filter condition becomes verified.</li></sub></sup></b></figcaption> |  ![logic_49.png](../assets/logic/logic_49.png)|
+| Delay (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The delay gate delays the transmission of the execution by a defined timeframe. Different reactions are possible when the gate is reactivated by a new input value before the previous delay has expired.<br><br>Parameters:<br><br><li style="line-height:1.3">Delay: time duration of the delay (number of millisecond/second/minute/hour/day).</li><li style="line-height:1.3">Delay unit: millisecond / second / minute / hour/ day.</li><li style="line-height:1.3">Concurrents execution: Ignore input / Reset the delay / Parallel execution / Sum delays.</li></sub></sup></b></figcaption> |  ![logic_50.png](../assets/logic/logic_50.png)|
+| Buffer (<span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>The buffer gate allows to access to values previously passed through the link. As soon as a new input arrives, the Buffer gate memorizes the new value and sends the previous value to its output, thus introducing a lag effect on the output.<br><br>Parameters:<br><br><li style="line-height:1.3">Buffer size: number of values stored/stacked between the input and the output. Note on the right the graphic difference between a Buffer gate with a buffer size of 1 and one with a buffer size of 2.</li></sub></sup></b></figcaption> |  ![logic_51.png](../assets/logic/logic_51.png)|
 
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Table 6: overview of the Flow Controllers.</sub></sup></b></figcaption>
   
@@ -259,7 +259,7 @@ The flow controllers gates permit to connect gates together and to control the e
  
  <span id="FIGURE_4"/>
   
- ![logic_52.png](/logic/logic_52.png)
+ ![logic_52.png](../assets/logic/logic_52.png)
  
   &nbsp;
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 4: The circuit distinguishes a long button push from a short one. In this figure, the push button communicates on the KNX group address 1/2/3. The value <span style="font-weight:bold;color:#FF4500">1</span> is sent when the button is pressed and <span style="font-weight:bold;color:#FF4500">0</span> when the button is released.</sub></sup></b></figcaption>
@@ -267,7 +267,7 @@ The flow controllers gates permit to connect gates together and to control the e
 &nbsp;
   <span id="FIGURE_5"/>
   
-![logic_53.png](/logic/logic_53.png)
+![logic_53.png](../assets/logic/logic_53.png)
  
   &nbsp;
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 5: sends the email alert only when the mean of the three last wind speed samples is bigger or equal to 30 m/s.</sub></sup></b></figcaption>
@@ -276,7 +276,7 @@ The flow controllers gates permit to connect gates together and to control the e
   
    <span id="FIGURE_6"/>
  
-![logic_54.png](/logic/logic_54.png)
+![logic_54.png](../assets/logic/logic_54.png)
 
  
   &nbsp;
@@ -296,10 +296,10 @@ This category includes some annotation gates (having only a graphical and inform
 
 | Description of the Gate (other category) | Graphic  |
 |---|---|
-| Group (<span style="font-weight:bold;color:#FF4500">0</span> → <span style="font-weight:bold;color:#FF4500">0</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>Can be used to group visually different parts of the logic circuit. This gate is only visual and has no impacts on the circuit function and execution. It has no inputs / outputs.</sub></sup></b></figcaption> |  ![logic_55.png](/logic/logic_55.png)|
-| Fusion (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>Merges together the values received in input on a table (see Section 2.3.3).<br><br>Parameters:<br><br><li style="line-height:1.3">Associative array: yes/no. Defines whether the output of the gate is an array with entries identified by their position (no labels), or an associative array with entries identified by configurable text labels (here "a" and "b").</li><li style="line-height:1.3">Synchronisation: yes/no. Defines if all inputs must have a defined value (no empty values) in order to allow the continuation of the execution (see Section 2.2.4).</li></sub></sup></b></figcaption> |  ![logic_56.png](/logic/logic_56.png)|
-| Scission (<span style="font-weight:bold;color:#FF4500">1</span> → n) <figcaption style="line-height:0.8"><b><sup><sub><br>The upper input of the referral allows to select the operating input. The left inputs are indexed starting from 0. For instance, if the referral is configured as 1, then the second input is selected.<br><br>Parameters:<br><br><li style="line-height:1.3">Associative array: yes/no. Defines whether the input of the gate is expected to be an array with entries identified by their position (no labels), or an associative array with entries identified by configurable text labels (here "a" and "b").</li></sub></sup></b></figcaption> |  ![logic_57.png](/logic/logic_57.png)|
-| Programmable (n → m) <figcaption style="line-height:0.8"><b><sup><sub><br>The programmable gate (Section 2.5.4) is an advanced gate whose logic functionalities can be implemented by using the JavaScript programming language. Its inputs/outputs and its parameters are totally configurable.</sub></sup></b></figcaption> | ![logic_58.png](/logic/logic_58.png)|
+| Group (<span style="font-weight:bold;color:#FF4500">0</span> → <span style="font-weight:bold;color:#FF4500">0</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>Can be used to group visually different parts of the logic circuit. This gate is only visual and has no impacts on the circuit function and execution. It has no inputs / outputs.</sub></sup></b></figcaption> |  ![logic_55.png](../assets/logic/logic_55.png)|
+| Fusion (n → <span style="font-weight:bold;color:#FF4500">1</span>) <figcaption style="line-height:0.8"><b><sup><sub><br>Merges together the values received in input on a table (see Section 2.3.3).<br><br>Parameters:<br><br><li style="line-height:1.3">Associative array: yes/no. Defines whether the output of the gate is an array with entries identified by their position (no labels), or an associative array with entries identified by configurable text labels (here "a" and "b").</li><li style="line-height:1.3">Synchronisation: yes/no. Defines if all inputs must have a defined value (no empty values) in order to allow the continuation of the execution (see Section 2.2.4).</li></sub></sup></b></figcaption> |  ![logic_56.png](../assets/logic/logic_56.png)|
+| Scission (<span style="font-weight:bold;color:#FF4500">1</span> → n) <figcaption style="line-height:0.8"><b><sup><sub><br>The upper input of the referral allows to select the operating input. The left inputs are indexed starting from 0. For instance, if the referral is configured as 1, then the second input is selected.<br><br>Parameters:<br><br><li style="line-height:1.3">Associative array: yes/no. Defines whether the input of the gate is expected to be an array with entries identified by their position (no labels), or an associative array with entries identified by configurable text labels (here "a" and "b").</li></sub></sup></b></figcaption> |  ![logic_57.png](../assets/logic/logic_57.png)|
+| Programmable (n → m) <figcaption style="line-height:0.8"><b><sup><sub><br>The programmable gate (Section 2.5.4) is an advanced gate whose logic functionalities can be implemented by using the JavaScript programming language. Its inputs/outputs and its parameters are totally configurable.</sub></sup></b></figcaption> | ![logic_58.png](../assets/logic/logic_58.png)|
 
 <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Table 7: description of the gates belonging to the category "other".</sub></sup></b></figcaption>
 
@@ -317,17 +317,17 @@ These three link types have different properties that can importantly impact the
 
 <h3 id="HEADER2_2_1" class="line">2.2.1	Memory Links	</h3>
 
-![logic_59.png](/logic/logic_59.png)
+![logic_59.png](../assets/logic/logic_59.png)
 The memory link stores always its current value. Once executed, the old value is overwritten by the new one.
 
 <h3 id="HEADER2_2_2" class="line">2.2.2	Passive Memory Links	</h3>
 
-![logic_60.png](/logic/logic_60.png)
+![logic_60.png](../assets/logic/logic_60.png)
 The passive memory link is similar to the normal memory link, but it transmits the execution only if the new value received is different from the old one. For instance, switch of <span style="font-weight:bold;color:#FF4500">0</span> → <span style="font-weight:bold;color:#FF4500">1</span> (incremental flow) or of <span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">0</span> (reducing flow) are executed, but repeated executions of the same value such as <span style="font-weight:bold;color:#FF4500">1</span> → <span style="font-weight:bold;color:#FF4500">1</span> are prevented.
 
 <h3 id="HEADER2_2_3" class="line">2.2.3 Consumable Links	</h3>
 
-![logic_61.png](/logic/logic_61.png)
+![logic_61.png](../assets/logic/logic_61.png)
 
 The links connecting the gates can be empty. In this case, the absence of values is marked with the sign <span style="font-weight:bold;color:grey">∅</span>.  The consumable links, (contrary to the memory links), lose their value (it becomes <span style="font-weight:bold;color:grey">∅</span>) when the value is consumed by the targeted gate (i.e. the gate receiving the link end on one of its inputs). A gate normally consumes its inputs when it gets executed and outputs a value, which resets all the consumable links connected to its inputs.
 
@@ -339,7 +339,7 @@ Before the execution, the gates have to wait for each of their inputs to have a 
 
 <span id="FIGURE_7"/>
   
-![logic_62.png](/logic/logic_62.png)
+![logic_62.png](../assets/logic/logic_62.png)
 
 
 
@@ -455,7 +455,7 @@ KNX, also named Konnex, is a fieldbus and a protocol of automatisms for the buil
 The KNX driver can connect to the KNX bus either through an USB-KNX gateway, a TCP-KNX gateway or directly on the twisted pair (TP) bus if the hardware supports it such as our S485-KNX model ( <a href="#FIGURE_8">Figure 8</a> ).
 
 <center>
-<img id="FIGURE_8" src="/hardware/s485-knx-avantconnect-768x695.webp" width="430">
+<img id="FIGURE_8" src="../assets/hardware/s485-knx-avantconnect-768x695.webp" width="430">
 
    <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 8: the S485-KNX universal gateway hardware supports the iconic red and black KNX connector. This permits to connect directly to the KNX field bus without additional USB or TCP gateways. It can also act as a KNX TCP router accessible from internet through our cloud VPN remote access solution. This feature is useful to remotely connect to your site and program you KNX bus using the ETS software.</sub></sup></b></figcaption>
 
@@ -465,7 +465,7 @@ The communication between KNX devices is assured by telegrams sent on the group 
 &nbsp;
 
 <center>
-  <img id="FIGURE_9" src="/logic/logic_63.png" width="550">
+  <img id="FIGURE_9" src="../assets/logic/logic_63.png" width="550">
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 9: Three-levels KNX group address encoding. The main group ranges from 0-31, the middle group from 0-7, and the subgroup from 0-255. </sub></sup></b></figcaption>
   </center>
@@ -479,7 +479,7 @@ All communications transmitted on the bus amongst the different participants are
 
 &nbsp;
 <center>
-<img src="/logic/logic_64.png" width="430">
+<img src="../assets/logic/logic_64.png" width="430">
     <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 10: Turn on the lights (group address 1/1/1) when the value of the detector of presence (communicated on the group address 1/1/10) changes from 0 to 1 (raising edge).</sub></sup></b></figcaption>
 
 &nbsp; 
@@ -492,7 +492,7 @@ All communications transmitted on the bus amongst the different participants are
 The participants (sensors and actuators) communicating on the KNX bus always have a physical address. A physical address is of the type n.n.n (such as ```1.2.3```) where the number usually represents a real topology of the building. A physical address is assigned to each device during the configuration / integration phase of the project. Restarting (reboot) a participant can be done from a circuit using its physical address ( <a href="#FIGURE_11">Figure 11</a> ).
 
 <center>
-<img id="FIGURE_11" src="/logic/logic_65.png" width="600">
+<img id="FIGURE_11" src="../assets/logic/logic_65.png" width="600">
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 11: restart of participant 1.1.1. Sends every hour a read request regarding the group address 1/2/3 on the KNX bus. If no reply is received, then the advanced error output ( <a href="#HEADER2_5_1">Section 2.5.1</a> ) is executed and the value "restart" is written to the 1.1.1 KNX physical address. A restart frame for device 1.1.1  is then sent on the bus by the KNX driver.</sub></sup></b></figcaption>
   
@@ -510,7 +510,7 @@ Modbus has 4 types of addresses:
 
 <center>
   
-![logic_66.png](/logic/logic_66.png)
+![logic_66.png](../assets/logic/logic_66.png)
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 12: Sums up the value of the slave 2 holding register 3 ( "%M2-3" ) and the slave 2 holding register 4 ( "%M2-4" ) to the slave 1 holding register 2 ( "%M1-2" ). Here the modbus gateway is configured as master RTU and transmits directly on the RS485 twisted pair line. </sub></sup></b></figcaption>
 
@@ -530,19 +530,19 @@ Aliases are running on [Views](/iot/views), which is an advanced system that per
   
 <span id="FIGURE_13"/>
 
-![logic_67.png](/logic/logic_67.png)
+![logic_67.png](../assets/logic/logic_67.png)
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 13: In order to activate aliases, it is necessary to start the "Alias" view from the "Views" pannel. All gateways can start or stop their own "Alias" view. </sub></sup></b></figcaption>
 
 <span id="FIGURE_14"/>
   
-![logic_68.png](/logic/logic_68.png)
+![logic_68.png](../assets/logic/logic_68.png)
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 14: By default the "Alias" column is hidden, so it is necessary to toggle it on in the table menu. Once the column is visible, it is possible to edit it and give aliases to the addresses.</sub></sup></b></figcaption>
 
 <span id="FIGURE_15"/> 
  
-![logic_69.png](/logic/logic_69.png)
+![logic_69.png](../assets/logic/logic_69.png)
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 15: The "Alias" view displays the addresses by alias and hide those without alias. </sub></sup></b></figcaption>
 
@@ -556,7 +556,7 @@ Setting up aliases adds an extra level of indirection/abstraction to the address
 
  <span id="FIGURE_16"/>
   
-![logic_70.png](/logic/logic_70.png)
+![logic_70.png](../assets/logic/logic_70.png)
 
 
  
@@ -569,7 +569,7 @@ Setting up aliases adds an extra level of indirection/abstraction to the address
 
  <span id="FIGURE_17"/>
   
-![logic_71.png](/logic/logic_71.png)
+![logic_71.png](../assets/logic/logic_71.png)
 
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 17: The alias solves an address conflict. The aliases A_wind and B_wind permit to distinguish wind speeds transmitted on the same KNX group address (0/2/0), but coming from two distinct KNX lines (gateways KNX A and KNX B). The circuit here selects the maximum of the two values. </sub></sup></b></figcaption>
@@ -610,14 +610,14 @@ The advanced mode, when it is activated on a gate, adds inputs/output to the gat
  
 <span id="FIGURE_18"/>
   
-![logic_72.png](/logic/logic_72.png)
+![logic_72.png](../assets/logic/logic_72.png)
 
 <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 18: Triggers in advanced mode. The gates can be dynamically activated / deactivated and parameters such as the address being listened to (here 2/2/2) can be modified during execution. </sub></sup></b></figcaption>
 
   &nbsp;
 <span id="FIGURE_19"/>
   
-![logic_73.png](/logic/logic_73.png)
+![logic_73.png](../assets/logic/logic_73.png)
 
 <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 19: Actuators in advanced mode. </sub></sup></b></figcaption>
 
@@ -625,14 +625,14 @@ The advanced mode, when it is activated on a gate, adds inputs/output to the gat
 
   <span id="FIGURE_20"/>
   
-  ![logic_74.png](/logic/logic_74.png)
+  ![logic_74.png](../assets/logic/logic_74.png)
 
 <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 20: Multiple writings. Writes a value (here 1) on multiple addresses using a table of addresses (here [2/2/0,2/2/1,2/2/2,2/2/3]). Using the  "Scission" gate it is possible to retrieve the result of each write operations (success or error). </sub></sup></b></figcaption>
   
 &nbsp;
   
   
-  <img id="FIGURE_21" src="/logic/logic_75.png" width="500">
+  <img id="FIGURE_21" src="../assets/logic/logic_75.png" width="500">
   
 
 <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 21: The "Delay" gate in advanced mode. Allows to pause and modify the delay dynamically. </sub></sup></b></figcaption>
@@ -656,7 +656,7 @@ The task scheduling can be done by using the « timer » gate. The timer gate in
 
 <center>
 
-<img id="FIGURE_22" src="/logic/logic_76.png" width="600">
+<img id="FIGURE_22" src="../assets/logic/logic_76.png" width="600">
  
 
 
@@ -664,21 +664,21 @@ The task scheduling can be done by using the « timer » gate. The timer gate in
   
   &nbsp;
  
- <img id="TABLE_10" src="/logic/logic_79.png" width="600">
+ <img id="TABLE_10" src="../assets/logic/logic_79.png" width="600">
  
    <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Table 10: Examples of Crons. </sub></sup></b></figcaption>
   
   &nbsp;
   
 
- <img id="FIGURE_23" src="/logic/logic_77.png" width="400">
+ <img id="FIGURE_23" src="../assets/logic/logic_77.png" width="400">
   
   
  <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 23: Cron format. The days of the week are numbered from Sunday (0) to Saturday (6). </sub></sup></b></figcaption>
   
   &nbsp;
   
- <img id="TABLE_11" src="/logic/logic_78.png" width="700">
+ <img id="TABLE_11" src="../assets/logic/logic_78.png" width="700">
   
    <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Table 11: Task scheduling by using the standard date format « hh:mm:ss jj.mm.aaaa ». The recurring tasks are scheduled with the joker character « * ».. </sub></sup></b></figcaption>
   
@@ -712,7 +712,7 @@ The expression gate is not limited only to simple formulas as ```(a+b)/2```. Ins
  
   <span id="FIGURE_24"/>
   
-![logic_80.png](/logic/logic_80.png)
+![logic_80.png](../assets/logic/logic_80.png)
 
    <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 24: The upper part illustrates an interesting way of implementing a stack. The stack is modified by using the "push" function to add a new value and the  "pop" function to remove its last added value. In the lower part, values are randomly piled on the stack and then removed from the stack. Note that the  « expressions » gates uses native JavaScript functions "concat()", "slice()", "floor()", and "random()" to build the stack and generate random numbers. </sub></sup></b></figcaption>
   
@@ -752,7 +752,7 @@ The following figures demonstrate multiples use-cases:
 
 <span id="FIGURE_25"/>
   
-![logic_81.png](/logic/logic_81.png)
+![logic_81.png](../assets/logic/logic_81.png)
   
  
 <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 25 : Implementation of a counter. Open the code editor by double clicking on the gate from the interface. On the « Context » tab you can find some code valued at the start of the circuit. The other tabs contain code called when a new value is received on the corresponding input (here « a »).  Note : the function console.log() allows to keep track of the execution of a log window linked to the gate.</sub></sup></b></figcaption>
@@ -775,7 +775,7 @@ The following figures demonstrate multiples use-cases:
   
   <span id="FIGURE_26"/>
   
- ![logic_82.png](/logic/logic_82.png)
+ ![logic_82.png](../assets/logic/logic_82.png)
   
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 26: Simple implementation of a PID regulator (Proportional, Integral, and Derivative actions). In this loop of
@@ -787,7 +787,7 @@ set temperature (20°C).
   
   <span id="FIGURE_27"/>
   
-  ![logic_83.png](/logic/logic_83.png)
+  ![logic_83.png](../assets/logic/logic_83.png)
   
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 27: Implementation of a PWM (Pulse Width Modulation) gate. In this regulation loop, the PWM gate allows
@@ -797,7 +797,7 @@ where the opening degree of the valve is not adjustable and only accepts a binar
   
   &nbsp;
   
-  <img id="FIGURE_28" src="/logic/logic_84.png" width="500">
+  <img id="FIGURE_28" src="../assets/logic/logic_84.png" width="500">
  
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 28 “Sun” gate. Executions (right outputs) are triggered when the sun rises (sunrise), is at its highest
@@ -807,7 +807,7 @@ latitude and longitude (here 46°12'N, 06°09'E corresponding to the location of
 
   &nbsp;
   
-  <img id="FIGURE_29" src="/logic/logic_85.png" width="400">
+  <img id="FIGURE_29" src="../assets/logic/logic_85.png" width="400">
   
   <figcaption style="line-height:0.8" align = "center"><b><sup><sub>Figure 29 “Sun” gate. Here, due to the relief, a delay of 10 minutes is added to the sunrise calculation.
 </sub></sup></b></figcaption>

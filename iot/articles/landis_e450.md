@@ -13,14 +13,14 @@ The **Weble IoT universal gateway** never writes on the mbus line, it only recei
 &nbsp;
 
 
-![landis_e450_1.png](/articles/landis_e450_1.png)
+![landis_e450_1.png](../../assets/articles/landis_e450_1.png)
 
 
 # 1 Obis IEC 62056 gateway
 
 OBIS ("Object Identification System") codes (formerly EDIS) are used for the unambiguous identification of measured values as well as abstract data in electronic exchange between the communication partners. The OBIS Codesystem is described in IEC 62056-61 for electrial energy. Electricity meters use a variety of different of protocols relying on obis codes. The **OBIS IEC 62056** gateway driver of the Weble universal IoT gateway support some of these protocols such as the **d0** protocol. For the E450 electricity meter, the driver needs to be configured with the **protocol** parameter defined as **per model meter** and then to choose as the meter model **Landis & Gyr E450**. The serial baudrate should normally be configured to **2400**, as it is usually used for mbus physical lines. Once the driver is connected, if the communication works the data points are automatically added when the meter pushes its values. Note that multiple E450 meters can be connected to a single universal IoT gateway. In the example below, a generic USB hub is used to connect to 4 different meters. If the universal IoT Gateway has rs485 ports, those can also be used along with the correct signal converters for mbus.
 
-![landis_e450_2.png](/articles/landis_e450_2.png)
+![landis_e450_2.png](../../assets/articles/landis_e450_2.png)
 
 
 
@@ -69,7 +69,7 @@ Once the energy data is retrieved on the Weble IoT Gateway, it is possible to se
 
 # 4 Documents
 
-Technical specifications from Romande Energie regarding the communication protocol with the E450 meters. [courrier_cii_annexe_landis_prod.pdf](/articles/landys_e450_docs/courrier_cii_annexe_landis_prod.pdf)
+Technical specifications from Romande Energie regarding the communication protocol with the E450 meters. [courrier_cii_annexe_landis_prod.pdf](../../assets/articles/landys_e450_docs/courrier_cii_annexe_landis_prod.pdf)
 
 
 
@@ -78,7 +78,7 @@ Landis & gyr full specification to configure and communicate with the E450 meter
 -->
 
 
-The mbus slave to rs232 signal converter:  [pw001_g.pdf](/articles/landys_e450_docs/pw001_g.pdf)
+The mbus slave to rs232 signal converter:  [pw001_g.pdf](../../assets/articles/landys_e450_docs/pw001_g.pdf)
 
 Document in french describing the 2021 swiss laws and recommendations for energy suppliers to guarentee that the customer can access the energy data from the electricity meters: [10456-catalogue_de_questions_(faq)_oapel-rév_01.01.2021_fr.pdf](/articles/landys_e450_docs/10456-catalogue_de_questions_(faq)_oapel-rév_01.01.2021_fr.pdf)
 

@@ -43,7 +43,7 @@ The **API** gateway has few options
 
 After inserting the gateway, it automatically creates addresses for its available *API* modules and their methods along with their description, as shown below. 
 
-![api_3.png](/drivers/api_3.png)
+![api_3.png](../../assets/drivers/api_3.png)
 
 
 ## 1.2 Requests
@@ -73,18 +73,18 @@ Note that the **module** and **method** parameters are not needed when sending t
 
 If the request is invalid, then an error is returned when writing it, and the request is not sent. As shown below writing an empty request to the method **getAddress** fails with the error `"missing parameter: address"`. 
 
-![api_4.png](/drivers/api_4.png)
+![api_4.png](../../assets/drivers/api_4.png)
 
 For the **getAddress** method, a correct query must include the `"address"` parameter. When the query is successfully sent, the request address takes the value of its last request as shown below.
 
-![api_5.png](/drivers/api_5.png)
+![api_5.png](../../assets/drivers/api_5.png)
 
 
 ## 1.3 Replies
 
 Using the same example on the **getAddress** method, after sending the request ```{"address" : "$test"}``` on the ```%api/gateways/getAddress``` method address, the request is sent to the gateway API and the reply is communicated on another address, the ```%api/reply``` address.
 
-![api_6.png](/drivers/api_6.png)
+![api_6.png](../../assets/drivers/api_6.png)
 
 The API replie are always JSON objects structured as follows : 
 
@@ -123,7 +123,7 @@ Compact requests only applies to **methods** addresses (their name contains two 
 
 If the method has a single argument, or if the other arguments are optional, it is possible to pass the argument directly to the **method**. The example below shows the results when we write **$test** (the name of the address) to the ```%api/gateways/getAddress``` method address.
 
-![api_7.png](/drivers/api_7.png)
+![api_7.png](../../assets/drivers/api_7.png)
  
  If the method has multiple arguments, those can be passed using an array of arguments.
  
@@ -1253,7 +1253,7 @@ And we get as result the ```"invalid value"``` error message in the reply **JSON
 
 The API for **subscriptions** and **loggers** is designed to record the data and send the data records to the loggers. The data is recorded by subscriptions, and loggers are subscribed to those to receive their data. The schema below describes the data flow coming from any protocols (bacnet,knx,modbus,m-bus, ...), then filtered / recorded by subscriptions, and forwarded to their subscribers (i.e. the historical data loggers). Once the data is stored into their loggers storage (cloud, timeserie database, etc..) it can be retrieved by an application (web interface or other) for energy monitoring, installation troubleshooting, or any other use cases. This architecture is highly versatile and configurable.
 
-![api_2.png](/drivers/api_2.png)
+![api_2.png](../../assets/drivers/api_2.png)
 
 - Section 2.1 describes the general structure and principles of **subscriptions** (points *2* and *3* in the schema above).
 - Section 2.2 discusses **historical queries** (points *4* and *5* in the schema above).
@@ -1850,7 +1850,7 @@ The goal of this project is to get all bacnet addresses and to subscribe to thei
 - **Acknowledgement route** : the azure gateway emits the JSON on its telemetry out address once it has been successfuly sent over MQTT (with QoS = 1, meaning that the message was indeed received once by the azure broker). Once the azure gateway receives this confirmation, it acknowledges the data records sent by the API *subscribe* method using the *ackSubscribe* method. If the data records are not acknowledged, those will be sent again.
 - **Auto subscribe route** : automatically subscribes to subscriptions starting with the prefix ```history/```. Additionaly, it automatically pauses subscrpitions if the azure gateway gets disconnected, and resumes those once the azure gateway is back online.
 
-![api_8.png](/drivers/api_8.png)
+![api_8.png](../../assets/drivers/api_8.png)
 
 
 

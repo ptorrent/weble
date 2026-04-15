@@ -6,7 +6,7 @@ path: iot/drivers/bacnet
 
 
 <center>
-<img src="/drivers/bacnet_1.png" width=350>
+<img src="../../assets/drivers/bacnet_1.png" width=350>
 </center>
 
 

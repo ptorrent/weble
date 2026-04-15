@@ -5,7 +5,7 @@ path: iot/drivers/smtp
 ---
 
 <center>
-<img src="/drivers/smtp_1.svg" width=680/>
+<img src="../../assets/drivers/smtp_1.svg" width=680/>
 </center>
 
 SMTP (Simple Mail Transfer Protocol) is a standard protocol used for sending email messages over the internet. The *Weble* universal gateway SMTP driver acts as an **email client** that connects to an SMTP server to send emails triggered by the gateway — typically for **alerts**, **notifications**, and **automated reports**.

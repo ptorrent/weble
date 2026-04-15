@@ -5,7 +5,7 @@ path: iot/drivers/io
 ---
 
 <center>
-<img src="/drivers/io_logo.svg" width=400/>
+<img src="../../assets/drivers/io_logo.svg" width=400/>
 </center>
 
 The IO driver provides access to the **physical inputs and outputs** of the Weble gateway hardware. It exposes digital inputs, digital outputs, analog inputs, analog outputs, LEDs, and 1-Wire temperature sensors as routable gateway addresses.

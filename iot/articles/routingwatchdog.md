@@ -11,12 +11,12 @@ This article shows how to monitor the routes of one gateway driver (here called 
 
 In this scenario, the device has a modbus gateway named MCR, and we want to monitor the routing to make sure that the modbus registers are being regularly updated.
 
-![routingwatchdog1.png](/articles/routingwatchdog1.png)
+![routingwatchdog1.png](../../assets/articles/routingwatchdog1.png)
 
 # Routes to the MCR gateway
 The values are routed from existing KNX lines into the Modbus MCR gateway using some advanced routes (regexs and scripts). If those routes are stopped by someone or stop to work because the KNX or the Modbus has connectivity issues, then the heating regulation of the building will stop (causing too much or not enough heating).
 
-![routingwatchdog2.png](/articles/routingwatchdog2.png)
+![routingwatchdog2.png](../../assets/articles/routingwatchdog2.png)
 
 
 # SMTP gateway for emails
@@ -27,7 +27,7 @@ In order to send email alerts, the **SMTP** gateway is convenient. Once the SMTP
 
 After creating the logic circuit, add one custom **programmable gate**, and one **write gate**. Edit the programmable gate (delete the default input, and configure two outputs, one named **running** and another named **alert**. In the **write gate** configure the email address and subject of the email address has shown in the screenshot below. 
 
-![routingwatchdog3.png](/articles/routingwatchdog3.png)
+![routingwatchdog3.png](../../assets/articles/routingwatchdog3.png)
 
 By **double clicking** on the **programmable gate** you can the edit its ***Javascript*** code. The code below shows how to implement the watchdog. Here the code listens to the **gateways** api **routeWrite** event. This event is triggered whenever a route is executed by the IoT universal gateway. Once the logic circuit is correctly configured correctly, don't forget to save the changes and start its execution in the **CURRENT STATUS** mode.
 

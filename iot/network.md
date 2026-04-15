@@ -98,7 +98,7 @@ Each mobile carrier typically has its own unique APN settings, and devices must 
 
 ### Force specific internet provider
 
-![gsm-cops.png](/network/gsm-cops.png)
+![gsm-cops.png](../assets/network/gsm-cops.png)
 
 
 > This feature is avaiable since r581
@@ -177,8 +177,8 @@ While static routes provide a straightforward and predictable method of routing,
 
 ## Create a static route
 
-![network-static-rouges.png](/network/network-static-rouges.png)
-![network-static-routes-create.png](/network/network-static-routes-create.png)
+![network-static-rouges.png](../assets/network/network-static-rouges.png)
+![network-static-routes-create.png](../assets/network/network-static-routes-create.png)
 
 
 ## Update a static route

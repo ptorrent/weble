@@ -5,7 +5,7 @@ path: iot/drivers/knx
 ---
 
 <center>
-<img src="/drivers/knx_1.png" width=500/>
+<img src="../../assets/drivers/knx_1.png" width=500/>
 </center>
 
 KNX is one of the main European standards for home and building automation, and historically the first driver supported by the Weble software. KNX devices can manage lighting, blinds and shutters, HVAC, security systems, energy management, audio/video, white goods, displays, remote control, and more.
@@ -216,7 +216,7 @@ There are three notation formats for group addresses:
 
 | Label | JSON&nbsp;Key | Description |
 |---|---|---|
-| Datatype | datatype | The KNX datapoint type (DPT) used to encode and decode the value. Common types: ``1.001`` (switch on/off), ``5.001`` (percentage 0–100%), ``9.001`` (2-byte float for temperature), ``14.056`` (4-byte float for power). See the full [KNX DPT reference](/drivers/knx_datatypes.pdf). |
+| Datatype | datatype | The KNX datapoint type (DPT) used to encode and decode the value. Common types: ``1.001`` (switch on/off), ``5.001`` (percentage 0–100%), ``9.001`` (2-byte float for temperature), ``14.056`` (4-byte float for power). See the full [KNX DPT reference](../../assets/drivers/knx_datatypes.pdf). |
 | Read | read | Polling behavior: a delay in milliseconds (e.g. ``60000`` = read every minute), ``never`` (no polling), ``startup`` (read once at driver start), or ``respond`` (the gateway responds to read requests on this address — acts as a KNX device). |
 | Write | write | Periodic write behavior: a delay in milliseconds (e.g. ``60000`` = write the current value every minute). Used to send cyclic data or watchdog heartbeats on the bus. When configured, **Read** should usually be set to ``respond``. |
 | Watchdog | watchdog | Monitors address activity. Value is in milliseconds (minimum ``60000``) or a cron expression. If the address has not communicated within the interval and does not reply to a read request, the address status changes to ``!watchdog``. |
