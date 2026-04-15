@@ -1,0 +1,110 @@
+{
+	name 		: "Inepro",
+	registers 	: {
+		"%M16384"	 :	{ 
+			description :"Serial ", 
+			json:{
+				datatype		:"hex_2",
+				readLoopDelay	:100
+			}
+		},
+		"%M20482"	 	:	{ 
+			description :"Phase 1 line to neutral volts.", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20484"	 	:	{ 
+			description :"Phase 2 line to neutral volts.", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20486"	 	:	{ 
+			description :"Phase 3 line to neutral volts.", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20492"	 	:	{ 
+			description :"Phase 1 current.", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20494"	 	:	{ 
+			description :"Phase 2 current.", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20496" 	:	{ 
+			description :"Phase 3 current.", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20524" 	:	{ 
+			description :"Phase 1 power factor ", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20526" 	:	{ 
+			description :"Phase 2 power factor ", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20528" 	:	{ 
+			description :"Phase 3 power factor ", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20500" 	:	{ 
+			description :"Phase 1 power in Watt.", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100,
+			}
+		},
+		"%M20502" 	:	{ 
+			description :"Phase 2 power in Watt.", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M20504" 	:	{ 
+			description :"Phase 3 power in Watt.", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M24576" 	:	{ 
+			description :"Import Wh since last reset (2).", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		},
+		"%M24600" 	:	{ 
+			description :"Export Wh since last reset (2).", 
+			json:{
+				datatype:"floatBE",
+				readLoopDelay:100
+			}
+		}
+	}
+}

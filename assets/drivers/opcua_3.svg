@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300">
+  <defs>
+    <filter id="sh" x="-3%" y="-3%" width="108%" height="110%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1.5" flood-color="#00000018"/>
+    </filter>
+    <marker id="ar" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#2e86c1"/>
+    </marker>
+    <marker id="al" markerWidth="7" markerHeight="5" refX="0" refY="2.5" orient="auto">
+      <polygon points="7 0, 0 2.5, 7 5" fill="#2e86c1"/>
+    </marker>
+    <marker id="ao" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#e67e22"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="340" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2c3e50">OPC UA Client — Getting Started with Local Loopback</text>
+
+  <!-- ==================== LEFT: OPC UA Server Gateway ==================== -->
+  <rect x="20" y="50" width="200" height="210" rx="8" fill="#eaf2f8" stroke="#2e86c1" stroke-width="1.5" filter="url(#sh)"/>
+  <rect x="20" y="50" width="200" height="26" rx="8" fill="#2e86c1"/>
+  <rect x="20" y="66" width="200" height="10" fill="#2e86c1"/>
+  <text x="120" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">Gateway 1 — OPC UA Server</text>
+  <text x="120" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">Mode: server | Port: 26543</text>
+
+  <!-- Server addresses -->
+  <rect x="35" y="100" width="170" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="40" y="113" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Temperatures</text>
+  <text x="190" y="113" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#95a5a6">FolderType</text>
+
+  <rect x="45" y="122" width="160" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="50" y="135" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Temperatures/Room1</text>
+  <text x="195" y="135" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#27ae60">22.5</text>
+
+  <rect x="45" y="144" width="160" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="50" y="157" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Temperatures/Room2</text>
+  <text x="195" y="157" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#27ae60">21.8</text>
+
+  <rect x="35" y="170" width="170" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="40" y="183" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Humidity</text>
+  <text x="190" y="183" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#95a5a6">FolderType</text>
+
+  <rect x="45" y="192" width="160" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="50" y="205" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Humidity/Room1</text>
+  <text x="195" y="205" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#27ae60">55</text>
+
+  <text x="120" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">Datatype: Float | Access: R/W</text>
+
+  <!-- ==================== CENTER: Connection ==================== -->
+
+  <!-- Bidirectional arrow -->
+  <line x1="225" y1="155" x2="270" y2="155" stroke="#2e86c1" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="270" y1="165" x2="225" y2="165" stroke="#2e86c1" stroke-width="2" marker-end="url(#al)"/>
+
+  <!-- Connection box -->
+  <rect x="272" y="130" width="130" height="60" rx="6" fill="white" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="4,2" filter="url(#sh)"/>
+  <text x="337" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#e67e22">opc.tcp://</text>
+  <text x="337" y="165" text-anchor="middle" font-family="monospace" font-size="10" fill="#2c3e50">127.0.0.1:26543</text>
+  <text x="337" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">loopback (same device)</text>
+
+  <!-- Arrow right -->
+  <line x1="405" y1="155" x2="450" y2="155" stroke="#2e86c1" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="450" y1="165" x2="405" y2="165" stroke="#2e86c1" stroke-width="2" marker-end="url(#al)"/>
+
+  <!-- ==================== RIGHT: OPC UA Client Gateway ==================== -->
+  <rect x="455" y="50" width="205" height="210" rx="8" fill="#fef9e7" stroke="#e67e22" stroke-width="1.5" filter="url(#sh)"/>
+  <rect x="455" y="50" width="205" height="26" rx="8" fill="#e67e22"/>
+  <rect x="455" y="66" width="205" height="10" fill="#e67e22"/>
+  <text x="557" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">Gateway 2 — OPC UA Client</text>
+  <text x="557" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">Mode: client | Host: 127.0.0.1</text>
+
+  <!-- Client addresses (discovered) -->
+  <rect x="470" y="100" width="175" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="475" y="113" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Temperatures</text>
+  <text x="635" y="113" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#95a5a6">FolderType</text>
+
+  <rect x="480" y="122" width="165" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="485" y="135" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Temperatures/Room1</text>
+  <text x="635" y="135" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#27ae60">22.5</text>
+
+  <rect x="480" y="144" width="165" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="485" y="157" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Temperatures/Room2</text>
+  <text x="635" y="157" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#27ae60">21.8</text>
+
+  <rect x="470" y="170" width="175" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="475" y="183" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Humidity</text>
+  <text x="635" y="183" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#95a5a6">FolderType</text>
+
+  <rect x="480" y="192" width="165" height="18" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="485" y="205" font-family="monospace" font-size="9" fill="#2c3e50">%opc:Humidity/Room1</text>
+  <text x="635" y="205" text-anchor="end" font-family="Arial, sans-serif" font-size="8" fill="#27ae60">55</text>
+
+  <text x="557" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#e67e22" font-weight="bold">↑ auto-discovered via crawler</text>
+  <text x="557" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">COV: enabled | Polling: 0 ms</text>
+
+  <!-- ==================== BOTTOM: Steps ==================== -->
+  <rect x="55" y="272" width="570" height="22" rx="4" fill="#f0f0f0" stroke="#ddd" stroke-width="0.5"/>
+  <text x="70" y="287" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50" font-weight="bold">①</text>
+  <text x="83" y="287" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">Create server + insert addresses</text>
+  <text x="265" y="287" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50" font-weight="bold">②</text>
+  <text x="278" y="287" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">Create client → auto-connects</text>
+  <text x="440" y="287" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50" font-weight="bold">③</text>
+  <text x="453" y="287" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">Addresses discovered + values synced</text>
+</svg>

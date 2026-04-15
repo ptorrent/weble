@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 380">
+  <defs>
+    <filter id="ish" x="-3%" y="-3%" width="108%" height="110%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1.5" flood-color="#00000018"/>
+    </filter>
+  </defs>
+
+  <!-- Title -->
+  <text x="375" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2c3e50">Weble IoT Universal Gateway</text>
+  <text x="375" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#7f8c8d">More than a gateway — a programmable multi-protocol platform</text>
+
+  <!-- ==================== LEFT: Field Devices ==================== -->
+  <rect x="15" y="65" width="135" height="280" rx="8" fill="#eaf2f8" stroke="#2980b9" stroke-width="1.5" filter="url(#ish)"/>
+  <rect x="15" y="65" width="135" height="20" rx="8" fill="#2980b9"/>
+  <rect x="15" y="77" width="135" height="8" fill="#2980b9"/>
+  <text x="82" y="79" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Field Devices</text>
+
+  <rect x="25" y="92" width="115" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="82" y="107" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">PLC / Controllers</text>
+  <rect x="25" y="119" width="115" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="82" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Energy Meters</text>
+  <rect x="25" y="146" width="115" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="82" y="161" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Sensors / Actuators</text>
+  <rect x="25" y="173" width="115" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="82" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Lighting (DALI, KNX)</text>
+  <rect x="25" y="200" width="115" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="82" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Wireless (Zigbee, EnOcean)</text>
+  <rect x="25" y="227" width="115" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="82" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">HVAC Systems</text>
+
+  <text x="82" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#2980b9">Modbus | BACnet | KNX</text>
+  <text x="82" y="283" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#2980b9">OPC UA | M-Bus | SNMP</text>
+  <text x="82" y="294" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#2980b9">SAIA | ADS | OBIS</text>
+  <text x="82" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">30+ protocols</text>
+
+  <!-- Arrow left → center -->
+  <line x1="152" y1="200" x2="172" y2="200" stroke="#2980b9" stroke-width="2" opacity="0.5"/>
+  <polygon points="170,195 178,200 170,205" fill="#2980b9" opacity="0.5"/>
+
+  <!-- ==================== CENTER: Gateway ==================== -->
+  <rect x="180" y="65" width="310" height="280" rx="12" fill="#fef9e7" stroke="#e67e22" stroke-width="2.5" filter="url(#ish)"/>
+  <rect x="180" y="65" width="310" height="24" rx="12" fill="#e67e22"/>
+  <rect x="180" y="79" width="310" height="10" fill="#e67e22"/>
+  <text x="335" y="81" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">Weble IoT Universal Gateway</text>
+
+  <!-- Drivers -->
+  <rect x="195" y="98" width="135" height="45" rx="5" fill="white" stroke="#2980b9" stroke-width="1.5" filter="url(#ish)"/>
+  <text x="262" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#2980b9">30+ Drivers</text>
+  <text x="262" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">protocol adapters</text>
+  <text x="262" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">auto-discovery</text>
+
+  <!-- Routes -->
+  <rect x="340" y="98" width="140" height="45" rx="5" fill="white" stroke="#8e44ad" stroke-width="1.5" filter="url(#ish)"/>
+  <text x="410" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#8e44ad">Routing Engine</text>
+  <text x="410" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">inter-protocol</text>
+  <text x="410" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">drag &amp; drop</text>
+
+  <!-- Logic -->
+  <rect x="195" y="152" width="135" height="45" rx="5" fill="white" stroke="#27ae60" stroke-width="1.5" filter="url(#ish)"/>
+  <text x="262" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Logic Module</text>
+  <text x="262" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">Blockly visual programming</text>
+  <text x="262" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">JavaScript functions</text>
+
+  <!-- Views -->
+  <rect x="340" y="152" width="140" height="45" rx="5" fill="white" stroke="#e67e22" stroke-width="1.5" filter="url(#ish)"/>
+  <text x="410" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#e67e22">Views &amp; Dashboards</text>
+  <text x="410" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">dynamic addressing</text>
+  <text x="410" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">data visualization</text>
+
+  <!-- Logging -->
+  <rect x="195" y="206" width="135" height="35" rx="5" fill="white" stroke="#3498db" stroke-width="1"/>
+  <text x="262" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#3498db">Logging &amp; Monitoring</text>
+  <text x="262" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">energy, trends, CSV</text>
+
+  <!-- API -->
+  <rect x="340" y="206" width="140" height="35" rx="5" fill="white" stroke="#95a5a6" stroke-width="1"/>
+  <text x="410" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#95a5a6">API</text>
+  <text x="410" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">JSON REST + WebSocket</text>
+
+  <!-- Cron / System -->
+  <rect x="195" y="250" width="285" height="25" rx="4" fill="#f8f9fa" stroke="#ddd" stroke-width="0.5"/>
+  <text x="337" y="266" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">Cron scheduler | Internal variables | System monitor | Network config</text>
+
+  <!-- Custom visu -->
+  <rect x="195" y="283" width="285" height="25" rx="4" fill="white" stroke="#8e44ad" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="337" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#8e44ad">Custom web visualizations (HTML/CSS/JS) | Static file server</text>
+
+  <!-- Programmable label -->
+  <text x="335" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e67e22" font-weight="bold">Fully programmable — JavaScript, Blockly, custom functions</text>
+
+  <!-- Arrow center → right -->
+  <line x1="492" y1="200" x2="512" y2="200" stroke="#27ae60" stroke-width="2" opacity="0.5"/>
+  <polygon points="510,195 518,200 510,205" fill="#27ae60" opacity="0.5"/>
+
+  <!-- ==================== RIGHT: Cloud & Outputs ==================== -->
+  <rect x="520" y="65" width="215" height="280" rx="8" fill="#e8f8f5" stroke="#27ae60" stroke-width="1.5" filter="url(#ish)"/>
+  <rect x="520" y="65" width="215" height="20" rx="8" fill="#27ae60"/>
+  <rect x="520" y="77" width="215" height="8" fill="#27ae60"/>
+  <text x="627" y="79" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Cloud, BMS &amp; Applications</text>
+
+  <rect x="530" y="92" width="195" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="627" y="107" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">MQTT Cloud (Azure, AWS, Google)</text>
+  <rect x="530" y="119" width="195" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="627" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">REST API / HTTP integrations</text>
+  <rect x="530" y="146" width="195" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="627" y="161" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">BMS / SCADA systems</text>
+  <rect x="530" y="173" width="195" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="627" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Email / SMS alerts</text>
+  <rect x="530" y="200" width="195" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="627" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">CSV exports / FTP reports</text>
+  <rect x="530" y="227" width="195" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="627" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Custom dashboards / web apps</text>
+  <rect x="530" y="254" width="195" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="627" y="269" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Remote gateways (VPN)</text>
+  <rect x="530" y="281" width="195" height="22" rx="3" fill="white" stroke="#bdc3c7" stroke-width="0.5"/>
+  <text x="627" y="296" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">LoRaWAN transmission</text>
+
+  <text x="627" y="325" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">route any protocol to any destination</text>
+  <text x="627" y="337" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">with value transformation</text>
+
+  <!-- ==================== BOTTOM ==================== -->
+  <rect x="100" y="358" width="550" height="18" rx="4" fill="#f8f9fa" stroke="#ddd" stroke-width="0.5"/>
+  <text x="375" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">Building automation | Energy monitoring | IoT integration | Custom applications | Remote management</text>
+</svg>

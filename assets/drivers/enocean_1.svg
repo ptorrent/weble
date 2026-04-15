@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs>
+    <filter id="esh" x="-3%" y="-3%" width="108%" height="110%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1.5" flood-color="#00000018"/>
+    </filter>
+    <marker id="ear" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#27ae60"/>
+    </marker>
+    <marker id="eao" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#e67e22"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2c3e50">EnOcean Driver — Battery-Free Wireless Sensors</text>
+
+  <!-- ==================== LEFT: EnOcean Devices ==================== -->
+
+  <!-- Temp sensor -->
+  <rect x="15" y="50" width="115" height="50" rx="6" fill="#e8f8f5" stroke="#27ae60" stroke-width="1.5" filter="url(#esh)"/>
+  <rect x="15" y="50" width="115" height="18" rx="6" fill="#27ae60"/>
+  <rect x="15" y="60" width="115" height="8" fill="#27ae60"/>
+  <text x="72" y="63" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Temp / Humidity</text>
+  <text x="72" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">A5-04-01</text>
+  <text x="72" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">☀ solar powered</text>
+
+  <!-- Rocker switch -->
+  <rect x="15" y="115" width="115" height="50" rx="6" fill="#eaf2f8" stroke="#2980b9" stroke-width="1.5" filter="url(#esh)"/>
+  <rect x="15" y="115" width="115" height="18" rx="6" fill="#2980b9"/>
+  <rect x="15" y="125" width="115" height="8" fill="#2980b9"/>
+  <text x="72" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Rocker Switch</text>
+  <text x="72" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">F6-02-01</text>
+  <text x="72" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">⚡ energy harvesting</text>
+
+  <!-- Window contact -->
+  <rect x="15" y="180" width="115" height="50" rx="6" fill="#fdf2e9" stroke="#e67e22" stroke-width="1.5" filter="url(#esh)"/>
+  <rect x="15" y="180" width="115" height="18" rx="6" fill="#e67e22"/>
+  <rect x="15" y="190" width="115" height="8" fill="#e67e22"/>
+  <text x="72" y="193" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Window Contact</text>
+  <text x="72" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">D5-00-01</text>
+  <text x="72" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">☀ solar powered</text>
+
+  <!-- CO2 sensor -->
+  <rect x="15" y="245" width="115" height="50" rx="6" fill="#f5eef8" stroke="#8e44ad" stroke-width="1.5" filter="url(#esh)"/>
+  <rect x="15" y="245" width="115" height="18" rx="6" fill="#8e44ad"/>
+  <rect x="15" y="255" width="115" height="8" fill="#8e44ad"/>
+  <text x="72" y="258" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">CO2 / VOC</text>
+  <text x="72" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">A5-09-04</text>
+  <text x="72" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">air quality</text>
+
+  <!-- Radio waves -->
+  <path d="M132,75 Q145,75 155,90" fill="none" stroke="#27ae60" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M132,140 Q145,140 155,130" fill="none" stroke="#2980b9" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M132,205 Q145,195 155,170" fill="none" stroke="#e67e22" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M132,270 Q145,250 155,210" fill="none" stroke="#8e44ad" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Radio label -->
+  <text x="148" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">868 MHz</text>
+
+  <!-- Radio waves icon -->
+  <path d="M150,130 Q158,118 166,130" fill="none" stroke="#95a5a6" stroke-width="1.5" opacity="0.6"/>
+  <path d="M146,130 Q158,112 170,130" fill="none" stroke="#95a5a6" stroke-width="1.5" opacity="0.4"/>
+  <path d="M142,130 Q158,106 174,130" fill="none" stroke="#95a5a6" stroke-width="1.5" opacity="0.3"/>
+
+  <!-- ==================== USB Receiver ==================== -->
+  <rect x="175" y="100" width="80" height="70" rx="6" fill="#f8f9fa" stroke="#7f8c8d" stroke-width="1.5" filter="url(#esh)"/>
+  <text x="215" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#2c3e50">EnOcean</text>
+  <text x="215" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">USB 300</text>
+  <text x="215" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">receiver</text>
+
+  <!-- USB arrow -->
+  <line x1="255" y1="135" x2="288" y2="135" stroke="#7f8c8d" stroke-width="1.5" marker-end="url(#eao)"/>
+  <text x="272" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">USB</text>
+
+  <!-- ==================== CENTER: Weble Gateway ==================== -->
+  <rect x="290" y="45" width="210" height="280" rx="10" fill="#fef9e7" stroke="#e67e22" stroke-width="2" filter="url(#esh)"/>
+  <rect x="290" y="45" width="210" height="26" rx="10" fill="#e67e22"/>
+  <rect x="290" y="61" width="210" height="10" fill="#e67e22"/>
+  <text x="395" y="63" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">Weble IoT Gateway</text>
+
+  <!-- EnOcean Driver -->
+  <rect x="305" y="82" width="180" height="30" rx="4" fill="white" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="395" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#27ae60">EnOcean Driver</text>
+
+  <!-- EEP decoder -->
+  <rect x="305" y="120" width="180" height="30" rx="4" fill="white" stroke="#8e44ad" stroke-width="1"/>
+  <text x="395" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#8e44ad">EEP Decoder (200+ profiles)</text>
+
+  <!-- Addresses -->
+  <rect x="305" y="160" width="180" height="90" rx="4" fill="white" stroke="#2980b9" stroke-width="1"/>
+  <text x="395" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#2980b9">Addresses</text>
+  <text x="315" y="192" font-family="monospace" font-size="7" fill="#2c3e50">%enocean:AABBCCDD</text>
+  <text x="325" y="204" font-family="monospace" font-size="7" fill="#2c3e50">/a5-04-01</text>
+  <text x="335" y="216" font-family="monospace" font-size="7" fill="#27ae60">/temperature → 22.5</text>
+  <text x="335" y="228" font-family="monospace" font-size="7" fill="#27ae60">/humidity → 55</text>
+  <text x="315" y="243" font-family="monospace" font-size="7" fill="#2c3e50">%enocean:11223344</text>
+
+  <!-- Routing -->
+  <rect x="305" y="260" width="180" height="22" rx="4" fill="#f0f0f0" stroke="#95a5a6" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="395" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d" font-style="italic">Routing Engine</text>
+
+  <!-- Routing arrows → Right -->
+  <line x1="500" y1="275" x2="537" y2="90" stroke="#27ae60" stroke-width="1.3" marker-end="url(#ear)"/>
+  <line x1="500" y1="275" x2="537" y2="175" stroke="#2980b9" stroke-width="1.3" marker-end="url(#ear)"/>
+  <line x1="500" y1="275" x2="537" y2="260" stroke="#e67e22" stroke-width="1.3" marker-end="url(#eao)"/>
+
+  <!-- ==================== RIGHT: Outputs ==================== -->
+
+  <rect x="540" y="60" width="150" height="50" rx="6" fill="#e8f8f5" stroke="#27ae60" stroke-width="1.5" filter="url(#esh)"/>
+  <rect x="540" y="60" width="150" height="18" rx="6" fill="#27ae60"/>
+  <rect x="540" y="70" width="150" height="8" fill="#27ae60"/>
+  <text x="615" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">BACnet / KNX</text>
+  <text x="615" y="93" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">sensor data → BMS</text>
+  <text x="615" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">HVAC, lighting control</text>
+
+  <rect x="540" y="145" width="150" height="50" rx="6" fill="#eaf2f8" stroke="#2980b9" stroke-width="1.5" filter="url(#esh)"/>
+  <rect x="540" y="145" width="150" height="18" rx="6" fill="#2980b9"/>
+  <rect x="540" y="155" width="150" height="8" fill="#2980b9"/>
+  <text x="615" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">MQTT / Cloud</text>
+  <text x="615" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">push to dashboard</text>
+  <text x="615" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">monitoring, analytics</text>
+
+  <rect x="540" y="230" width="150" height="50" rx="6" fill="#fdf2e9" stroke="#e67e22" stroke-width="1.5" filter="url(#esh)"/>
+  <rect x="540" y="230" width="150" height="18" rx="6" fill="#e67e22"/>
+  <rect x="540" y="240" width="150" height="8" fill="#e67e22"/>
+  <text x="615" y="243" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Alerts (SMTP/SMS)</text>
+  <text x="615" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">window open → alert</text>
+  <text x="615" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">CO2 high → notification</text>
+
+  <!-- ==================== BOTTOM ==================== -->
+  <rect x="80" y="340" width="560" height="30" rx="5" fill="#f8f9fa" stroke="#ddd" stroke-width="0.5"/>
+  <text x="360" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">Battery-free wireless sensors → automatic discovery &amp; EEP decoding → route to any protocol</text>
+  <text x="360" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#95a5a6">200+ EnOcean Equipment Profiles supported | No batteries required</text>
+</svg>

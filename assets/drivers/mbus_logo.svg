@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120">
+  <rect x="10" y="15" width="380" height="90" rx="12" fill="white" stroke="#ddd" stroke-width="1"/>
+  <defs>
+    <linearGradient id="mbGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1a5276;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2980b9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- M-Bus text -->
+  <text x="40" y="75" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="bold" fill="url(#mbGrad)">M-Bus</text>
+  <!-- Subtitle -->
+  <text x="245" y="55" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7f8c8d">Meter-Bus</text>
+  <text x="245" y="70" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7f8c8d">EN 13757</text>
+  <!-- Small meter icons -->
+  <circle cx="330" cy="52" r="8" fill="none" stroke="#2980b9" stroke-width="1.5" opacity="0.5"/>
+  <line x1="330" y1="48" x2="330" y2="52" stroke="#2980b9" stroke-width="1.5" opacity="0.5"/>
+  <line x1="330" y1="52" x2="334" y2="50" stroke="#2980b9" stroke-width="1" opacity="0.5"/>
+  <circle cx="355" cy="52" r="8" fill="none" stroke="#e67e22" stroke-width="1.5" opacity="0.5"/>
+  <line x1="355" y1="48" x2="355" y2="52" stroke="#e67e22" stroke-width="1.5" opacity="0.5"/>
+  <line x1="355" y1="52" x2="359" y2="50" stroke="#e67e22" stroke-width="1" opacity="0.5"/>
+  <!-- Bus line -->
+  <line x1="320" y1="72" x2="370" y2="72" stroke="#2980b9" stroke-width="2.5" opacity="0.4"/>
+  <line x1="330" y1="60" x2="330" y2="72" stroke="#2980b9" stroke-width="1" opacity="0.4"/>
+  <line x1="355" y1="60" x2="355" y2="72" stroke="#e67e22" stroke-width="1" opacity="0.4"/>
+  <circle cx="320" cy="72" r="2" fill="#2980b9" opacity="0.5"/>
+  <circle cx="370" cy="72" r="2" fill="#2980b9" opacity="0.5"/>
+</svg>

@@ -1,0 +1,110 @@
+{
+	name 		: "Eastron SDM630Modbus",
+	registers 	: {
+		'%M64512': { 
+			description :'Serial.', 
+			json:{
+				datatype:'int32BE',
+				readLoopDelay:1
+			}
+		},
+		'%Q0'	 	 :{ 
+			description :'Phase 1 line to neutral volts.', 	
+			json:{
+				datatype:'floatBE',readLoopDelay:1
+			}
+		},
+		'%Q2'	 	 :{ 
+			description :'Phase 2 line to neutral volts.', 	
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q4'	 	 :{ 
+			description :'Phase 3 line to neutral volts.', 	
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q6'	 	 :{ 
+			description :'Phase 1 current.', 				
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q8'	 	 :{ 
+			description :'Phase 2 current.', 				
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q10' 	 :{ 
+			description :'Phase 3 current.', 				
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q30' 	 :{ 
+			description :'Phase 1 power factor ', 			
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q32' 	 :{ 
+			description :'Phase 2 power factor ', 			
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q34' 	 :{ 
+			description :'Phase 3 power factor ', 			
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q12' 	 :{ 
+			description :'Phase 1 power in Watt.', 					
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q14' 	 :{ 
+			description :'Phase 2 power.', 					
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1,
+				scale:0.001
+			}
+		},
+		'%Q16' 	 :{ 
+			description :'Phase 3 power.', 					
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q72' 	 :{ 
+			description :'Import Wh since last reset (2).', 
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		},
+		'%Q74' 	 :{ 
+			description :'Export Wh since last reset (2).', 
+			json:{
+				datatype:'floatBE',
+				readLoopDelay:1
+			}
+		}
+	}
+}

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 320">
+  <defs>
+    <filter id="rsh" x="-3%" y="-3%" width="108%" height="110%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1.5" flood-color="#00000018"/>
+    </filter>
+    <marker id="rar" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#3498db"/>
+    </marker>
+    <marker id="ral" markerWidth="7" markerHeight="5" refX="0" refY="2.5" orient="auto">
+      <polygon points="7 0, 0 2.5, 7 5" fill="#3498db"/>
+    </marker>
+    <marker id="rag" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="375" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2c3e50">Remote Gateway — Cross-Site Proxy / Replica</text>
+
+  <!-- ==================== LEFT: Remote Site ==================== -->
+  <rect x="15" y="42" width="250" height="235" rx="10" fill="#eaf2f8" stroke="#2980b9" stroke-width="2" filter="url(#rsh)"/>
+  <rect x="15" y="42" width="250" height="24" rx="10" fill="#2980b9"/>
+  <rect x="15" y="56" width="250" height="10" fill="#2980b9"/>
+  <text x="140" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Remote Site — Weble Gateway A</text>
+
+  <!-- Remote gateway (e.g. Modbus) -->
+  <rect x="30" y="75" width="220" height="30" rx="4" fill="white" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="140" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#e67e22">Modbus Master</text>
+
+  <!-- Remote addresses -->
+  <rect x="30" y="112" width="220" height="55" rx="4" fill="white" stroke="#27ae60" stroke-width="1"/>
+  <text x="140" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Addresses</text>
+  <text x="40" y="143" font-family="monospace" font-size="8" fill="#2c3e50">%M1 = 22.5  (temperature)</text>
+  <text x="40" y="155" font-family="monospace" font-size="8" fill="#2c3e50">%M2 = 1234  (energy kWh)</text>
+  <text x="40" y="167" font-family="monospace" font-size="8" fill="#2c3e50">%M3 = 55    (humidity %)</text>
+
+  <!-- Remote devices -->
+  <rect x="30" y="175" width="105" height="35" rx="4" fill="#f8f9fa" stroke="#7f8c8d" stroke-width="0.5"/>
+  <text x="82" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Meters</text>
+  <text x="82" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">RS485 / serial</text>
+
+  <rect x="145" y="175" width="105" height="35" rx="4" fill="#f8f9fa" stroke="#7f8c8d" stroke-width="0.5"/>
+  <text x="197" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Sensors</text>
+  <text x="197" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">field devices</text>
+
+  <!-- Web API -->
+  <rect x="30" y="220" width="220" height="22" rx="4" fill="white" stroke="#3498db" stroke-width="1"/>
+  <text x="140" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#3498db">Web API — HTTPS WebSocket</text>
+  <text x="140" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">192.168.1.99:8080</text>
+
+  <!-- ==================== CENTER: VPN / Network ==================== -->
+  <rect x="290" y="100" width="100" height="70" rx="8" fill="#f0f0f0" stroke="#95a5a6" stroke-width="1.5" stroke-dasharray="6,3" filter="url(#rsh)"/>
+  <text x="340" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#95a5a6">VPN</text>
+  <text x="340" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">or LAN</text>
+  <text x="340" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">or internet</text>
+
+  <!-- Arrows: bidirectional sync -->
+  <line x1="267" y1="130" x2="288" y2="130" stroke="#3498db" stroke-width="1.5" marker-end="url(#rar)"/>
+  <line x1="288" y1="140" x2="267" y2="140" stroke="#3498db" stroke-width="1.5" marker-end="url(#ral)"/>
+  <line x1="392" y1="130" x2="413" y2="130" stroke="#3498db" stroke-width="1.5" marker-end="url(#rar)"/>
+  <line x1="413" y1="140" x2="392" y2="140" stroke="#3498db" stroke-width="1.5" marker-end="url(#ral)"/>
+
+  <!-- ==================== RIGHT: Local Site ==================== -->
+  <rect x="415" y="42" width="320" height="235" rx="10" fill="#fef9e7" stroke="#e67e22" stroke-width="2" filter="url(#rsh)"/>
+  <rect x="415" y="42" width="320" height="24" rx="10" fill="#e67e22"/>
+  <rect x="415" y="56" width="320" height="10" fill="#e67e22"/>
+  <text x="575" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Local Site — Weble Gateway B</text>
+
+  <!-- Remote Gateway Driver -->
+  <rect x="430" y="75" width="170" height="30" rx="4" fill="white" stroke="#8e44ad" stroke-width="1.5"/>
+  <text x="515" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#8e44ad">Remote Gateway Driver</text>
+
+  <!-- Replicated addresses -->
+  <rect x="430" y="112" width="170" height="55" rx="4" fill="white" stroke="#27ae60" stroke-width="1"/>
+  <text x="515" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Synced Addresses (replica)</text>
+  <text x="440" y="143" font-family="monospace" font-size="8" fill="#27ae60">%M1 = 22.5  ✓ synced</text>
+  <text x="440" y="155" font-family="monospace" font-size="8" fill="#27ae60">%M2 = 1234  ✓ synced</text>
+  <text x="440" y="167" font-family="monospace" font-size="8" fill="#27ae60">%M3 = 55    ✓ synced</text>
+
+  <!-- Routing -->
+  <rect x="430" y="178" width="170" height="22" rx="4" fill="#f0f0f0" stroke="#95a5a6" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="515" y="193" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d" font-style="italic">Routing Engine</text>
+
+  <!-- Local destinations -->
+  <rect x="618" y="75" width="105" height="40" rx="5" fill="white" stroke="#27ae60" stroke-width="1" filter="url(#rsh)"/>
+  <text x="670" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#27ae60">BACnet Server</text>
+  <text x="670" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">expose remote data</text>
+
+  <rect x="618" y="125" width="105" height="40" rx="5" fill="white" stroke="#3498db" stroke-width="1" filter="url(#rsh)"/>
+  <text x="670" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#3498db">MQTT Cloud</text>
+  <text x="670" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">push to dashboard</text>
+
+  <rect x="618" y="175" width="105" height="40" rx="5" fill="white" stroke="#c0392b" stroke-width="1" filter="url(#rsh)"/>
+  <text x="670" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#c0392b">Alerts</text>
+  <text x="670" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">SMTP / SMS</text>
+
+  <!-- Arrows to destinations -->
+  <line x1="600" y1="190" x2="615" y2="95" stroke="#27ae60" stroke-width="1" marker-end="url(#rag)"/>
+  <line x1="600" y1="190" x2="615" y2="145" stroke="#3498db" stroke-width="1" marker-end="url(#rar)"/>
+  <line x1="600" y1="190" x2="615" y2="195" stroke="#c0392b" stroke-width="1"/>
+
+  <!-- ==================== BOTTOM ==================== -->
+  <rect x="80" y="288" width="590" height="22" rx="4" fill="#f8f9fa" stroke="#ddd" stroke-width="0.5"/>
+  <text x="375" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">Remote addresses are replicated locally via WebSocket — route remote data to any local protocol</text>
+</svg>

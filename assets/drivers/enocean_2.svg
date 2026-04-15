@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 200">
+  <defs>
+    <filter id="e2sh" x="-3%" y="-3%" width="108%" height="110%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1.5" flood-color="#00000018"/>
+    </filter>
+  </defs>
+
+  <!-- Title -->
+  <text x="310" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2c3e50">EnOcean Equipment Profile (EEP) Structure</text>
+
+  <!-- EEP format box -->
+  <rect x="120" y="42" width="380" height="40" rx="8" fill="white" stroke="#2c3e50" stroke-width="1.5" filter="url(#e2sh)"/>
+
+  <!-- RORG -->
+  <rect x="135" y="48" width="90" height="28" rx="4" fill="#27ae60"/>
+  <text x="180" y="67" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="white">A5</text>
+
+  <!-- Separator -->
+  <text x="233" y="68" text-anchor="middle" font-family="monospace" font-size="16" fill="#2c3e50">-</text>
+
+  <!-- FUNC -->
+  <rect x="245" y="48" width="90" height="28" rx="4" fill="#2980b9"/>
+  <text x="290" y="67" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="white">04</text>
+
+  <!-- Separator -->
+  <text x="343" y="68" text-anchor="middle" font-family="monospace" font-size="16" fill="#2c3e50">-</text>
+
+  <!-- TYPE -->
+  <rect x="355" y="48" width="90" height="28" rx="4" fill="#e67e22"/>
+  <text x="400" y="67" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="white">01</text>
+
+  <!-- Arrows down -->
+  <line x1="180" y1="82" x2="180" y2="98" stroke="#27ae60" stroke-width="1.5"/>
+  <line x1="290" y1="82" x2="290" y2="98" stroke="#2980b9" stroke-width="1.5"/>
+  <line x1="400" y1="82" x2="400" y2="98" stroke="#e67e22" stroke-width="1.5"/>
+
+  <!-- RORG description -->
+  <rect x="100" y="100" width="160" height="85" rx="6" fill="#e8f8f5" stroke="#27ae60" stroke-width="1" filter="url(#e2sh)"/>
+  <text x="180" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#27ae60">RORG</text>
+  <text x="180" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Radio telegram type</text>
+  <line x1="115" y1="138" x2="245" y2="138" stroke="#ddd" stroke-width="0.5"/>
+  <text x="115" y="152" font-family="monospace" font-size="8" fill="#2c3e50">F6 = RPS (switches)</text>
+  <text x="115" y="163" font-family="monospace" font-size="8" fill="#2c3e50">D5 = 1BS (contacts)</text>
+  <text x="115" y="174" font-family="monospace" font-size="8" fill="#2c3e50">A5 = 4BS (sensors)</text>
+  <text x="115" y="185" font-family="monospace" font-size="8" fill="#2c3e50">D2 = VLD (variable)</text>
+
+  <!-- FUNC description -->
+  <rect x="270" y="100" width="130" height="85" rx="6" fill="#eaf2f8" stroke="#2980b9" stroke-width="1" filter="url(#e2sh)"/>
+  <text x="335" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#2980b9">FUNC</text>
+  <text x="335" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Function group</text>
+  <line x1="285" y1="138" x2="385" y2="138" stroke="#ddd" stroke-width="0.5"/>
+  <text x="285" y="152" font-family="monospace" font-size="8" fill="#2c3e50">02 = temperature</text>
+  <text x="285" y="163" font-family="monospace" font-size="8" fill="#2c3e50">04 = temp+humidity</text>
+  <text x="285" y="174" font-family="monospace" font-size="8" fill="#2c3e50">09 = air quality</text>
+  <text x="285" y="185" font-family="monospace" font-size="8" fill="#2c3e50">10 = room control</text>
+
+  <!-- TYPE description -->
+  <rect x="410" y="100" width="130" height="85" rx="6" fill="#fdf2e9" stroke="#e67e22" stroke-width="1" filter="url(#e2sh)"/>
+  <text x="475" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#e67e22">TYPE</text>
+  <text x="475" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Specific device type</text>
+  <line x1="425" y1="138" x2="525" y2="138" stroke="#ddd" stroke-width="0.5"/>
+  <text x="425" y="152" font-family="monospace" font-size="8" fill="#2c3e50">01 = range 0-40°C</text>
+  <text x="425" y="163" font-family="monospace" font-size="8" fill="#2c3e50">02 = range -20-60°C</text>
+  <text x="425" y="174" font-family="monospace" font-size="8" fill="#2c3e50">03 = range -30-50°C</text>
+  <text x="425" y="185" font-family="monospace" font-size="8" fill="#7f8c8d">...</text>
+</svg>

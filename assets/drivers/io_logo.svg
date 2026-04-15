@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 130">
+  <rect x="10" y="10" width="420" height="110" rx="12" fill="white" stroke="#ddd" stroke-width="1"/>
+  <defs>
+    <linearGradient id="ioGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2c3e50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3498db;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- I/O text -->
+  <text x="35" y="80" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="url(#ioGrad)">I/O</text>
+  <!-- Subtitle -->
+  <text x="150" y="50" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7f8c8d">Inputs / Outputs</text>
+  <text x="150" y="66" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7f8c8d">1-Wire</text>
+
+  <!-- Input symbol: arrow pointing in -->
+  <rect x="280" y="30" width="50" height="30" rx="3" fill="none" stroke="#27ae60" stroke-width="1.5"/>
+  <line x1="265" y1="45" x2="280" y2="45" stroke="#27ae60" stroke-width="2"/>
+  <polygon points="276,40 284,45 276,50" fill="#27ae60"/>
+  <text x="305" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#27ae60">DI</text>
+  <text x="305" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#27ae60">AI</text>
+
+  <!-- Output symbol: arrow pointing out -->
+  <rect x="350" y="30" width="50" height="30" rx="3" fill="none" stroke="#e67e22" stroke-width="1.5"/>
+  <line x1="400" y1="45" x2="415" y2="45" stroke="#e67e22" stroke-width="2"/>
+  <polygon points="411,40 419,45 411,50" fill="#e67e22"/>
+  <text x="375" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e67e22">DO</text>
+  <text x="375" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e67e22">AO</text>
+
+  <!-- 1-Wire / temp symbol -->
+  <circle cx="305" cy="85" r="10" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <line x1="305" y1="80" x2="305" y2="88" stroke="#c0392b" stroke-width="1.5"/>
+  <circle cx="305" cy="89" r="2" fill="#c0392b"/>
+  <text x="320" y="88" font-family="Arial, sans-serif" font-size="8" fill="#c0392b">°C</text>
+
+  <!-- LED symbol -->
+  <circle cx="370" cy="85" r="6" fill="#f1c40f" stroke="#e67e22" stroke-width="1"/>
+  <line x1="362" y1="77" x2="360" y2="74" stroke="#f1c40f" stroke-width="1"/>
+  <line x1="370" y1="76" x2="370" y2="73" stroke="#f1c40f" stroke-width="1"/>
+  <line x1="378" y1="77" x2="380" y2="74" stroke="#f1c40f" stroke-width="1"/>
+  <text x="370" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e67e22">LED</text>
+
+  <!-- Bottom -->
+  <text x="35" y="108" font-family="monospace" font-size="9" fill="#95a5a6">%DI1  %DO1  %AI1  %AO1  %LED1  %TEMP1</text>
+</svg>

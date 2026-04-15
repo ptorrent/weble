@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 130">
+  <rect x="10" y="10" width="420" height="110" rx="12" fill="white" stroke="#ddd" stroke-width="1"/>
+  <defs>
+    <linearGradient id="htGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2c3e50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3498db;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- HTTP text -->
+  <text x="30" y="78" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="bold" fill="url(#htGrad)">HTTP</text>
+  <!-- Slash -->
+  <text x="174" y="78" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#bdc3c7">/</text>
+  <!-- S -->
+  <text x="192" y="78" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="bold" fill="#27ae60">S</text>
+  <!-- Lock icon -->
+  <rect x="230" y="52" width="16" height="12" rx="2" fill="#27ae60"/>
+  <path d="M233,52 L233,47 Q233,40 238,40 Q243,40 243,47 L243,52" fill="none" stroke="#27ae60" stroke-width="2"/>
+  <circle cx="238" cy="59" r="2" fill="white"/>
+  <!-- Subtitle -->
+  <text x="290" y="50" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#7f8c8d">Server &amp; Client</text>
+  <text x="290" y="65" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#7f8c8d">REST API</text>
+  <text x="290" y="80" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#7f8c8d">WebSocket</text>
+  <!-- Globe icon -->
+  <circle cx="405" cy="65" r="15" fill="none" stroke="#3498db" stroke-width="1.5" opacity="0.4"/>
+  <ellipse cx="405" cy="65" rx="8" ry="15" fill="none" stroke="#3498db" stroke-width="1" opacity="0.3"/>
+  <line x1="391" y1="60" x2="419" y2="60" stroke="#3498db" stroke-width="0.8" opacity="0.3"/>
+  <line x1="391" y1="70" x2="419" y2="70" stroke="#3498db" stroke-width="0.8" opacity="0.3"/>
+  <!-- Bottom text -->
+  <text x="30" y="105" font-family="monospace" font-size="10" fill="#95a5a6">GET  POST  PUT  DELETE  PATCH  WS</text>
+</svg>

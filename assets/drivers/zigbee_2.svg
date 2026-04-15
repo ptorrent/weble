@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 430">
+  <defs>
+    <filter id="zsh" x="-3%" y="-3%" width="108%" height="110%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1.5" flood-color="#00000018"/>
+    </filter>
+    <marker id="zarR" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#7f8c8d"/>
+    </marker>
+    <marker id="zarO" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#e74011"/>
+    </marker>
+    <marker id="zarG" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="375" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2c3e50">Zigbee Driver — Internal Architecture</text>
+
+  <!-- ==================== LEFT: Zigbee Devices ==================== -->
+
+  <!-- Temp sensor -->
+  <rect x="15" y="55" width="125" height="55" rx="6" fill="#fdf2e9" stroke="#e74011" stroke-width="1.5" filter="url(#zsh)"/>
+  <rect x="15" y="55" width="125" height="20" rx="6" fill="#e74011"/>
+  <rect x="15" y="65" width="125" height="10" fill="#e74011"/>
+  <text x="77" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Temp/Hum Sensor</text>
+  <text x="77" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">temperature, humidity</text>
+  <text x="77" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">battery powered</text>
+
+  <!-- Light -->
+  <rect x="15" y="130" width="125" height="55" rx="6" fill="#fdf2e9" stroke="#e74011" stroke-width="1.5" filter="url(#zsh)"/>
+  <rect x="15" y="130" width="125" height="20" rx="6" fill="#e74011"/>
+  <rect x="15" y="140" width="125" height="10" fill="#e74011"/>
+  <text x="77" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Smart Light</text>
+  <text x="77" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">brightness, color_temp</text>
+  <text x="77" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">on/off, dimmable</text>
+
+  <!-- Door sensor -->
+  <rect x="15" y="205" width="125" height="55" rx="6" fill="#fdf2e9" stroke="#e74011" stroke-width="1.5" filter="url(#zsh)"/>
+  <rect x="15" y="205" width="125" height="20" rx="6" fill="#e74011"/>
+  <rect x="15" y="215" width="125" height="10" fill="#e74011"/>
+  <text x="77" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Door Contact</text>
+  <text x="77" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">contact, battery</text>
+  <text x="77" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">open/closed</text>
+
+  <!-- Smart plug -->
+  <rect x="15" y="280" width="125" height="55" rx="6" fill="#fdf2e9" stroke="#e74011" stroke-width="1.5" filter="url(#zsh)"/>
+  <rect x="15" y="280" width="125" height="20" rx="6" fill="#e74011"/>
+  <rect x="15" y="290" width="125" height="10" fill="#e74011"/>
+  <text x="77" y="295" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Smart Plug</text>
+  <text x="77" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">power, energy, state</text>
+  <text x="77" y="327" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">on/off, metering</text>
+
+  <!-- Wireless arrows devices → coordinator -->
+  <path d="M142,82 Q165,82 175,100" fill="none" stroke="#e74011" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#zarO)"/>
+  <path d="M142,157 Q165,157 175,140" fill="none" stroke="#e74011" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#zarO)"/>
+  <path d="M142,232 Q165,220 175,190" fill="none" stroke="#e74011" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#zarO)"/>
+  <path d="M142,307 Q165,280 175,220" fill="none" stroke="#e74011" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#zarO)"/>
+
+  <!-- Label -->
+  <text x="158" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e74011">Zigbee mesh</text>
+  <text x="158" y="59" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e74011">802.15.4</text>
+
+  <!-- ==================== Coordinator USB ==================== -->
+  <rect x="175" y="95" width="75" height="130" rx="6" fill="#f8f9fa" stroke="#7f8c8d" stroke-width="1.5" filter="url(#zsh)"/>
+  <rect x="175" y="95" width="75" height="20" rx="6" fill="#7f8c8d"/>
+  <rect x="175" y="105" width="75" height="10" fill="#7f8c8d"/>
+  <text x="212" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Coordinator</text>
+  <text x="212" y="133" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">USB Dongle</text>
+  <text x="212" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">CC2652</text>
+  <text x="212" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">ConBee</text>
+  <text x="212" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">EFR32</text>
+  <text x="212" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#95a5a6">etc...</text>
+
+  <!-- USB arrow -->
+  <text x="212" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">USB / Serial</text>
+
+  <!-- ==================== CENTER: Weble Gateway ==================== -->
+  <rect x="270" y="55" width="250" height="310" rx="10" fill="#fef9e7" stroke="#f5a623" stroke-width="2" filter="url(#zsh)"/>
+  <rect x="270" y="55" width="250" height="28" rx="10" fill="#f5a623"/>
+  <rect x="270" y="73" width="250" height="10" fill="#f5a623"/>
+  <text x="395" y="74" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">Weble IoT Gateway</text>
+
+  <!-- zigbee2mqtt process -->
+  <rect x="285" y="95" width="220" height="50" rx="5" fill="white" stroke="#e74011" stroke-width="1" filter="url(#zsh)"/>
+  <text x="395" y="113" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e74011">zigbee2mqtt</text>
+  <text x="395" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">device management, pairing, OTA</text>
+
+  <!-- USB arrow to zigbee2mqtt -->
+  <line x1="250" y1="160" x2="250" y2="120" stroke="#7f8c8d" stroke-width="1.5"/>
+  <line x1="250" y1="120" x2="283" y2="120" stroke="#7f8c8d" stroke-width="1.5" marker-end="url(#zarR)"/>
+
+  <!-- MQTT broker -->
+  <rect x="285" y="160" width="100" height="35" rx="5" fill="white" stroke="#8e44ad" stroke-width="1"/>
+  <text x="335" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#8e44ad">MQTT Broker</text>
+  <text x="335" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">port 28522</text>
+
+  <!-- Arrow zigbee2mqtt ↔ broker -->
+  <line x1="335" y1="145" x2="335" y2="158" stroke="#8e44ad" stroke-width="1.2" marker-end="url(#zarR)"/>
+
+  <!-- MQTT client (driver) -->
+  <rect x="405" y="160" width="100" height="35" rx="5" fill="white" stroke="#8e44ad" stroke-width="1"/>
+  <text x="455" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#8e44ad">MQTT Client</text>
+  <text x="455" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">Zigbee driver</text>
+
+  <!-- Arrow broker ↔ client -->
+  <line x1="385" y1="177" x2="403" y2="177" stroke="#8e44ad" stroke-width="1.2" marker-end="url(#zarR)"/>
+
+  <!-- Web proxy -->
+  <rect x="285" y="210" width="220" height="30" rx="5" fill="white" stroke="#3498db" stroke-width="1"/>
+  <text x="395" y="229" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#3498db">Web Proxy → <tspan font-weight="bold">/zigbee</tspan> (zigbee2mqtt UI)</text>
+
+  <!-- Routing engine -->
+  <rect x="285" y="252" width="220" height="22" rx="4" fill="#f0f0f0" stroke="#95a5a6" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="395" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d" font-style="italic">Routing Engine</text>
+
+  <!-- Address mapping -->
+  <rect x="285" y="285" width="220" height="65" rx="5" fill="white" stroke="#27ae60" stroke-width="1"/>
+  <text x="395" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Address Mapping</text>
+  <text x="295" y="316" font-family="monospace" font-size="8" fill="#2c3e50">%mqtt:zigbee2mqtt/Sensor1</text>
+  <text x="395" y="316" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">→</text>
+  <text x="410" y="316" font-family="monospace" font-size="8" fill="#27ae60">%zig:Sensor1</text>
+  <text x="295" y="330" font-family="monospace" font-size="8" fill="#2c3e50">%mqtt:zigbee2mqtt/Light/set</text>
+  <text x="395" y="330" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">→</text>
+  <text x="410" y="330" font-family="monospace" font-size="8" fill="#27ae60">%zig:Light/set</text>
+  <text x="295" y="344" font-family="monospace" font-size="8" fill="#2c3e50">%mqtt:.../temperature</text>
+  <text x="395" y="344" font-family="Arial, sans-serif" font-size="8" fill="#7f8c8d">→</text>
+  <text x="410" y="344" font-family="monospace" font-size="8" fill="#27ae60">%zig:.../temperature</text>
+
+  <!-- ==================== RIGHT: Outputs ==================== -->
+
+  <!-- Browser / UI -->
+  <rect x="570" y="100" width="160" height="55" rx="6" fill="#eaf2f8" stroke="#3498db" stroke-width="1.5" filter="url(#zsh)"/>
+  <rect x="570" y="100" width="160" height="20" rx="6" fill="#3498db"/>
+  <rect x="570" y="110" width="160" height="10" fill="#3498db"/>
+  <text x="650" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Web Browser</text>
+  <text x="650" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">zigbee2mqtt UI (iframe)</text>
+  <text x="650" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">pairing, config, OTA</text>
+
+  <!-- Routes to other protocols -->
+  <rect x="570" y="190" width="160" height="55" rx="6" fill="#e8f8f5" stroke="#27ae60" stroke-width="1.5" filter="url(#zsh)"/>
+  <rect x="570" y="190" width="160" height="20" rx="6" fill="#27ae60"/>
+  <rect x="570" y="200" width="160" height="10" fill="#27ae60"/>
+  <text x="650" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Routes</text>
+  <text x="650" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">→ BACnet, Modbus, MQTT</text>
+  <text x="650" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">→ Cloud, CSV, alerts</text>
+
+  <!-- Arrows right -->
+  <line x1="520" y1="225" x2="567" y2="127" stroke="#3498db" stroke-width="1.5" marker-end="url(#zarR)"/>
+  <line x1="520" y1="263" x2="567" y2="217" stroke="#27ae60" stroke-width="1.5" marker-end="url(#zarG)"/>
+
+  <!-- ==================== LEGEND ==================== -->
+  <rect x="150" y="385" width="450" height="35" rx="5" fill="#f8f9fa" stroke="#ddd" stroke-width="1"/>
+  <text x="170" y="405" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">Zigbee devices pair via the coordinator. zigbee2mqtt maps devices to MQTT topics.</text>
+  <text x="170" y="417" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">The Weble driver translates MQTT topics to %zig: addresses, routable to any protocol.</text>
+</svg>

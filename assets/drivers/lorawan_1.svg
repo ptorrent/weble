@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310">
+  <defs>
+    <filter id="lsh" x="-3%" y="-3%" width="108%" height="110%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1.5" flood-color="#00000018"/>
+    </filter>
+    <marker id="lar" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#2980b9"/>
+    </marker>
+    <marker id="lag" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2c3e50">LoRaWAN Driver — Gateway as End-Device Transmitter</text>
+
+  <!-- ==================== LEFT: Local protocols ==================== -->
+  <rect x="15" y="50" width="115" height="45" rx="5" fill="#eaf2f8" stroke="#2980b9" stroke-width="1.5" filter="url(#lsh)"/>
+  <rect x="15" y="50" width="115" height="16" rx="5" fill="#2980b9"/>
+  <rect x="15" y="58" width="115" height="8" fill="#2980b9"/>
+  <text x="72" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Modbus Meter</text>
+  <text x="72" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">energy, power</text>
+
+  <rect x="15" y="110" width="115" height="45" rx="5" fill="#e8f8f5" stroke="#27ae60" stroke-width="1.5" filter="url(#lsh)"/>
+  <rect x="15" y="110" width="115" height="16" rx="5" fill="#27ae60"/>
+  <rect x="15" y="118" width="115" height="8" fill="#27ae60"/>
+  <text x="72" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">M-Bus Meter</text>
+  <text x="72" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">water, heat</text>
+
+  <rect x="15" y="170" width="115" height="45" rx="5" fill="#fdf2e9" stroke="#e67e22" stroke-width="1.5" filter="url(#lsh)"/>
+  <rect x="15" y="170" width="115" height="16" rx="5" fill="#e67e22"/>
+  <rect x="15" y="178" width="115" height="8" fill="#e67e22"/>
+  <text x="72" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">BACnet Sensor</text>
+  <text x="72" y="203" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">temperature, CO2</text>
+
+  <!-- Arrows left → gateway -->
+  <line x1="132" y1="72" x2="175" y2="115" stroke="#2980b9" stroke-width="1.2" marker-end="url(#lar)"/>
+  <line x1="132" y1="132" x2="175" y2="130" stroke="#27ae60" stroke-width="1.2" marker-end="url(#lag)"/>
+  <line x1="132" y1="192" x2="175" y2="145" stroke="#e67e22" stroke-width="1.2"/>
+
+  <!-- ==================== CENTER: Weble Gateway ==================== -->
+  <rect x="178" y="50" width="195" height="210" rx="10" fill="#fef9e7" stroke="#e67e22" stroke-width="2" filter="url(#lsh)"/>
+  <rect x="178" y="50" width="195" height="24" rx="10" fill="#e67e22"/>
+  <rect x="178" y="64" width="195" height="10" fill="#e67e22"/>
+  <text x="275" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Weble IoT Gateway</text>
+
+  <!-- Routes -->
+  <rect x="193" y="82" width="165" height="22" rx="4" fill="#f0f0f0" stroke="#95a5a6" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="275" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d" font-style="italic">Routes → encode → LoRaWAN</text>
+
+  <!-- LoRaWAN Driver -->
+  <rect x="193" y="112" width="165" height="30" rx="4" fill="white" stroke="#8e44ad" stroke-width="1.5"/>
+  <text x="275" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#8e44ad">LoRaWAN Driver</text>
+
+  <!-- Emit addresses -->
+  <rect x="193" y="150" width="165" height="48" rx="4" fill="white" stroke="#27ae60" stroke-width="1"/>
+  <text x="275" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#27ae60">Emit (uplink)</text>
+  <text x="203" y="178" font-family="monospace" font-size="7" fill="#2c3e50">%lora:C1  → energy (float)</text>
+  <text x="203" y="190" font-family="monospace" font-size="7" fill="#2c3e50">%lora:U10 → temp (int16)</text>
+
+  <!-- USB module -->
+  <rect x="193" y="208" width="165" height="28" rx="4" fill="#f8f9fa" stroke="#7f8c8d" stroke-width="1"/>
+  <text x="275" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2c3e50">LoRaWAN USB Module</text>
+  <text x="275" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">serial port | OTAA/ABP</text>
+
+  <!-- ==================== Radio ==================== -->
+  <!-- Radio waves -->
+  <path d="M375,180 Q390,165 405,180" fill="none" stroke="#8e44ad" stroke-width="1.5" opacity="0.5"/>
+  <path d="M375,180 Q395,155 415,180" fill="none" stroke="#8e44ad" stroke-width="1.5" opacity="0.35"/>
+  <path d="M375,180 Q400,145 425,180" fill="none" stroke="#8e44ad" stroke-width="1.5" opacity="0.2"/>
+  <text x="400" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#8e44ad">868 MHz</text>
+  <text x="400" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">LoRa radio</text>
+  <text x="400" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">up to 15 km</text>
+
+  <!-- ==================== RIGHT: LoRaWAN Network ==================== -->
+
+  <!-- LoRa Gateway -->
+  <rect x="435" y="80" width="120" height="55" rx="6" fill="#f5eef8" stroke="#8e44ad" stroke-width="1.5" filter="url(#lsh)"/>
+  <rect x="435" y="80" width="120" height="18" rx="6" fill="#8e44ad"/>
+  <rect x="435" y="90" width="120" height="8" fill="#8e44ad"/>
+  <text x="495" y="93" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">LoRa Gateway</text>
+  <text x="495" y="113" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">radio → IP</text>
+  <text x="495" y="127" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">on building / tower</text>
+
+  <!-- Arrow gateway → network server -->
+  <line x1="557" y1="107" x2="587" y2="107" stroke="#7f8c8d" stroke-width="1.2" marker-end="url(#lar)"/>
+  <text x="572" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#7f8c8d">IP</text>
+
+  <!-- Network Server -->
+  <rect x="590" y="55" width="115" height="55" rx="6" fill="#eaf2f8" stroke="#3498db" stroke-width="1.5" filter="url(#lsh)"/>
+  <rect x="590" y="55" width="115" height="18" rx="6" fill="#3498db"/>
+  <rect x="590" y="65" width="115" height="8" fill="#3498db"/>
+  <text x="647" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Network Server</text>
+  <text x="647" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">TTN, Chirpstack</text>
+  <text x="647" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">Loriot, Actility</text>
+
+  <!-- Arrow → Cloud -->
+  <line x1="647" y1="112" x2="647" y2="138" stroke="#3498db" stroke-width="1.2" marker-end="url(#lar)"/>
+
+  <!-- Cloud / Application -->
+  <rect x="590" y="140" width="115" height="55" rx="6" fill="#e8f8f5" stroke="#27ae60" stroke-width="1.5" filter="url(#lsh)"/>
+  <rect x="590" y="140" width="115" height="18" rx="6" fill="#27ae60"/>
+  <rect x="590" y="150" width="115" height="8" fill="#27ae60"/>
+  <text x="647" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">Cloud / App</text>
+  <text x="647" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">dashboard</text>
+  <text x="647" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2c3e50">monitoring, alerts</text>
+
+  <!-- ==================== BOTTOM ==================== -->
+  <rect x="60" y="272" width="600" height="28" rx="5" fill="#f8f9fa" stroke="#ddd" stroke-width="0.5"/>
+  <text x="360" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">Local protocols (Modbus, M-Bus, BACnet...) → Weble Gateway → LoRaWAN USB module → radio → network server → cloud</text>
+  <text x="360" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#95a5a6">The gateway acts as a LoRaWAN end-device (sensor/transmitter), NOT as a LoRaWAN gateway</text>
+</svg>
