@@ -123,8 +123,8 @@ Once the heating data is retrieved on the Weble IoT Gateway, it can be used for 
 - **Building monitoring**: Track temperatures and equipment status in real-time
 - **Alarm management**: Detect sensor failures or abnormal conditions via disturbance registers
 - **Energy optimization**: Log valve positions and pump states to analyze system efficiency
-- **Remote supervision**: Send data to cloud platforms via [MQTT](/iot/drivers/mqtt) for centralized building management
-- **Historical logging**: Export data as [CSV](/iot/drivers/csv) files for analysis or regulatory compliance
+- **Remote supervision**: Send data to cloud platforms via [MQTT](../drivers/mqtt.md) for centralized building management
+- **Historical logging**: Export data as [CSV](../drivers/csv.md) files for analysis or regulatory compliance
 
 # 6 Supported Models
 

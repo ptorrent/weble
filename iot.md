@@ -29,9 +29,9 @@ The platform supports **30+ communication protocols** out of the box and can be 
 
 | Page | Description |
 |---|---|
-| [First start](/en/iot/first-start) | Initial setup and configuration of the gateway after first power-on. |
-| [Gateways](/en/iot/gateways) | How to create, configure, start, and manage gateway instances (driver instances). |
-| [Network](/en/iot/network) | Network configuration — Ethernet, WiFi, static IP, DHCP, DNS, firewall. |
+| [First start](./iot/first-start.md) | Initial setup and configuration of the gateway after first power-on. |
+| [Gateways](./iot/gateways.md) | How to create, configure, start, and manage gateway instances (driver instances). |
+| [Network](./iot/network.md) | Network configuration — Ethernet, WiFi, static IP, DHCP, DNS, firewall. |
 
 &nbsp;
 
@@ -41,7 +41,7 @@ Drivers are the protocol adapters that connect the gateway to external devices a
 
 | Page | Description |
 |---|---|
-| [Drivers overview](/en/iot/drivers) | Complete list of all 30+ supported drivers organized by category — building automation, IoT & cloud, alarming, and system. |
+| [Drivers overview](./iot/drivers.md) | Complete list of all 30+ supported drivers organized by category — building automation, IoT & cloud, alarming, and system. |
 
 **Key protocols:** Modbus, BACnet, KNX, OPC UA, DALI, M-Bus, SNMP, MQTT, HTTP/S, Zigbee, LoRaWAN, EnOcean, SAIA, ADS (Beckhoff), OBIS/IEC 62056, and many more.
 
@@ -53,9 +53,9 @@ The routing engine is the heart of the gateway — it transfers data between any
 
 | Page | Description |
 |---|---|
-| [Routes](/en/iot/routes) | The universal routing table — configure data transfer between any two addresses with drag-and-drop, value transformation, conditions, and regular expressions. |
-| [Route functions (Blockly)](/en/iot/blockly) | Visual programming with Blockly block diagrams — design routing functions without coding. Supports math, logic, loops, and protocol-specific blocks. |
-| [Logic Module](/en/iot/logic) | Programmable visual logical circuits for complex automation scenarios — timers, comparators, gates, PID controllers, state machines, and custom JavaScript blocks. |
+| [Routes](./iot/routes.md) | The universal routing table — configure data transfer between any two addresses with drag-and-drop, value transformation, conditions, and regular expressions. |
+| [Route functions (Blockly)](./iot/blockly.md) | Visual programming with Blockly block diagrams — design routing functions without coding. Supports math, logic, loops, and protocol-specific blocks. |
+| [Logic Module](./iot/logic.md) | Programmable visual logical circuits for complex automation scenarios — timers, comparators, gates, PID controllers, state machines, and custom JavaScript blocks. |
 
 &nbsp;
 
@@ -63,7 +63,7 @@ The routing engine is the heart of the gateway — it transfers data between any
 
 | Page | Description |
 |---|---|
-| [Views](/en/iot/views) | Dynamic address views for organizing, monitoring, and visualizing data. Supports dynamic addressing for creating flexible dashboards. |
+| [Views](./iot/views.md) | Dynamic address views for organizing, monitoring, and visualizing data. Supports dynamic addressing for creating flexible dashboards. |
 
 Any address value can be **logged** for historical trend analysis and energy monitoring. Data can be exported as CSV files and uploaded to remote servers via FTP for automated reporting.
 
@@ -73,9 +73,9 @@ Any address value can be **logged** for historical trend analysis and energy mon
 
 | Page | Description |
 |---|---|
-| [API](/en/iot/api) | JSON REST API and WebSocket interface for reading/writing address values, managing gateways, and integrating with external applications and custom dashboards. |
+| [API](./iot/api.md) | JSON REST API and WebSocket interface for reading/writing address values, managing gateways, and integrating with external applications and custom dashboards. |
 
-The HTTP driver also supports [custom web visualizations](/en/iot/drivers/http) — serve HTML/CSS/JS files directly from the gateway to build custom dashboards that interact with the data through the API.
+The HTTP driver also supports [custom web visualizations](./iot/drivers/http.md) — serve HTML/CSS/JS files directly from the gateway to build custom dashboards that interact with the data through the API.
 
 &nbsp;
 
@@ -85,14 +85,14 @@ Practical examples and real-world integration scenarios:
 
 | Article | Description |
 |---|---|
-| [Airthings MQTT to BACnet](/en/iot/articles/airthingstobacnet) | Route Airthings air quality sensor data from MQTT to BACnet using advanced routing functions. |
-| [BACnet VAV regulation](/en/iot/articles/bacnet_vav_regulation) | Advanced routing with multiple sources for VAV (Variable Air Volume) regulation. |
-| [Counter to instantaneous](/en/iot/articles/countertoinstantaneous) | Convert energy meter counter values to instantaneous consumption values. |
-| [Email gateway status alerts](/en/iot/articles/emailgwstatusalerts) | Send email alerts when a gateway has issues or restarts, using the SMTP driver. |
-| [Landis & Gyr E450 meters](/en/iot/articles/landis_e450) | Integration of Landis & Gyr E450 electricity meters deployed by Romande Energie. |
-| [M-Bus Siemens RVD25x/RVD26x](/en/iot/articles/mbus_rvd2xx) | Full M-Bus support for Siemens RVD heating controllers with multi-frame data. |
-| [Modbus watchdog counter](/en/iot/articles/modbuswatchdogcounter) | Reset a Modbus register to a safe value when it drops below a threshold. |
-| [Routing watchdog](/en/iot/articles/routingwatchdog) | Implement a routing watchdog using a custom JavaScript gate in the logic module. |
+| [Airthings MQTT to BACnet](./iot/articles/airthingstobacnet.md) | Route Airthings air quality sensor data from MQTT to BACnet using advanced routing functions. |
+| [BACnet VAV regulation](./iot/articles/bacnet_vav_regulation.md) | Advanced routing with multiple sources for VAV (Variable Air Volume) regulation. |
+| [Counter to instantaneous](./iot/articles/countertoinstantaneous.md) | Convert energy meter counter values to instantaneous consumption values. |
+| [Email gateway status alerts](./iot/articles/emailgwstatusalerts.md) | Send email alerts when a gateway has issues or restarts, using the SMTP driver. |
+| [Landis & Gyr E450 meters](./iot/articles/landis_e450.md) | Integration of Landis & Gyr E450 electricity meters deployed by Romande Energie. |
+| [M-Bus Siemens RVD25x/RVD26x](./iot/articles/mbus_rvd2xx.md) | Full M-Bus support for Siemens RVD heating controllers with multi-frame data. |
+| [Modbus watchdog counter](./iot/articles/modbuswatchdogcounter.md) | Reset a Modbus register to a safe value when it drops below a threshold. |
+| [Routing watchdog](./iot/articles/routingwatchdog.md) | Implement a routing watchdog using a custom JavaScript gate in the logic module. |
 
 &nbsp;
 
@@ -100,5 +100,5 @@ Practical examples and real-world integration scenarios:
 
 | Page | Description |
 |---|---|
-| [Releases](/en/iot/version) | Software release history with changelogs and update instructions. |
+| [Releases](./iot/version.md) | Software release history with changelogs and update instructions. |
 

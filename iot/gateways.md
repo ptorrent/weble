@@ -20,12 +20,12 @@ Routes and gateway monitoring are also available from this menu.
 
 To create a new gateway, click the **+ Add gateway** button at the top of the gateway list. A wizard opens where you:
 
-1. **Pick a driver** — select the communication protocol the gateway will speak (Modbus, BACnet, KNX, MQTT, …). The full list of available drivers is on the [Drivers](/iot/drivers) page.
+1. **Pick a driver** — select the communication protocol the gateway will speak (Modbus, BACnet, KNX, MQTT, …). The full list of available drivers is on the [Drivers](./drivers.md) page.
 2. **Name the gateway** — give it a short, descriptive name. The name is used in dashboards, routes, and the API.
 3. **Fill in the driver-specific configuration** — host/port, serial settings, credentials, polling intervals, etc. The fields shown depend on the selected driver — see the corresponding driver page for the meaning of each field.
 4. **Save** — the gateway is created in the inactive state. Use **Start** to bring it online.
 
-You can also create gateways programmatically through the [`gateways.insertGateway`](/iot/api/peers/gateways#43-insertgatewaygateway-callback-updategatewaygateway-callback-deletegatewaygatewaykey-callback) peers API method or the equivalent [REST endpoint](/iot/api/rest/peers).
+You can also create gateways programmatically through the [`gateways.insertGateway`](./api/peers/gateways.md#43-insertgatewaygateway-callback-updategatewaygateway-callback-deletegatewaygatewaykey-callback) peers API method or the equivalent [REST endpoint](./api/rest/peers.md).
 
 ## Edit a gateway
 

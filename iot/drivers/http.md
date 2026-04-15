@@ -275,7 +275,7 @@ The **message filter** and **child key** parameters can be used to filter and ex
 
 ## 5.1 Overview
 
-When the **Serv static file** option is enabled in server mode, the HTTP driver serves static files (HTML, CSS, JavaScript, images, etc.) from the gateway's data directory. This turns the gateway into a **lightweight web server** capable of hosting custom dashboards, visualizations, or single-page applications that interact with the gateway's data through the [API driver](/en/iot/drivers/api).
+When the **Serv static file** option is enabled in server mode, the HTTP driver serves static files (HTML, CSS, JavaScript, images, etc.) from the gateway's data directory. This turns the gateway into a **lightweight web server** capable of hosting custom dashboards, visualizations, or single-page applications that interact with the gateway's data through the [API driver](./api.md).
 
 On first startup, if the data directory is empty, a default template web application is automatically copied to get you started.
 

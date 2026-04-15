@@ -96,7 +96,7 @@ apiLogin('https://gateway.example.com', 'admin', 'mypassword', function(err, pee
 
 # 3. After connecting
 
-Once you have a `peer` object, every example in the [reference](/iot/api/peers/gateways) section applies as-is.
+Once you have a `peer` object, every example in the [reference](./gateways.md) section applies as-is.
 
 The main entry points you will use are:
 
@@ -104,7 +104,7 @@ The main entry points you will use are:
 - `peer('supervision').on('eventName', listener)` — listen to module events
 - `peer('supervision').isConnected()` — check the link to the gateway
 
-See [Peers protocol](/iot/api/peers/protocol) for the full primitive set.
+See [Peers protocol](./protocol.md) for the full primitive set.
 
 &nbsp;
 

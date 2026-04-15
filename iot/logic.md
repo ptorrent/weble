@@ -65,7 +65,7 @@ This manual is divided in two main chapters, first a quick introduction to the l
     
 <h1 id="HEADER1" class="line">1.	Getting started</h1>
 
-The following serie of screenshots is a quick tutorial that shows in a step by step manner how to use the interface to create a new logic circuit. In this tutorial a counter incrementing its value every 10 seconds is implemented. The counter value is stored in the internal address ```$counter```, so to make the circuit work without errors it is necessary to first insert a **gateway** of type **internal**, and then start it (refer to the [gateways introduction page](/iot/gateways)  for this preliminary step).
+The following serie of screenshots is a quick tutorial that shows in a step by step manner how to use the interface to create a new logic circuit. In this tutorial a counter incrementing its value every 10 seconds is implemented. The counter value is stored in the internal address ```$counter```, so to make the circuit work without errors it is necessary to first insert a **gateway** of type **internal**, and then start it (refer to the [gateways introduction page](./gateways.md)  for this preliminary step).
 
 ![logic_86.png](../assets/logic/logic_86.png)
 
@@ -436,7 +436,7 @@ There are three kinds of inversion :
 
 <h2 id="HEADER2_4" class="line">2.4	Addresses</h2>
 
-The « Write » and « Read » actuator gates allow to read and write on the addresses. Using logic module you can treat any address types (refer to [the drivers page](/iot/drivers) for the complete list). The following sections shows simple examples using various kind of addresses: 
+The « Write » and « Read » actuator gates allow to read and write on the addresses. Using logic module you can treat any address types (refer to [the drivers page](./drivers.md) for the complete list). The following sections shows simple examples using various kind of addresses: 
 
 - KNX addresses (Sections <a href="#HEADER2_4_1">2.4.1</a> et <a href="#HEADER2_4_2">2.4.2</a>) : reads, writes, and captures KNX telegrams on the bus.
 
@@ -524,7 +524,7 @@ Conversely to the other addresses, the virtual addresses are not transmitted on 
 
 No matter the nature of an address (KNX, Modbus, internal, ...), it is possible to define an arbitrary **alias** (alternative name) for each address. (Note that two or more different addresses can share the same alias for grouped actions.)
 
-Aliases are running on [Views](/iot/views), which is an advanced system that permits to design dynamic alternative address names. Figures <a href="#FIGURE_13">13</a>, <a href="#FIGURE_14">14</a>, and <a href="#FIGURE_15">15</a> show how to activate and configure the aliases (here the example is on a gateway of type *internal*, but it could have been of any types (KNX, Modbus, Bacnet, ...).
+Aliases are running on [Views](./views.md), which is an advanced system that permits to design dynamic alternative address names. Figures <a href="#FIGURE_13">13</a>, <a href="#FIGURE_14">14</a>, and <a href="#FIGURE_15">15</a> show how to activate and configure the aliases (here the example is on a gateway of type *internal*, but it could have been of any types (KNX, Modbus, Bacnet, ...).
 
 <center>
   

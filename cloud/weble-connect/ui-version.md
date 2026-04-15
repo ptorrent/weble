@@ -28,10 +28,10 @@ path: cloud/weble-connect/ui-version
 
 * fix: Websocket headers are now set correctly on `Weble Connect Proxy`
 * feat: `HTTP connection` (group dashboard / dashboard / host connection / host) are now open on default browser instead of `Weble Connect Proxy`
-* feat: Possibility to open [session on browser](/cloud/weble-connect#profile) allowing the user to auto-login into the cloud platform.
+* feat: Possibility to open [session on browser](../weble-connect.md#profile) allowing the user to auto-login into the cloud platform.
 
 ## 0.4.0 (2024-02-22)
-* feat: Adding VPN on demand [vpn-on-demand](/cloud/vpn/on-demand) for dashboards / group dashboards and hosts
+* feat: Adding VPN on demand [vpn-on-demand](../vpn/on-demand.md) for dashboards / group dashboards and hosts
 * fix: Filter in hosts table
 * fix: Removing `resend code` button when OTP is selected
 * fix: Filter in dashboards and group dashboards table

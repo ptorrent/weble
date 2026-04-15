@@ -10,7 +10,7 @@ The API is **modular**: each subsystem (gateways, loggers, system, accounts, log
 
 External clients reach the API over **WebSocket via socket.io**, after authenticating with `POST /auth`.
 
-A separate, smaller [REST API](/iot/api/rest) is available for HTTP clients that prefer not to load the full peers runtime — typically the **Weble Cloud** uses it to query historical data and forward write operations to remote gateways.
+A separate, smaller [REST API](./rest.md) is available for HTTP clients that prefer not to load the full peers runtime — typically the **Weble Cloud** uses it to query historical data and forward write operations to remote gateways.
 
 &nbsp;
 
@@ -79,19 +79,19 @@ peer('supervision').require('system', function(err, system){
 
 | Module | Description | Reference |
 |---|---|---|
-| `gateways` | Read/write values, manage gateways/addresses/routes, request driver-specific actions | [reference](/iot/api/peers/gateways) |
-| `loggers` | Historical timeseries queries, live value subscriptions, log streams, log connectors | [reference](/iot/api/peers/loggers) |
-| `system` | PM2 process control, modem/network/HTTP/HTTPS toggles, memory & CPU stats, firmware upgrade | [reference](/iot/api/peers/system) |
-| `accounts` | Create, list, update, delete user accounts; authenticate credentials | [reference](/iot/api/peers/accounts) |
-| `logics` | Start/stop logic blocks, insert custom logic modules | [reference](/iot/api/peers/logics) |
+| `gateways` | Read/write values, manage gateways/addresses/routes, request driver-specific actions | [reference](./peers/gateways.md) |
+| `loggers` | Historical timeseries queries, live value subscriptions, log streams, log connectors | [reference](./peers/loggers.md) |
+| `system` | PM2 process control, modem/network/HTTP/HTTPS toggles, memory & CPU stats, firmware upgrade | [reference](./peers/system.md) |
+| `accounts` | Create, list, update, delete user accounts; authenticate credentials | [reference](./peers/accounts.md) |
+| `logics` | Start/stop logic blocks, insert custom logic modules | [reference](./peers/logics.md) |
 
 &nbsp;
 
 # 4. Where to go next
 
-- **[Getting started](/iot/api/peers/getting-started)** — Connect from a browser or a Node.js application.
-- **[Peers protocol](/iot/api/peers/protocol)** — How `require`, `share`, `on`, `emit`, and the underlying serialization work.
-- **[REST API](/iot/api/rest)** — Companion HTTP/JSON surface used by the Weble Cloud.
+- **[Getting started](./peers/getting-started.md)** — Connect from a browser or a Node.js application.
+- **[Peers protocol](./peers/protocol.md)** — How `require`, `share`, `on`, `emit`, and the underlying serialization work.
+- **[REST API](./rest.md)** — Companion HTTP/JSON surface used by the Weble Cloud.
 
 &nbsp;
 
@@ -99,5 +99,5 @@ peer('supervision').require('system', function(err, system){
 
 The peers protocol has **no built-in security** — authentication happens once at the entry point (`POST /auth`), and after that any connected peer can call any exposed method.
 
-Always wrap the WebSocket bootstrap behind HTTPS, and keep the gateway behind a firewall or VPN if it is reachable from outside the local network. If your client is untrusted or only needs a small subset of operations, prefer the [REST API](/iot/api/rest).
+Always wrap the WebSocket bootstrap behind HTTPS, and keep the gateway behind a firewall or VPN if it is reachable from outside the local network. If your client is untrusted or only needs a small subset of operations, prefer the [REST API](./rest.md).
 

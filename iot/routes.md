@@ -186,7 +186,7 @@ If the field is left empty, then the original value is simply routed without alt
 
 1.	**Constant** : the source address value is replaced (overwritten) by a constant fixed value. This constant can be a binary, a numerical value, a string, or a `JSON` object. 
 2.	**Address** : the source address value is replaced by the present value of another address (such as `%M3` or `%bac:local/analogValue:2`).
-3. 	**Blockly diagram** : the  [Blockly page](/iot/blockly)  describes how to use block diagrams to design routing functions without having programming language skills. The diagram below simply divides the routed value by *100* (unit conversions).
+3. 	**Blockly diagram** : the  [Blockly page](./blockly.md)  describes how to use block diagrams to design routing functions without having programming language skills. The diagram below simply divides the routed value by *100* (unit conversions).
 ![blockly_3.png](../assets/blockly/blockly_3.png)
 4.	**JavaScript function** : in this case the source is a function that takes as parameter the routed value, process it, and returns the new transformed value. If the function returns nothing, the routing is aborted (conditional routing). Here is below a function that doesn’t route values smaller or equal to 0, and multiple by 2 values greater than 0 (it means that a source value of 2 becomes 4 at the destination, and so on). 
 

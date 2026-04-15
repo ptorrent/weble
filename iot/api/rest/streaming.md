@@ -134,11 +134,11 @@ For partial transfers (the connection was already streaming when the error happe
 
 # 6. When to use streaming vs the peers dispatcher
 
-The [`/peers/*` dispatcher](/iot/api/rest/peers) is designed for **discrete RPC calls** with JSON arguments and JSON responses — it does not handle binary payloads efficiently. The `/streaming` endpoint exists specifically for binary data:
+The [`/peers/*` dispatcher](./peers.md) is designed for **discrete RPC calls** with JSON arguments and JSON responses — it does not handle binary payloads efficiently. The `/streaming` endpoint exists specifically for binary data:
 
 | Use case | Best choice |
 |---|---|
-| Read/write a value | [`/peers/{peer}/{module}/{method}`](/iot/api/rest/peers) |
+| Read/write a value | [`/peers/{peer}/{module}/{method}`](./peers.md) |
 | Transfer a file or large binary blob | `/peers/{driver}/{id}/streaming` |
-| Retrieve driver diagnostic logs | [`/peers/{driver}/{id}/logs_*`](/iot/api/rest/logs) |
+| Retrieve driver diagnostic logs | [`/peers/{driver}/{id}/logs_*`](./logs.md) |
 

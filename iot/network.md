@@ -35,7 +35,7 @@ For example, in a home network, a computer might have the hostname "MyLaptop" wh
 
 # VPN
 
-If the "VPN" checkbox is enabled, the device will attempt to establish a VPN connection with one of the servers. To disable this service, uncheck this box. See [Weble VPN](/en/cloud/vpn) for more informations.
+If the "VPN" checkbox is enabled, the device will attempt to establish a VPN connection with one of the servers. To disable this service, uncheck this box. See [Weble VPN](../cloud/vpn.md) for more informations.
 
 ## VPN Chisel tunnel
 

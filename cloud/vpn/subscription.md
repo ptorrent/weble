@@ -13,7 +13,7 @@ When a node is connected to the internet, it will attempt to register on one of 
 1. The node will generate its private key and communicate its public key to the server.
 1. The server will assign it to a default group. If the device is an OEM version, it will be automatically added to the company's group. Otherwise, it will be placed in a temporary group.
 1. The node will restart the VPN service and attempt to connect to the server.
-1. Once connected to the VPN, the node will initiate a [synchronization procedure](/cloud/vpn/synchronization).
+1. Once connected to the VPN, the node will initiate a [synchronization procedure](./synchronization.md).
 
 ## How to authorize a new re-registration of a node?
 
@@ -21,7 +21,7 @@ When a node, for any reason, has lost its configuration, it will attempt to rese
 
 ![cloud-host-reinitialisation.png](../../assets/vpn/cloud-host-reinitialisation.png)
 
-After authorizing the registration, the node will do a [registration procedure](/cloud/vpn/subscription) and regenerate a private/public key pair. 
+After authorizing the registration, the node will do a [registration procedure](./subscription.md) and regenerate a private/public key pair. 
 
 > The node's IP address is retained.
 {.is-info}

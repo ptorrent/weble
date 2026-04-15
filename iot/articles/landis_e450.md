@@ -58,8 +58,8 @@ The set of data below is transmitted **once** per minute at second **0**
 
 Once the energy data is retrieved on the Weble IoT Gateway, it is possible to sent it over any protocols and to log the data. If an internet connexion is needed to send the data over, ta cellular network (4g / 5g ) can be configured on the IoT gateway. Some examples of potential applications are listed below: 
 
-- The energy data can be logged and exported as a [CSV](/iot/drivers/csv) files over (S)FTP or emails (SMTP).
-- Sent over to a **cloud server** using [MQTT](/iot/drivers/mqtt). 
+- The energy data can be logged and exported as a [CSV](../drivers/csv.md) files over (S)FTP or emails (SMTP).
+- Sent over to a **cloud server** using [MQTT](../drivers/mqtt.md). 
 - Logged in the **weble time-series database**, either locally or in our cloud. Then, it is possible to generate graphics and visuals from our visualization.
 
 

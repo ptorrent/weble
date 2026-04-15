@@ -57,7 +57,7 @@ gateways.writeValue(23055, true, function(err){ ... })
 
 The callback is invoked **after** the driver confirms the write — for protocols with no acknowledgement (e.g. KNX broadcast), it is invoked as soon as the frame has been queued.
 
-> **REST equivalent:** `POST /peers/gateways/writeValue` — see [REST peers dispatcher](/iot/api/rest/peers#writevalue).
+> **REST equivalent:** `POST /peers/gateways/writeValue` — see [REST peers dispatcher](../rest/peers.md#writevalue).
 
 ## 2.2 `readValue(addressKey, callback)`
 
@@ -154,7 +154,7 @@ Other lifecycle events emitted by the module:
 | `routeError` | `(routeId, type, message, fname)` | Route execution failed |
 | `isRoutingPaused` / `isRoutingStarted` | `(state)` | Routing engine state |
 
-> **Always pair `on()` with `removeListener()`** when your code path is no longer interested in the event. See the [memory leak rule](/iot/api/peers/protocol#9-memory-leaks-the-listener-count-rule).
+> **Always pair `on()` with `removeListener()`** when your code path is no longer interested in the event. See the [memory leak rule](./protocol.md#9-memory-leaks-the-listener-count-rule).
 
 &nbsp;
 
@@ -208,7 +208,7 @@ gateways.insertGateway({
 })
 ```
 
-The structure of the `json` field depends on the driver — see the corresponding [driver page](/iot/drivers) for the expected schema, or call [`getSchema(driverName, callback)`](#71-getschemadrivername-callback) to retrieve it programmatically.
+The structure of the `json` field depends on the driver — see the corresponding [driver page](../../drivers.md) for the expected schema, or call [`getSchema(driverName, callback)`](#71-getschemadrivername-callback) to retrieve it programmatically.
 
 ## 4.4 `startGateway(key, cb)` / `stopGateway(key, cb)` / `restartGateway(key, cb)`
 
@@ -476,7 +476,7 @@ An address object returned by `getAddress`, `getAddresses`, `getAddressesByGatew
 | `value_date` | Date | Timestamp of the last received value |
 | `status` | string | Last known status — `'ok'`, `'error'`, `'timeout'`, … |
 
-The `json` field's structure depends entirely on the driver. See each [driver page](/iot/drivers) for the per-protocol field reference.
+The `json` field's structure depends entirely on the driver. See each [driver page](../../drivers.md) for the per-protocol field reference.
 
 &nbsp;
 

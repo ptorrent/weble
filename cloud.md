@@ -14,50 +14,50 @@ The Weble Cloud platform provides centralized remote management for all your Web
 
 | Page | Description |
 |---|---|
-| [User parameters](/en/cloud/user/user-parameters) | Manage your account settings and preferences. |
-| [Two-Factor Authentication](/en/cloud/user/two-factor-authentication) | Configure 2FA (OTP, SMS, Email) for secure access. |
+| [User parameters](./cloud/user/user-parameters.md) | Manage your account settings and preferences. |
+| [Two-Factor Authentication](./cloud/user/two-factor-authentication.md) | Configure 2FA (OTP, SMS, Email) for secure access. |
 
 ## VPN Management
 
 | Page | Description |
 |---|---|
-| [VPN overview](/en/cloud/vpn) | Overview of the Weble VPN mesh network (Tinc) connecting all gateways. |
-| [Host parameters](/en/cloud/vpn/hosts) | Configure individual gateway settings, access control, and synchronization options. |
-| [Host registration](/en/cloud/vpn/subscription) | How gateways register and join the VPN network. |
-| [Host synchronization](/en/cloud/vpn/synchronization) | Automatic topology synchronization between gateways and servers. |
-| [Site to Site](/en/cloud/vpn/site-to-site) | Permanent site-to-site VPN configuration between networks. |
-| [VPN On Demand](/en/cloud/vpn/on-demand) | Automatic VPN connection on demand. |
-| [Groups](/en/cloud/vpn/groups) | Manage host groups and security policies (2FA directives). |
+| [VPN overview](./cloud/vpn.md) | Overview of the Weble VPN mesh network (Tinc) connecting all gateways. |
+| [Host parameters](./cloud/vpn/hosts.md) | Configure individual gateway settings, access control, and synchronization options. |
+| [Host registration](./cloud/vpn/subscription.md) | How gateways register and join the VPN network. |
+| [Host synchronization](./cloud/vpn/synchronization.md) | Automatic topology synchronization between gateways and servers. |
+| [Site to Site](./cloud/vpn/site-to-site.md) | Permanent site-to-site VPN configuration between networks. |
+| [VPN On Demand](./cloud/vpn/on-demand.md) | Automatic VPN connection on demand. |
+| [Groups](./cloud/vpn/groups.md) | Manage host groups and security policies (2FA directives). |
 
 ## Connections
 
 | Page | Description |
 |---|---|
-| [Connections overview](/en/cloud/connections/connection) | Configure and manage remote connections to host networks. |
-| [FTP](/en/cloud/connections/ftp) | File transfer access to remote FTP/SFTP servers. |
-| [RDP](/en/cloud/connections/rdp) | Remote Desktop access to Windows machines. |
-| [HTTP/HTTPS](/en/cloud/connections/http) | Web proxy access to remote web interfaces. |
-| [Tunnel](/en/cloud/connections/tunnel) | Network tunnel (Switch or Tunnel mode) via Tinc VPN. |
-| [IKEv2 VPN](/en/cloud/connections/ikev2) | IKEv2 VPN configuration for native OS clients. |
-| [L2TP VPN](/en/cloud/connections/l2tp) | L2TP VPN configuration for native OS clients. |
-| [PPTP](/en/cloud/connections/pptp) | PPTP VPN configuration (legacy). |
+| [Connections overview](./cloud/connections/connection.md) | Configure and manage remote connections to host networks. |
+| [FTP](./cloud/connections/ftp.md) | File transfer access to remote FTP/SFTP servers. |
+| [RDP](./cloud/connections/rdp.md) | Remote Desktop access to Windows machines. |
+| [HTTP/HTTPS](./cloud/connections/http.md) | Web proxy access to remote web interfaces. |
+| [Tunnel](./cloud/connections/tunnel.md) | Network tunnel (Switch or Tunnel mode) via Tinc VPN. |
+| [IKEv2 VPN](./cloud/connections/ikev2.md) | IKEv2 VPN configuration for native OS clients. |
+| [L2TP VPN](./cloud/connections/l2tp.md) | L2TP VPN configuration for native OS clients. |
+| [PPTP](./cloud/connections/pptp.md) | PPTP VPN configuration (legacy). |
 
 ## Servers
 
 | Page | Description |
 |---|---|
-| [Company](/en/cloud/servers/company) | Company-wide settings, branding, SMTP, SMS, and maintenance configuration. |
+| [Company](./cloud/servers/company.md) | Company-wide settings, branding, SMTP, SMS, and maintenance configuration. |
 
 ## Applications
 
 | Page | Description |
 |---|---|
-| [Weble Connect](/en/cloud/weble-connect) | The native Weble VPN client application for desktop and mobile. |
-| [Cloud API](/en/cloud/api) | REST API for programmatic access to gateways through the cloud. |
+| [Weble Connect](./cloud/weble-connect.md) | The native Weble VPN client application for desktop and mobile. |
+| [Cloud API](./cloud/api.md) | REST API for programmatic access to gateways through the cloud. |
 
 ## Releases
 
 | Page | Description |
 |---|---|
-| [Cloud Releases](/en/cloud/version) | Cloud platform release history and changelogs. |
+| [Cloud Releases](./cloud/version.md) | Cloud platform release history and changelogs. |
 

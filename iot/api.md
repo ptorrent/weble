@@ -10,7 +10,7 @@ The Weble IoT Universal Gateway exposes its capabilities through **two complemen
 
 # Choose your API
 
-| | **[Peers API](/iot/api/peers)** | **[REST API](/iot/api/rest)** |
+| | **[Peers API](./api/peers.md)** | **[REST API](./api/rest.md)** |
 |---|---|---|
 | Transport | WebSocket (socket.io) | HTTPS |
 | Auth | `POST /auth` (bootstraps the client) | `POST /auth/rest` (returns a session) |
@@ -25,7 +25,7 @@ The **native** API of the gateway. Every internal subsystem talks to every other
 
 Use the peers API when you need the full surface area, when you want to listen to live events, or when your client can run JavaScript.
 
-→ **[Open the Peers API documentation](/iot/api/peers)**
+→ **[Open the Peers API documentation](./api/peers.md)**
 
 &nbsp;
 
@@ -35,7 +35,7 @@ A focused **HTTP/JSON veneer** over the same modules. It is the API used by the 
 
 Use the REST API when your client cannot load JavaScript, when you want a simple cross-language integration, or when you only need a small subset of operations.
 
-→ **[Open the REST API documentation](/iot/api/rest)**
+→ **[Open the REST API documentation](./api/rest.md)**
 
 &nbsp;
 

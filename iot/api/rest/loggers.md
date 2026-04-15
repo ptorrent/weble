@@ -6,7 +6,7 @@ path: iot/api/rest/loggers
 
 The `/loggers/*` endpoints expose historical and live timeseries data over HTTP. They are the most heavily used part of the REST API — the **Weble Cloud** queries them to feed dashboards, sync site metadata, and forward write operations to remote gateways.
 
-All endpoints described here require an authenticated session — see [authentication](/iot/api/rest#1-authentication).
+All endpoints described here require an authenticated session — see [authentication](../rest.md#1-authentication).
 
 &nbsp;
 
@@ -188,7 +188,7 @@ Execute a **server-side function** on a site. This is the only REST endpoint tha
 
 | `name` | Description | `value` shape |
 |---|---|---|
-| `write` | Write a decoded value to an address. Equivalent to [`gateways.writeValue`](/iot/api/peers/gateways#21-writevalueaddresskey-value-callback) | `{ "address" : "4/7/25", "value" : 1 }` |
+| `write` | Write a decoded value to an address. Equivalent to [`gateways.writeValue`](../peers/gateways.md#21-writevalueaddresskey-value-callback) | `{ "address" : "4/7/25", "value" : 1 }` |
 | `updateaddresslog` | Update address logging metadata in bulk. Used by the cloud after editing log settings remotely | `[{ "id" : 23055, "log" : { ... } }, ...]` |
 
 Any other `name` is rejected with `400`.

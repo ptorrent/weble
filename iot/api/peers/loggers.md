@@ -77,7 +77,7 @@ var handle = loggers.query({...}, function(err, rows){...})
 handle.cancel()
 ```
 
-> **REST equivalent:** `GET /loggers/data` — see [REST loggers endpoints](/iot/api/rest/loggers#data).
+> **REST equivalent:** `GET /loggers/data` — see [REST loggers endpoints](../rest/loggers.md#data).
 
 ## 1.2 Querying multiple addresses
 
@@ -229,7 +229,7 @@ Remove, pause, or resume a task. Paused tasks remain on disk but stop running un
 
 ## 5.1 `requireDriver(driverName, callback)`
 
-Load the driver-specific API of a logger driver — same pattern as [`gateways.requireDriver`](/iot/api/peers/gateways#73-requiredriverdrivername-callback). Use this to access methods that are not part of the generic loggers API.
+Load the driver-specific API of a logger driver — same pattern as [`gateways.requireDriver`](./gateways.md#73-requiredriverdrivername-callback). Use this to access methods that are not part of the generic loggers API.
 
 ```js
 loggers.requireDriver('mysql', function(err, mysqlApi){

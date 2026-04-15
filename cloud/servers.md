@@ -12,5 +12,5 @@ This section covers server-level administration for the Weble Cloud platform —
 
 | Page | Description |
 |---|---|
-| [Company](/en/cloud/servers/company) | Company-wide settings including branding (logos, favicon), SMTP email configuration, SMS settings, 2FA defaults, access control, and maintenance mode. |
+| [Company](./servers/company.md) | Company-wide settings including branding (logos, favicon), SMTP email configuration, SMS settings, 2FA defaults, access control, and maintenance mode. |
 

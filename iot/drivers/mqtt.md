@@ -11,7 +11,7 @@ MQTT has typically a central endpoint, the **MQTT broker** (server), that gets i
 
 ![mqtt_1.png](../../assets/drivers/mqtt_1.png)
 
-In most cases, the universal IoT gateway acts as a MQTT client and connects to the IoT Cloud of a third part company. The following article [Airthings To Bacnet](/iot/articles/airthingstobacnet) shows an use case where the MQTT driver is connected as client to the the Airthings cloud (Airthings MQTT broker). 
+In most cases, the universal IoT gateway acts as a MQTT client and connects to the IoT Cloud of a third part company. The following article [Airthings To Bacnet](../articles/airthingstobacnet.md) shows an use case where the MQTT driver is connected as client to the the Airthings cloud (Airthings MQTT broker). 
 
 Note that many IoT clouds such as **Microsoft Azure**, **Google Nest**, **AWS IoT Core** are communicating using the MQTT protocol, but have very specific additional application layers on top of it for security, authentication, and data communication. It follows that the generic MQTT client cannot be used to connect to these clouds, but it is necessary to use specific drivers (... TODO ADD LINK TO DRIVERS PAGE)
 

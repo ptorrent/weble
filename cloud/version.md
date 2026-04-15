@@ -142,8 +142,8 @@ path: cloud/version
 * fix: Gettings public key from Weble Connect was not working if the server was busy.
 
 ## r2552 (2024-02-19)
-* feat: Implementation of VPN on demand [vpn-on-demand](/cloud/vpn/on-demand)
-* feat: Implementation of OTP 2FA authentication [two-factor-authentication](/cloud/user/two-factor-authentication)
+* feat: Implementation of VPN on demand [vpn-on-demand](./vpn/on-demand.md)
+* feat: Implementation of OTP 2FA authentication [two-factor-authentication](./user/two-factor-authentication.md)
 * feat: Adding REST API for device logger
 * fix: Change number of shards for the database tables from 6 to 1
 * fix: Session access for dashboard was ignored
@@ -154,7 +154,7 @@ path: cloud/version
 
 ## r2546 (2024-02-16)
 
-* feat: Implmentation of Service connection allowing user to use native client (RDP/VNC/SSH) for dashboard connection. See [vpn](/cloud/weble-connect#native-connection).
+* feat: Implmentation of Service connection allowing user to use native client (RDP/VNC/SSH) for dashboard connection. See [vpn](./weble-connect.md#native-connection).
 
 ## r2528 (2024-02-01)
 * feat: Support ikev2 VPN for ios / android / windows (native VPN connection)

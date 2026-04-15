@@ -104,6 +104,6 @@ req.end()
 # 5. Notes
 
 - The log returned is the **current** in-memory log buffer for the driver process. After a driver restart, the buffer is reset and only contains entries since the restart.
-- These endpoints do **not** stream live updates — they return a snapshot. To receive new log lines as they appear, use the [`system.PM2subscribe`](/iot/api/peers/system#52-pm2subscribe-callback) method on the peers API.
+- These endpoints do **not** stream live updates — they return a snapshot. To receive new log lines as they appear, use the [`system.PM2subscribe`](../peers/system.md#52-pm2subscribe-callback) method on the peers API.
 - The endpoint inherits the standard REST authentication — calls without a session cookie return `403`.
 

@@ -4,7 +4,7 @@ description: "Generic /peers/{module}/{method} dispatcher to invoke any peers me
 path: iot/api/rest/peers
 ---
 
-The `/peers/*` endpoint is a **dynamic dispatcher** that lets you invoke any peers method through HTTP. It is the bridge between the REST world and the full [peers API](/iot/api/peers) — instead of writing one HTTP route per method, the gateway parses the URL and forwards the call to the corresponding peers module.
+The `/peers/*` endpoint is a **dynamic dispatcher** that lets you invoke any peers method through HTTP. It is the bridge between the REST world and the full [peers API](../peers.md) — instead of writing one HTTP route per method, the gateway parses the URL and forwards the call to the corresponding peers module.
 
 This means **every method documented in the peers reference** is reachable through `/peers/*` without any extra setup.
 
@@ -194,7 +194,7 @@ GET /peers/supervision/loggers/query?streaming=1
 Body: {"address":"4/7/25","start":"...","end":"...","aggregate":"15m"}
 ```
 
-For high-volume queries, prefer the dedicated [`/loggers/data`](/iot/api/rest/loggers#2-get-loggers-data) endpoint which has been optimized for federation across multiple connectors.
+For high-volume queries, prefer the dedicated [`/loggers/data`](./loggers.md#2-get-loggers-data) endpoint which has been optimized for federation across multiple connectors.
 
 &nbsp;
 
@@ -202,9 +202,9 @@ For high-volume queries, prefer the dedicated [`/loggers/data`](/iot/api/rest/lo
 
 | Use case | Best choice |
 |---|---|
-| Historical queries with site federation | [`/loggers/data`](/iot/api/rest/loggers#2-get-loggers-data) |
-| Live value subscriptions | [`/loggers/live`](/iot/api/rest/loggers#4-get-loggers-live) |
-| Pushing writes from the cloud | [`/loggers/function`](/iot/api/rest/loggers#5-post-loggers-function) |
+| Historical queries with site federation | [`/loggers/data`](./loggers.md#2-get-loggers-data) |
+| Live value subscriptions | [`/loggers/live`](./loggers.md#4-get-loggers-live) |
+| Pushing writes from the cloud | [`/loggers/function`](./loggers.md#5-post-loggers-function) |
 | Anything else (gateways, addresses, routes, system, accounts, …) | `/peers/*` dispatcher |
 
 The dedicated endpoints are tuned for cloud federation and high throughput. The dispatcher is the catch-all for everything else — it gives you the entire peers surface without needing a per-method REST route.

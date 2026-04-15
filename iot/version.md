@@ -706,7 +706,7 @@ Linux download: https://www.weble.ch/iot/releases/softwareUpdate_v624.wu or onli
 * fix (driver DALI): Was not working well on uglify version.
 * fix (driver FTP): Some file was send with 0 data inside.
 * fix (system): Timezone was not updated correctly on some device
-* new feature (network): Support WIFI dongle [network](/iot/network#usb-wireless)
+* new feature (network): Support WIFI dongle [network](./network.md#usb-wireless)
 
 
 Windows download: https://www.weble.ch/downloads/iot-weble.exe
@@ -728,7 +728,7 @@ Linux download: https://www.weble.ch/iot/releases/softwareUpdate_v621.wu or onli
 * fix (driver zwave): Inclusion / Exclusion node was broken. Removing some useless address. 
 * fix (remote services): Site-to-site was broken between differents VPN version (removing Cipher/Digest parameters).
 * new feature (UI): Adding Temperature information on the system page.
-* new feature (remote services): Adding [vpn-on-demand](/cloud/vpn/on-demand) support.
+* new feature (remote services): Adding [vpn-on-demand](../cloud/vpn/on-demand.md) support.
 
 [Windows download](https://www.weble.ch/downloads/iot-weble.exe)
 [Device download](https://www.weble.ch/iot/releases/softwareUpdate_v620.wu) or online from the webinterface.

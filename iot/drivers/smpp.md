@@ -8,7 +8,7 @@ SMPP (Short Message Peer-to-Peer) is a telecommunications protocol for exchangin
 
 The driver supports two modes:
 
-- **SMPP Server** — the gateway acts as an SMPP server, accepting connections from SMPP clients. Incoming SMS messages can be forwarded to another gateway (e.g. the [SMS driver](/en/iot/drivers/sms) for delivery via local modem or WebleSMS). User accounts can be configured for client authentication.
+- **SMPP Server** — the gateway acts as an SMPP server, accepting connections from SMPP clients. Incoming SMS messages can be forwarded to another gateway (e.g. the [SMS driver](./sms.md) for delivery via local modem or WebleSMS). User accounts can be configured for client authentication.
 - **SMPP Client** — the gateway connects to an external SMPP server (SMS aggregator) to send SMS messages.
 
 &nbsp;

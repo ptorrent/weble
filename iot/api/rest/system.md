@@ -6,7 +6,7 @@ path: iot/api/rest/system
 
 The `/system/*` endpoints expose **system-level operations** on the gateway: firmware upgrades, supervision package upgrades, system backups, snapshot downloads, and reboot. They are typically called by the cloud during remote maintenance windows.
 
-All endpoints require an authenticated session — see [authentication](/iot/api/rest#1-authentication).
+All endpoints require an authenticated session — see [authentication](../rest.md#1-authentication).
 
 &nbsp;
 
@@ -30,7 +30,7 @@ curl -b cookies.txt -X POST \
      'https://gateway.example.com/system/upgrade'
 ```
 
-> **See also:** the peers equivalent [`system.upgradeSupervisionRevision`](/iot/api/peers/system#43-upgradefirmwarerevisiontype-callback-upgradesupervisionrevisiontype-callback), which fetches the new revision from the upgrade server instead of accepting an upload.
+> **See also:** the peers equivalent [`system.upgradeSupervisionRevision`](../peers/system.md#43-upgradefirmwarerevisiontype-callback-upgradesupervisionrevisiontype-callback), which fetches the new revision from the upgrade server instead of accepting an upload.
 
 &nbsp;
 
@@ -60,7 +60,7 @@ curl -b cookies.txt 'https://gateway.example.com/system/actions/reboot'
 
 The HTTP response may not arrive — the system starts rebooting before the response is flushed. Treat this as fire-and-forget.
 
-> **See also:** the peers equivalent [`system.reboot`](/iot/api/peers/system#31-rebootcallback).
+> **See also:** the peers equivalent [`system.reboot`](../peers/system.md#31-rebootcallback).
 
 &nbsp;
 

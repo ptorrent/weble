@@ -12,13 +12,13 @@ Connections provide remote access to services running on gateway host networks t
 
 | Type | Description |
 |---|---|
-| [FTP](/en/cloud/connections/ftp) | File transfer access to a remote FTP/SFTP server on the host network. |
-| [RDP](/en/cloud/connections/rdp) | Remote Desktop access to a Windows machine on the host network. |
-| [HTTP/HTTPS](/en/cloud/connections/http) | Web proxy access to a remote web server or interface on the host network. |
-| [Tunnel](/en/cloud/connections/tunnel) | Network tunnel (Switch or Tunnel mode) via Tinc VPN for direct network access. |
-| [IKEv2 VPN](/en/cloud/connections/ikev2) | IKEv2 VPN configuration downloadable for native OS VPN clients. |
-| [L2TP VPN](/en/cloud/connections/l2tp) | L2TP VPN configuration for native OS VPN clients. |
-| [PPTP](/en/cloud/connections/pptp) | PPTP VPN configuration (legacy, less secure). |
+| [FTP](./ftp.md) | File transfer access to a remote FTP/SFTP server on the host network. |
+| [RDP](./rdp.md) | Remote Desktop access to a Windows machine on the host network. |
+| [HTTP/HTTPS](./http.md) | Web proxy access to a remote web server or interface on the host network. |
+| [Tunnel](./tunnel.md) | Network tunnel (Switch or Tunnel mode) via Tinc VPN for direct network access. |
+| [IKEv2 VPN](./ikev2.md) | IKEv2 VPN configuration downloadable for native OS VPN clients. |
+| [L2TP VPN](./l2tp.md) | L2TP VPN configuration for native OS VPN clients. |
+| [PPTP](./pptp.md) | PPTP VPN configuration (legacy, less secure). |
 
 &nbsp;
 
@@ -55,7 +55,7 @@ There are several ways to create connections. The first method is through the **
 
 ![host-connection-4.png](../../assets/connection/host-connection-4.png)
 
-For protocol-specific configuration details, refer to: [FTP](/en/cloud/connections/ftp), [RDP](/en/cloud/connections/rdp), [HTTP](/en/cloud/connections/http), [Tunnel](/en/cloud/connections/tunnel).
+For protocol-specific configuration details, refer to: [FTP](./ftp.md), [RDP](./rdp.md), [HTTP](./http.md), [Tunnel](./tunnel.md).
 
 &nbsp;
 

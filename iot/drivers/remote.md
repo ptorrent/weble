@@ -12,7 +12,7 @@ The Remote Gateway driver creates a **proxy/replica** of a gateway running on an
 
 This is essential for:
 
-- **Multi-site integration** — access data from a remote building's gateway (connected via [VPN](/en/cloud/vpn)) as if it were a local gateway. Route remote Modbus, BACnet, or M-Bus data into the local system.
+- **Multi-site integration** — access data from a remote building's gateway (connected via [VPN](../../cloud/vpn.md)) as if it were a local gateway. Route remote Modbus, BACnet, or M-Bus data into the local system.
 - **Central monitoring** — aggregate data from multiple remote gateways into a single central gateway for unified dashboards and reporting.
 - **Redundancy** — replicate critical gateway data to a secondary device.
 - **Protocol bridging across sites** — route a remote site's Modbus registers into the local BACnet server, or forward remote sensor data to the local MQTT cloud connection.

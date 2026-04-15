@@ -8,7 +8,7 @@ path: cloud/connections/pptp
 
 PPTP (Point-to-Point Tunneling Protocol) provides VPN access to a remote host network. The connection configuration can be downloaded from the Weble Cloud and imported into the Windows VPN client.
 
-> **Note:** PPTP is considered a legacy protocol with known security limitations. For better security, consider using [IKEv2](/en/cloud/connections/ikev2) or [L2TP](/en/cloud/connections/l2tp) instead.
+> **Note:** PPTP is considered a legacy protocol with known security limitations. For better security, consider using [IKEv2](./ikev2.md) or [L2TP](./l2tp.md) instead.
 {.is-warning}
 
 &nbsp;

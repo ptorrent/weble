@@ -4,12 +4,12 @@ description: "Unleash the power of dynamic addressing"
 path: iot/views
 ---
 
-The **views** feature permits to add alternative names to identify addresses. Those names are dynamic (programmatic) and can be automatically updated when some specific addresses or gateways parameters change. The views are useful in the context of reading / writing addresses in the [routes](/iot/routes), in the [logic module](/iot/logic), or more rarely from external applications using the [javascript API](https://api.weble.ch/).
+The **views** feature permits to add alternative names to identify addresses. Those names are dynamic (programmatic) and can be automatically updated when some specific addresses or gateways parameters change. The views are useful in the context of reading / writing addresses in the [routes](./routes.md), in the [logic module](./logic.md), or more rarely from external applications using the [javascript API](https://api.weble.ch/).
 
 In the IoT universal gateway, there is 3 different ways to identify addresses: 
 - by **id** : the database internal integer identifier: ```#1```, ```#2```, ```#3```, ...
 - by **name** : the address name, which is unique inside a given gateway. When two or addresses from different gateways have the same name, then it is possible to add the gateway name (or id) in the address name such as in ```myBacnetDevice¬%bac:local/analogValue:1```. The gateway name is separated from the address name by the ```¬``` symbol. If the universal gateway has only one gateway of a type (here BACnet), then the short format is sufficient and the gateway name does not need to be specified (e.g. ```%bac:local/analogValue:1```).
-- by **views** : dynamic programmable identifiers covered in this article. A basic example of views are **aliases** (see the [aliases](/iot/logic#HEADER2_4_5) section of the logic module documentation). Aliases permit to define manually an alternative text identifier for each address.
+- by **views** : dynamic programmable identifiers covered in this article. A basic example of views are **aliases** (see the [aliases](./logic.md#HEADER2_4_5) section of the logic module documentation). Aliases permit to define manually an alternative text identifier for each address.
 
 The screenshot below shows examples of local bacnet addresses identified by **id** in blue, and by **name** in orange. An example of **view** is given in the next section.
 

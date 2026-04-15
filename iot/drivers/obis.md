@@ -262,5 +262,5 @@ The D0 protocol is widely supported by electricity meters from most manufacturer
 
 The E650 meter is supported via DLMS over the optical port. Configure **Protocol** ``DLMS`` and **DLMS Transport** ``hdcModeE``.
 
-For a complete E450 integration example, see the article [Landis & Gyr E450 meters](/en/iot/articles/landis_e450).
+For a complete E450 integration example, see the article [Landis & Gyr E450 meters](../articles/landis_e450.md).
 

@@ -122,7 +122,7 @@ Same platform as the S485 but with one RS485 replaced by a native **KNX twisted 
 | RTC | Yes, battery-backed |
 | OS | Armbian |
 
-See the [KNX driver documentation](/iot/drivers/knx) for connection modes and ETS remote access.
+See the [KNX driver documentation](./drivers/knx.md) for connection modes and ETS remote access.
 
 &nbsp;
 
@@ -153,7 +153,7 @@ An I/O controller with built-in **digital inputs/outputs, analog I/O, and a 1-Wi
 | Weight | 0.6 kg |
 | RTC | Yes, battery-backed (7-day retention) |
 
-The I/O is accessed through the [IO driver](/iot/drivers/io). The 1-Wire bus supports temperature sensors (DS18B20 and compatible).
+The I/O is accessed through the [IO driver](./drivers/io.md). The 1-Wire bus supports temperature sensors (DS18B20 and compatible).
 
 &nbsp;
 
@@ -161,11 +161,11 @@ The I/O is accessed through the [IO driver](/iot/drivers/io). The 1-Wire bus sup
 
 Regardless of the model, **every** Weble IoT Universal Gateway provides:
 
-- The full set of [communication drivers](/iot/drivers) — Modbus, BACnet, KNX, OPC UA, MQTT, HTTP, M-Bus, and 30+ more. No driver is model-specific.
-- The [routing engine](/iot/routes), [logic module](/iot/logic), and [views](/iot/views).
-- The [Peers API](/iot/api/peers) and [REST API](/iot/api/rest).
-- Local logging via the [loggers module](/iot/api/peers/loggers).
-- Tinc VPN client for the [Weble Cloud](/cloud/vpn) mesh network.
+- The full set of [communication drivers](./drivers.md) — Modbus, BACnet, KNX, OPC UA, MQTT, HTTP, M-Bus, and 30+ more. No driver is model-specific.
+- The [routing engine](./routes.md), [logic module](./logic.md), and [views](./views.md).
+- The [Peers API](./api/peers.md) and [REST API](./api/rest.md).
+- Local logging via the [loggers module](./api/peers/loggers.md).
+- Tinc VPN client for the [Weble Cloud](../cloud/vpn.md) mesh network.
 - PM2-based process supervision with automatic restarts and crash logs.
 - Firmware and supervision upgrades over HTTP.
 

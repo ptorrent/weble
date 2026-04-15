@@ -4,7 +4,7 @@ description: "This article describes how to use the Blockly and code editor in o
 path: iot/blockly
 ---
 
-Before reading this document it may be preferable to read about the routes in general and their parameters:  [Routing documentation](/iot/routes).
+Before reading this document it may be preferable to read about the routes in general and their parameters:  [Routing documentation](./routes.md).
 
 This document describes how to use the [Blockly](https://developers.google.com/blockly) editor in order to fulfill custom routing use cases. The advantage of using Blockly is the ease of use for technicians unfamiliar with programming languages. It gives anyone the opportunity to build, export, import custom blocks and use those across different projects / sites.
 

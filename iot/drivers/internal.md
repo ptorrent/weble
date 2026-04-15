@@ -111,7 +111,7 @@ This separates the conversion logic from the protocol routing and makes the inte
 
 ## 4.2 Route functions using internal addresses
 
-When creating a [route](/en/iot/routes), there are two ways to define custom routing logic:
+When creating a [route](../routes.md), there are two ways to define custom routing logic:
 
 1. **Inline function** — write the JavaScript function directly in the route's function field. Simple but the function is embedded in the route and not reusable.
 

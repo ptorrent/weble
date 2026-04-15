@@ -188,7 +188,7 @@ Route both → ``%M1`` (type: **read**).
 |---|---|---|
 | ``0 0 * * *`` | ``1`` | Every day at midnight |
 
-Route → ``$triggerExport`` ([Internal](/en/iot/drivers/internal) address) → route to CSV driver export trigger.
+Route → ``$triggerExport`` ([Internal](./internal.md) address) → route to CSV driver export trigger.
 
 ## 4.3 Weekend/weekday HVAC schedule
 

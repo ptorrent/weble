@@ -87,9 +87,9 @@ PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8v
 
 ![weble-connect-host-create-tunnel.png](../assets/weble-connect/weble-connect-host-create-tunnel.png)
 
-See [tunnel connection page](/cloud/connections/tunnel) for configuration settings.
+See [tunnel connection page](./connections/tunnel.md) for configuration settings.
 
-> Once the tunnel is connected, you can view the [connection informations](/en/cloud/weble-connect) here.
+> Once the tunnel is connected, you can view the [connection informations](./weble-connect.md) here.
 {.is-info}
 
 
@@ -115,7 +115,7 @@ If VPN on demand is enabled for the host, an additional option will be displayed
 
 |Action|description|printscreen|
 |--|--|---|
-| Active VPn for... | Activate VPN for a period, see [vpn-on-demand](/cloud/vpn/on-demand) |![weble-connect-tabs-dashboards-on-demand.png](../assets/weble-connect/weble-connect-tabs-dashboards-on-demand.png)|
+| Active VPn for... | Activate VPN for a period, see [vpn-on-demand](./vpn/on-demand.md) |![weble-connect-tabs-dashboards-on-demand.png](../assets/weble-connect/weble-connect-tabs-dashboards-on-demand.png)|
 
 
 
@@ -141,7 +141,7 @@ If VPN on demand is enabled for the host, an additional option will be displayed
 
 |Action|description|printscreen|
 |--|--|---|
-| Active VPn for... | Activate VPN for a period, see [vpn-on-demand](/cloud/vpn/on-demand) |![weble-connect-tabs-dashboards-on-demand.png](../assets/weble-connect/weble-connect-tabs-dashboards-on-demand.png)|
+| Active VPn for... | Activate VPN for a period, see [vpn-on-demand](./vpn/on-demand.md) |![weble-connect-tabs-dashboards-on-demand.png](../assets/weble-connect/weble-connect-tabs-dashboards-on-demand.png)|
 
 
 # Native connection 
@@ -184,8 +184,8 @@ The version number is separated into two parts.
 
 |Version|Target|Description|How to upgrade?|
 |--|--|--|--|
-|[releases](/cloud/weble-connect/version)|Service|Service Version| By downloading it [here](https://www.weble.ch/downloads/wc-weble.exe)|
-|[releases](/cloud/weble-connect/ui-version)|User interface(UI)| UI Version| Done automatically|
+|[releases](./weble-connect/version.md)|Service|Service Version| By downloading it [here](https://www.weble.ch/downloads/wc-weble.exe)|
+|[releases](./weble-connect/ui-version.md)|User interface(UI)| UI Version| Done automatically|
 
 > The UI interface updates are done automatically when you start the application
 {.is-info}

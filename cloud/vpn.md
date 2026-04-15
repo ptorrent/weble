@@ -8,12 +8,12 @@ path: cloud/vpn
 
 | Page | Description |
 |---|---|
-| [Host parameters](/en/cloud/vpn/hosts) | Configure individual gateway settings, access control, and synchronization options. |
-| [Host registration](/en/cloud/vpn/subscription) | How gateways register and join the VPN network. |
-| [Host synchronization](/en/cloud/vpn/synchronization) | Automatic topology synchronization between gateways and servers. |
-| [Site to Site](/en/cloud/vpn/site-to-site) | Permanent site-to-site VPN configuration between networks. |
-| [VPN On Demand](/en/cloud/vpn/on-demand) | Automatic VPN connection on demand. |
-| [Groups](/en/cloud/vpn/groups) | Manage host groups and security policies. |
+| [Host parameters](./vpn/hosts.md) | Configure individual gateway settings, access control, and synchronization options. |
+| [Host registration](./vpn/subscription.md) | How gateways register and join the VPN network. |
+| [Host synchronization](./vpn/synchronization.md) | Automatic topology synchronization between gateways and servers. |
+| [Site to Site](./vpn/site-to-site.md) | Permanent site-to-site VPN configuration between networks. |
+| [VPN On Demand](./vpn/on-demand.md) | Automatic VPN connection on demand. |
+| [Groups](./vpn/groups.md) | Manage host groups and security policies. |
 
 &nbsp;
 

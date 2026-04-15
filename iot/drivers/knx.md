@@ -13,7 +13,7 @@ KNX is one of the main European standards for home and building automation, and 
 The universal IoT gateway connects to the KNX bus either directly on the KNX twisted pair (S485-KNX hardware model), through a KNX IP router, through a KNX USB interface, or via KNX Secure tunneling. The Weble KNX driver is thorough and versatile — it supports multiple roles for different use cases:
 
 - **Reading / writing values** on the KNX bus as a home supervisor or a gateway between protocols.
-- **Automation** using the [logic module](/iot/logic) to build programmable control circuits.
+- **Automation** using the [logic module](../logic.md) to build programmable control circuits.
 - **Acting as a KNX device** by replying to KNX read requests — useful for broadcasting periodic data on the bus.
 - **Custom routing / filtering** between different KNX lines for large KNX projects.
 - **Acting as a KNX IP router**, with the additional possibility to connect remotely to the KNX line through a VPN connection — ideal for remote maintenance and programming with [ETS](https://www.knx.org/knx-en/for-professionals/software/ets-professional/).
@@ -248,7 +248,7 @@ Device addresses are mainly used for **watchdog** monitoring — checking if a s
 
 ## 4.1 KNX gateway / protocol bridge
 
-The most common use case: the gateway reads KNX values from the bus and makes them available to other protocols via [routes](/iot/routes).
+The most common use case: the gateway reads KNX values from the bus and makes them available to other protocols via [routes](../routes.md).
 
 1. Set mode to ``tp``, ``usb``, or ``ipt`` depending on your hardware.
 2. Enable **Auto insert address** or import from ETS.
@@ -257,7 +257,7 @@ The most common use case: the gateway reads KNX values from the bus and makes th
 
 ## 4.2 Remote ETS access over VPN
 
-The gateway can act as a KNX IP router, allowing ETS to connect to the KNX bus remotely through a [VPN connection](/cloud/vpn).
+The gateway can act as a KNX IP router, allowing ETS to connect to the KNX bus remotely through a [VPN connection](../../cloud/vpn.md).
 
 1. Set mode to ``ipt`` (connected to the local KNX IP router) or ``tp`` (direct on the bus).
 2. Enable **Server** with **ETS** checked.
@@ -282,7 +282,7 @@ Monitor that critical KNX devices are still alive:
 
 1. Insert the device's physical address (e.g. ``1.1.10``).
 2. Set a **Watchdog** interval (e.g. ``300000`` = 5 minutes).
-3. Create a route from this device address to an [SMTP](/iot/drivers/smtp) or [SMS](/iot/drivers/sms) address — when the status changes to ``!watchdog``, the route triggers and sends an alert.
+3. Create a route from this device address to an [SMTP](./smtp.md) or [SMS](./sms.md) address — when the status changes to ``!watchdog``, the route triggers and sends an alert.
 
 &nbsp;
 

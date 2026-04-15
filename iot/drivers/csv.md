@@ -4,7 +4,7 @@ description: "Export generated CSV data files over FTP, emails, SMB, local file 
 path: iot/drivers/csv
 ---
 
-The CSV gateway driver acts as a data logger. It allows the creation and export of CSV files containing data readings (such as data from water and electricity meters). The generated CSV files are stored locally and accessible from external applications through our HTTP API or with a FTP client. CSV files can also be automatically exported to an external storage through our [FTP client driver](/iot/drivers/smtp) or through our [SMTP driver](/iot/drivers/smtp) as an attached file in an email.
+The CSV gateway driver acts as a data logger. It allows the creation and export of CSV files containing data readings (such as data from water and electricity meters). The generated CSV files are stored locally and accessible from external applications through our HTTP API or with a FTP client. CSV files can also be automatically exported to an external storage through our [FTP client driver](./smtp.md) or through our [SMTP driver](./smtp.md) as an attached file in an email.
 
 <br>
 
@@ -17,7 +17,7 @@ The CSV gateway driver acts as a data logger. It allows the creation and export 
 
 # 1. Getting started
 
-In this step by step tutorial, a CSV gateway is created and populated with  [M-Bus](/iot/drivers/mbus), and the file sent over by **FTP** and by email over **SMTP** as an attached file.
+In this step by step tutorial, a CSV gateway is created and populated with  [M-Bus](./mbus.md), and the file sent over by **FTP** and by email over **SMTP** as an attached file.
 
 The first step is to insert a gateway of type **CSV**, and name it ***CSV demo***. The other parameters can be kept to their default values.
 <br>
@@ -46,7 +46,7 @@ In order to feed data into the CSV driver, it is possible to manually create rou
 
 ![csv_8.png](../../assets/drivers/csv_8.png)
 
-Note that once your manual configuration is completed there should be at least one route for each data point name of the CSV file (unless the data comes from a [logic circuit](/iot/logic) or an external application through the API).
+Note that once your manual configuration is completed there should be at least one route for each data point name of the CSV file (unless the data comes from a [logic circuit](../logic.md) or an external application through the API).
 
 ## 1.2 Wizard drag & drop (M-bus example)
 
@@ -70,7 +70,7 @@ After dropping the addresses the **CSV data points creation** popup appears. Tha
 
 - In the **second drop down menu**, it is possible to chose which property of the selected address to use for the mapping. The options are **route value**, **value**, **name**, and **description**.  The **route value** option should be used to route the value of the address (here ```%mbus:[X]/0```) into the CSV header of type ```<data>```. This will create the route feeding the data samples into the CSV driver data points. The **value**, **name**, and **description** options are used to import / write the selected address property into the CSV header (one time import, no routes are created).
 
-- The third button can be used to apply a transformation to the routed or  imported value. If the second menu is **route value**,  then the [routing function editor](/iot/blockly) is used. On the other hand for the one-time import of the selected address property (**value**, **name**, or **description**), a raw **JavaScript** code editor is used. In the figure below, simple functions are configured in order to extract the data point name and its measurement unit from its corresponding MBus address description (such as ```"EAST heat meter (kWh)"```).
+- The third button can be used to apply a transformation to the routed or  imported value. If the second menu is **route value**,  then the [routing function editor](../blockly.md) is used. On the other hand for the one-time import of the selected address property (**value**, **name**, or **description**), a raw **JavaScript** code editor is used. In the figure below, simple functions are configured in order to extract the data point name and its measurement unit from its corresponding MBus address description (such as ```"EAST heat meter (kWh)"```).
 
 
 <center>
@@ -216,7 +216,7 @@ CSV addresses do not have any custom parameters. Their name structure holds all 
 - **csv files**, which are starting with the ```%csv_file/``` prefix.
 
 
-Each **csv data point address** has a main address following this template ```%csv_data/[NAME OF THE DATA POINT]``` and children addresses for each CSV headers following this template ```%csv_data/[NAME OF THE DATA POINT]/[NAME OF THE CSV HEADER]```.  The data points addresses are automatically generated when the driver starts based on the **Data&nbsp;Points&nbsp;Name** gateway parameter. The driver receives a new data sample each time one of its main data point addresses is written with a new value. So the sampling per say is managed in the [routes](/iot/routes) and in the configuration of the other drivers (M-Bus, Modbus, Bacnet, and so on). For some advanced use cases the [logic module](/iot/logic) can also be used to feed your CSV driver with data. 
+Each **csv data point address** has a main address following this template ```%csv_data/[NAME OF THE DATA POINT]``` and children addresses for each CSV headers following this template ```%csv_data/[NAME OF THE DATA POINT]/[NAME OF THE CSV HEADER]```.  The data points addresses are automatically generated when the driver starts based on the **Data&nbsp;Points&nbsp;Name** gateway parameter. The driver receives a new data sample each time one of its main data point addresses is written with a new value. So the sampling per say is managed in the [routes](../routes.md) and in the configuration of the other drivers (M-Bus, Modbus, Bacnet, and so on). For some advanced use cases the [logic module](../logic.md) can also be used to feed your CSV driver with data. 
 
 Each **csv file address** has the following structure ```%csv_file/[NAME OF THE FILE]```. Files are added once they are fully terminated. Additionally there is 2 special file addresses:
 - ```%csv_file/current.csv``` refers to the CSV file being currently prepared. This file is not complete, its content is updated periodically at each new data entry timestamp. The new lines are appended to the current.csv file one by one. 

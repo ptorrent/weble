@@ -132,7 +132,7 @@ Create a Cron address ``0 3 * * 0`` (every Sunday at 3 AM) and route it to ``#re
 
 ## 6.3 Activate/deactivate gateway on schedule
 
-Use the [Cron driver](/en/iot/drivers/cron) to write ``1`` or ``0`` to a ``#process/gateway/<name>/#active`` address at specific times:
+Use the [Cron driver](./cron.md) to write ``1`` or ``0`` to a ``#process/gateway/<name>/#active`` address at specific times:
 
 - Cron ``0 7 * * 1-5`` with value ``1`` → route to ``#process/gateway/ModbusMaster/#active`` (activate on weekday mornings)
 - Cron ``0 22 * * *`` with value ``0`` → route to ``#process/gateway/ModbusMaster/#active`` (deactivate every night)

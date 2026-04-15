@@ -20,7 +20,7 @@ The values are routed from existing KNX lines into the Modbus MCR gateway using 
 
 
 # SMTP gateway for emails
-In order to send email alerts, the **SMTP** gateway is convenient. Once the SMTP gateway is configured and connected, it is possible to send emails by writing the email body  text content to the following address structure ```user@company.ch:subject_of_the_email```. Like any other type of addresses, email addresses can be written through the **logic module** has shown in the following section, or using **routes** has shown in this other [article](/iot/articles/emailgwstatusalerts).
+In order to send email alerts, the **SMTP** gateway is convenient. Once the SMTP gateway is configured and connected, it is possible to send emails by writing the email body  text content to the following address structure ```user@company.ch:subject_of_the_email```. Like any other type of addresses, email addresses can be written through the **logic module** has shown in the following section, or using **routes** has shown in this other [article](./emailgwstatusalerts.md).
 
 
 # Logic circuit programmable gate

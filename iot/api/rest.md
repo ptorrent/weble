@@ -4,7 +4,7 @@ description: "HTTP/JSON veneer over the gateway modules — used by the Weble Cl
 path: iot/api/rest
 ---
 
-The REST API is an **HTTP/JSON veneer** over the gateway's internal modules. It exposes a curated subset of the [peers API](/iot/api/peers) — historical queries, live updates, value writes, system control, binary streams — through endpoints that any HTTP client can call without loading the peers runtime.
+The REST API is an **HTTP/JSON veneer** over the gateway's internal modules. It exposes a curated subset of the [peers API](./peers.md) — historical queries, live updates, value writes, system control, binary streams — through endpoints that any HTTP client can call without loading the peers runtime.
 
 The Weble Cloud is the main consumer of the REST API: it uses it to fetch historical data from remote gateways, push configuration changes, and query live values for dashboards.
 
@@ -49,7 +49,7 @@ Then use `-b cookies.txt` on every subsequent call.
 
 ## 1.2 Difference vs `POST /auth`
 
-The peers API entry point — [`POST /auth`](/iot/api/peers/getting-started#1-from-a-browser) — returns the same `sessionId` plus the **JavaScript bootstrap** for the peers client (the source code of `peers.js` and `socket.io-client.js`). REST clients do not need that extra payload, so `/auth/rest` returns only the session id and is significantly smaller and faster.
+The peers API entry point — [`POST /auth`](./peers/getting-started.md#1-from-a-browser) — returns the same `sessionId` plus the **JavaScript bootstrap** for the peers client (the source code of `peers.js` and `socket.io-client.js`). REST clients do not need that extra payload, so `/auth/rest` returns only the session id and is significantly smaller and faster.
 
 If you only ever use REST endpoints, always prefer `/auth/rest`.
 
@@ -113,11 +113,11 @@ HTTP status codes follow the usual convention: `200` on success, `400` on client
 
 | Section | Path prefix | Description |
 |---|---|---|
-| [Loggers](/iot/api/rest/loggers) | `/loggers/*` | Historical timeseries queries, live value subscriptions, site listing, value writes |
-| [Peers dispatcher](/iot/api/rest/peers) | `/peers/{module}/{method}` | Generic dispatcher: invoke any peers method via HTTP |
-| [Streaming](/iot/api/rest/streaming) | `/peers/{driver}/{id}/streaming` | Binary upload / download for files transferred through field-bus drivers |
-| [Logs](/iot/api/rest/logs) | `/peers/{driver}/{id}/logs_*` | Retrieve driver diagnostic logs in file / raw / JSON formats |
-| [System](/iot/api/rest/system) | `/system/*` | Firmware upgrade, backup, snapshot, restore, reboot |
+| [Loggers](./rest/loggers.md) | `/loggers/*` | Historical timeseries queries, live value subscriptions, site listing, value writes |
+| [Peers dispatcher](./rest/peers.md) | `/peers/{module}/{method}` | Generic dispatcher: invoke any peers method via HTTP |
+| [Streaming](./rest/streaming.md) | `/peers/{driver}/{id}/streaming` | Binary upload / download for files transferred through field-bus drivers |
+| [Logs](./rest/logs.md) | `/peers/{driver}/{id}/logs_*` | Retrieve driver diagnostic logs in file / raw / JSON formats |
+| [System](./rest/system.md) | `/system/*` | Firmware upgrade, backup, snapshot, restore, reboot |
 
 &nbsp;
 
@@ -129,5 +129,5 @@ The REST API only covers the most common operations. If you need:
 - to manage routes, addresses, gateways, accounts, or logics
 - to call any module method that is not exposed through `/peers/*`
 
-…use the [peers API](/iot/api/peers) instead. It runs over WebSocket and gives you the full surface of every module in a single bidirectional connection.
+…use the [peers API](./peers.md) instead. It runs over WebSocket and gives you the full surface of every module in a single bidirectional connection.
 

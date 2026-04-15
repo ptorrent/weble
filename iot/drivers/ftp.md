@@ -19,7 +19,7 @@ The driver is useful for:
 - **Monitoring file changes** on a remote server with automatic polling.
 - **Managing files** through the gateway interface (create, rename, delete directories and files).
 
-A common use case is to combine the FTP driver with the [CSV driver](/en/iot/drivers/csv): the CSV driver generates data export files, and the FTP driver uploads them to a remote server for collection or archival.
+A common use case is to combine the FTP driver with the [CSV driver](./csv.md): the CSV driver generates data export files, and the FTP driver uploads them to a remote server for collection or archival.
 
 &nbsp;
 

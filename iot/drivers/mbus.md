@@ -334,7 +334,7 @@ To read all data from a Siemens RVD controller:
 
 The driver automatically merges all records from multiple frames into a single unified address tree.
 
-For a complete Siemens RVD integration example, see the article [M-Bus - Siemens RVD25x/RVD26x Heating Controllers](/en/iot/articles/mbus_rvd2xx).
+For a complete Siemens RVD integration example, see the article [M-Bus - Siemens RVD25x/RVD26x Heating Controllers](../articles/mbus_rvd2xx.md).
 
 &nbsp;
 
@@ -363,7 +363,7 @@ A powerful use case for the TCP Server feature is to connect remotely from a Win
 The setup requires:
 
 1. **On the Weble gateway**: enable **TCP Server** on the M-Bus driver (default port ``8222``).
-2. **VPN connection**: establish a VPN connection between the Windows PC and the gateway's network (using [Weble VPN](/en/cloud/vpn), site-to-site VPN, or any other VPN solution).
+2. **VPN connection**: establish a VPN connection between the Windows PC and the gateway's network (using [Weble VPN](../../cloud/vpn.md), site-to-site VPN, or any other VPN solution).
 3. **On the Windows PC**: install and run the [Weble Serial Emulator TCP](https://www.weble.ch/downloads/serialEmulatorTcp.zip) tool.
 
 ### Serial Emulator TCP tool

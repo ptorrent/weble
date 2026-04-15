@@ -34,7 +34,7 @@ peers('supervision').on('newValue 4/7/25', cb) // listen to events from the 'sup
 
 # 2. Connecting to the gateway
 
-External clients never call `peers.connect()` directly — the connection is set up for you by the bootstrap returned from `POST /auth`. See [Getting started](/iot/api/peers/getting-started) for the full flow. After bootstrap, the `peer` object you receive is already connected and reconnects automatically if the link drops.
+External clients never call `peers.connect()` directly — the connection is set up for you by the bootstrap returned from `POST /auth`. See [Getting started](./getting-started.md) for the full flow. After bootstrap, the `peer` object you receive is already connected and reconnects automatically if the link drops.
 
 &nbsp;
 

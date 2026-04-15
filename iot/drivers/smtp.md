@@ -56,7 +56,7 @@ The SMTP driver is typically used as a **destination** in routes. For example:
 - A **Blockly** function checks if the value exceeds a threshold.
 - If the condition is met, the value is written to the SMTP address, which triggers an email.
 
-See the article [Email gateway status alerts](/en/iot/articles/emailgwstatusalerts) for a concrete example.
+See the article [Email gateway status alerts](../articles/emailgwstatusalerts.md) for a concrete example.
 
 &nbsp;
 
@@ -177,7 +177,7 @@ Writing a value to an SMTP address triggers an email. The value can be:
 
 Files from other drivers can be sent as email attachments using the streaming API. When writing a value that contains a ``name`` and ``gateway_id``, the SMTP driver interprets it as a file stream reference and attaches the file to the email.
 
-This is typically used in combination with the [CSV driver](/en/iot/drivers/csv) or the [FTP driver](/en/iot/drivers/ftp) to send generated files as email attachments.
+This is typically used in combination with the [CSV driver](./csv.md) or the [FTP driver](./ftp.md) to send generated files as email attachments.
 
 ## 3.5 Address auto-creation
 

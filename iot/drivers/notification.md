@@ -4,7 +4,7 @@ description: "Push notification driver for sending alerts to mobile devices via 
 path: iot/drivers/notification
 ---
 
-The Notification driver sends **push notifications** to Android and iOS mobile devices via the Weble mobile application. It works similarly to the [SMTP](/en/iot/drivers/smtp) driver — writing a value to a notification address triggers a push notification to the specified user.
+The Notification driver sends **push notifications** to Android and iOS mobile devices via the Weble mobile application. It works similarly to the [SMTP](./smtp.md) driver — writing a value to a notification address triggers a push notification to the specified user.
 
 This is useful for:
 

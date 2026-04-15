@@ -73,7 +73,7 @@ Defines how long the host can remain connected.
 ### tincOnDemandAllowFromDashboards
 Defines whether a VPN connection can be activated / deactivated from the dashboard.
 
-> More information about `VPN on demand` can be found here [vpn-on-demand](/cloud/vpn/on-demand)
+> More information about `VPN on demand` can be found here [vpn-on-demand](./on-demand.md)
 {.is-info}
 
 

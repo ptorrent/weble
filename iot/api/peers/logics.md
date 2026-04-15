@@ -4,7 +4,7 @@ description: "Reference for the logics module: lifecycle, runtime introspection,
 path: iot/api/peers/logics
 ---
 
-The `logics` module manages **logic instances** — programmable circuits built with the visual [Logic module](/iot/logic) editor that run as standalone processes on the gateway. Each logic instance reacts to inputs, maintains state, and writes outputs through the routing engine.
+The `logics` module manages **logic instances** — programmable circuits built with the visual [Logic module](../../logic.md) editor that run as standalone processes on the gateway. Each logic instance reacts to inputs, maintains state, and writes outputs through the routing engine.
 
 The API exposes lifecycle control (start/stop/restart), CRUD on logic definitions, and runtime introspection (CPU/memory usage, debugging, manual block triggering).
 
